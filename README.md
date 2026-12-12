@@ -29,8 +29,8 @@ preview noindex. The custom domains are attached by the routes in `wrangler.json
 
 ## Analytics
 
-`ANALYTICS_ID` (GA4) and `GTM_ID` near the top of `build/generate_site.py` are empty; the tags and the
-privacy-policy wording switch on when they are set.
+Tag Manager GTM-WS7ZHVF8 (which loads GA4 G-690ELZFD9B) is set by `GTM_ID` and `ANALYTICS_ID` near the top of
+`build/generate_site.py` and goes in the head of every page.
 
 ## Content rules
 

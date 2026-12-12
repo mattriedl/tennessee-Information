@@ -29,8 +29,8 @@ SITE_NAME = 'Tennessee Information'
 CONTACT_EMAIL = 'contact@tennesseeinformation.com'
 # Analytics: paste the Tennessee GA4 measurement ID and Tag Manager container ID here when they exist.
 # Nothing loads while they are empty, and the privacy page only mentions analytics once one is set.
-ANALYTICS_ID = ''   # GA4 property, e.g. G-XXXXXXXXXX (configured inside the Tag Manager container)
-GTM_ID       = ''   # Google Tag Manager container, e.g. GTM-XXXXXXX
+ANALYTICS_ID = 'G-690ELZFD9B'   # GA4 property, configured inside the Tag Manager container below
+GTM_ID       = 'GTM-WS7ZHVF8'   # Google Tag Manager container (loads GA4 G-690ELZFD9B); snippet as supplied by Matt
 GTM_HEAD     = (f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>'
                 '<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag(\'js\', new Date());</script>') if GTM_ID else ''
 INDEXNOW_KEY = '2698eec829835cf78016cfccf01444b1'   # IndexNow key file served at /<key>.txt
