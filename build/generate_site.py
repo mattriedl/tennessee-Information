@@ -45,6 +45,11 @@ SCHOOLS = D('schools.json')
 DISTRICTS = D('districts.json')
 GEO = D('tennessee_counties_geo.json')['counties']
 COUNTY = {k['name']: k for k in COUNTIES}
+# Official websites that Wikidata lists but that no longer answer (404, dead domain or server errors in the
+# outbound link check); rerun `python3 build/check_site.py --external` on Actions and update this list.
+_DEAD = set(D('dead_websites.json')) if os.path.exists(os.path.join(HERE, 'data', 'dead_websites.json')) else set()
+for _x in list(PLACES) + list(COUNTIES):
+    if _x.get('website') in _DEAD: _x['website'] = ''
 STATE_POP2020 = 6910840      # 2020 Census, Tennessee (P1_001N)
 STATE_EST2024 = 7227750      # Census Bureau Vintage 2024 estimate
 

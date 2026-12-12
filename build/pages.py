@@ -202,7 +202,7 @@ def tennessee(c):
             + 'The Tennessee River flows south through East Tennessee into Alabama, then turns north and crosses the state again on its way to the Ohio River, and Reelfoot Lake in the northwest corner was formed by the New Madrid earthquakes of 1811 and 1812.</p>'
             + f'<h2 id="symbols">State symbols</h2><div class="facts" style="grid-template-columns:1fr"><table>{symt}</table></div>'
             + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2024 estimates', 'https://www.census.gov/'),
-                                  ('Tennessee Secretary of State: Tennessee Blue Book', 'https://sos.tn.gov/civics/tennessee-blue-book'),
+                                  ('Tennessee Secretary of State: Tennessee Blue Book', 'https://sos.tn.gov/blue-book'),
                                   ('National Park Service: Great Smoky Mountains', 'https://www.nps.gov/grsm/'),
                                   ('Tennessee Valley Authority', 'https://www.tva.com/')]) + '</div>')
     desc = c['fit_desc']('Tennessee facts: statehood in 1796, capital Nashville, population, the three Grand Divisions, geography, time zones, area codes and state symbols, with sources.', 'A quick reference.')
