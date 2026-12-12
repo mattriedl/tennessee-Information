@@ -1,17 +1,17 @@
-// Front door for nevadainformation.com: one canonical URL per page, then the static site from public/.
-const CANONICAL = 'nevadainformation.com';
+// Front door for tennesseeinformation.com: one canonical URL per page, then the static site from public/.
+const CANONICAL = 'tennesseeinformation.com';
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const target = new URL(url);
 
-    // www.nevadainformation.com and plain http -> https://nevadainformation.com.
+    // www.tennesseeinformation.com and plain http -> https://tennesseeinformation.com.
     if (url.hostname === 'www.' + CANONICAL || (url.hostname === CANONICAL && url.protocol === 'http:')) {
       target.hostname = CANONICAL;
       target.protocol = 'https:';
     }
-    // Folder URLs: /cities/reno and /cities/reno/index.html -> /cities/reno/
+    // Folder URLs: /cities/memphis and /cities/memphis/index.html -> /cities/memphis/
     // (the static asset server would otherwise answer these with a temporary 307).
     const last = url.pathname.split('/').pop();
     if (last === 'index.html') target.pathname = url.pathname.slice(0, -'index.html'.length);

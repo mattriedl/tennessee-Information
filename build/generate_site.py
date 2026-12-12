@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Nevada Information - static site generator.
+"""Tennessee Information - static site generator.
 
 Reads build/data/*.json (made by build/assemble.py) and build/content.py, and writes the whole
-site into public/: home, Nevada facts, moving and visiting guides, 6 region pages, 17 county pages,
+site into public/: home, Tennessee facts, moving and visiting guides, 9 region pages, 95 county pages,
 a page for every incorporated city and census-designated place, the A-Z directory, ZIP code and
 area code pages, about/contact/privacy/advertise, 404, sitemap.xml, robots.txt and server config.
 
@@ -15,22 +15,25 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'public')
 sys.path.insert(0, HERE)
-from content import REGIONS, REGION_OF, ELECTRIC_COUNTY, ELECTRIC_PLACE, NV_ENERGY, GAS_NORTH_NVE, SCHOOL_DISTRICTS, TRANSIT, L, STATE_LINKS, CUSTOM  # noqa: E402
-import pages  # noqa: E402  hand-written long-form pages (home, moving, visiting, Nevada facts)
+from content import (REGIONS, REGION_OF, EASTERN, TN_AREA_CODES, TVA_LPC, ELECTRIC_PLACE, GAS_PLACE, TRANSIT_PLACE, DISTRICT_NAME,  # noqa: E402
+                     L, STATE_LINKS, CUSTOM, TICKER_FACTS)
+import pages  # noqa: E402  hand-written long-form pages (home, moving, visiting, Tennessee facts)
 import local_guide  # noqa: E402
 import photo_filter  # noqa: E402  drops off-topic or upsetting gallery photos  researched local guides for the largest cities
 import blog  # noqa: E402  blog articles, index and cross-links
 ARTS = blog.load()
 CITY_POSTS = blog.city_posts(ARTS)
 
-BASE_URL = 'https://nevadainformation.com'
-SITE_NAME = 'Nevada Information'
-CONTACT_EMAIL = 'contact@nevadainformation.com'
-ANALYTICS_ID = 'G-BY7DL751LC'   # GA4 property, configured inside the Tag Manager container below
-GTM_ID       = 'GTM-WXHKSB2J'   # Google Tag Manager container (loads GA4 G-BY7DL751LC); snippet as supplied by Matt
+BASE_URL = 'https://tennesseeinformation.com'
+SITE_NAME = 'Tennessee Information'
+CONTACT_EMAIL = 'contact@tennesseeinformation.com'
+# Analytics: paste the Tennessee GA4 measurement ID and Tag Manager container ID here when they exist.
+# Nothing loads while they are empty, and the privacy page only mentions analytics once one is set.
+ANALYTICS_ID = ''   # GA4 property, e.g. G-XXXXXXXXXX (configured inside the Tag Manager container)
+GTM_ID       = ''   # Google Tag Manager container, e.g. GTM-XXXXXXX
 GTM_HEAD     = (f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>'
-                '<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag(\'js\', new Date());</script>')
-INDEXNOW_KEY = '60953573236b4171a9f01357b86ed4ba'   # OpenSEO project key (submit_indexnow_urls)
+                '<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag(\'js\', new Date());</script>') if GTM_ID else ''
+INDEXNOW_KEY = '2698eec829835cf78016cfccf01444b1'   # IndexNow key file served at /<key>.txt
 YEAR = date.today().year
 TODAY = date.today().isoformat()
 
@@ -39,11 +42,11 @@ PLACES = D('places.json')
 COUNTIES = D('counties.json')
 ZIPS = D('place_zips.json')
 SCHOOLS = D('schools.json')
-GEO = D('nevada_counties_geo.json')['counties']
-for k in COUNTIES:
-    if k['name'] == 'Carson City': k['seat'] = 'Carson City'
+DISTRICTS = D('districts.json')
+GEO = D('tennessee_counties_geo.json')['counties']
 COUNTY = {k['name']: k for k in COUNTIES}
-STATE_POP2020 = 3104614      # 2020 Census, Nevada (P1_001N)
+STATE_POP2020 = 6910840      # 2020 Census, Tennessee (P1_001N)
+STATE_EST2024 = 7227750      # Census Bureau Vintage 2024 estimate
 
 
 # ================================================================ helpers
@@ -112,7 +115,7 @@ def place_story(p, cty):
     hub = min(hubs, key=lambda o: miles(p, o)) if hubs else None
     if hub and miles(p, hub) <= 150 and p['pop2020'] < 100000:
         d = miles(p, hub)
-        where = (f'about {d:.0f} miles {bearing(hub, p)} of <a href="/cities/{slug(hub["name"])}/">{e(hub["name"])}</a>' if d >= 3 else f'next to <a href="/cities/{slug(hub["name"])}/">{e(hub["name"])}</a>')
+        where = (f'about {d:.0f} miles {bearing(hub, p)} of {plink(hub)}' if d >= 3 else f'next to {plink(hub)}')
         elev = f' at an elevation of about {n(round(p["elev_ft"], -1))} feet' if p.get('elev_ft') else ''
         out.append(f'{e(nm)} lies {where}{elev}.')
     elif p.get('elev_ft'):
@@ -138,42 +141,36 @@ def wiki_credit(url):
 
 # ================================================================ visuals
 def ridges(seed, layers=4, w=1200, h=150):
-    """Basin-and-Range skyline seeded from the page name: steep, jagged ranges separated by flat basins,
-    so each page gets its own set of ridges."""
+    """Rolling Appalachian ridgelines seeded from the page name: soft, overlapping ridges that fade
+    into blue haze toward the front, so each page gets its own skyline."""
     hsh = hashlib.sha256(seed.encode()).digest() * 4
     k = [0]
     def r():
         k[0] += 1
         return hsh[k[0] % len(hsh)] / 255
-    fills = ['#343a57', '#45416b', '#5d4a86', '#6f8463']
+    fills = ['#3f5a73', '#5b7894', '#87a1b6', '#c3d2dd']
     paths = []
     for L_ in range(layers):
-        floor = h * (0.55 + 0.13 * L_)          # basin floor for this layer
-        top = h * (0.04 + 0.16 * L_)            # highest summit this layer can reach
-        pts, x = [(0, floor)], -60 * r()
-        while x < w:
-            span = w * (0.16 + 0.16 * r())      # width of one range
-            gap = w * (0.02 + 0.06 * r())       # flat basin before it
-            x += gap; pts.append((x, floor))
-            crest = top + (floor - top) * (0.15 + 0.45 * r())
-            n_ = 2 + int(r() * 3)
-            for j in range(n_):
-                px = x + span * (j + 0.5) / n_ + span * 0.08 * (r() - 0.5)
-                py = crest + (floor - crest) * (0.0 if j == n_ // 2 else 0.12 + 0.3 * r())
-                pts.append((px, py))
-                if j < n_ - 1: pts.append((x + span * (j + 1) / n_, py + (floor - py) * (0.25 + 0.25 * r())))
-            x += span; pts.append((x, floor))
-        pts += [(w, floor), (w, h), (0, h)]
-        paths.append(f'<path d="M{" L".join(f"{max(0, min(w, a)):.0f} {b:.0f}" for a, b in pts)}Z" fill="{fills[L_]}"/>')
+        base = h * (0.30 + 0.17 * L_)            # average ridge height for this layer
+        amp = h * (0.16 - 0.025 * L_)            # how far crests rise and gaps dip
+        n_ = 5 + int(r() * 4) + L_
+        xs = [w * (i_ - 0.5 + 0.6 * (r() - 0.5)) / n_ for i_ in range(n_ + 2)]
+        ys = [base - amp * (0.35 + 0.65 * r()) if i_ % 2 else base + amp * (0.2 + 0.5 * r()) for i_ in range(n_ + 2)]
+        d = f'M{xs[0]:.0f} {ys[0]:.0f}'
+        for i_ in range(1, len(xs)):                       # smooth curve through the points
+            mx = (xs[i_ - 1] + xs[i_]) / 2
+            d += f' C{mx:.0f} {ys[i_ - 1]:.0f} {mx:.0f} {ys[i_]:.0f} {xs[i_]:.0f} {ys[i_]:.0f}'
+        d += f' L{w + 20} {h} L-20 {h}Z'
+        paths.append(f'<path d="{d}" fill="{fills[L_]}"/>')
     return f'<svg class="ridges" viewBox="0 0 {w} {h}" preserveAspectRatio="none" aria-hidden="true" focusable="false">{"".join(paths)}</svg>'
 
 
-BBOX = (34.95, 42.05, -120.05, -113.98)
+BBOX = (34.95, 36.71, -90.34, -81.62)
 
 
 def _xy(lat, lon, w, h, pad=6):
     la0, la1, lo0, lo1 = BBOX
-    kx = math.cos(math.radians(38.5))
+    kx = math.cos(math.radians(35.8))
     sx = (w - 2 * pad) / ((lo1 - lo0) * kx); sy = (h - 2 * pad) / (la1 - la0)
     s = min(sx, sy)
     ox = (w - (lo1 - lo0) * kx * s) / 2; oy = (h - (la1 - la0) * s) / 2
@@ -185,95 +182,53 @@ def county_paths(w, h, highlight=(), link=True, up=''):
     for k in GEO:
         d = ''.join('M' + ' L'.join('%.1f %.1f' % _xy(y, x, w, h) for x, y in r) + 'Z' for r in k['rings'])
         cls = 'cty on' if k['name'] in highlight else 'cty'
-        p = f'<path class="{cls}" d="{d}"><title>{e(k["name"])}{"" if k["name"] == "Carson City" else " County"}</title></path>'
+        p = f'<path class="{cls}" d="{d}"><title>{e(k["name"])} County</title></path>'
         out.append(f'<a href="/counties/{slug(k["name"])}/">{p}</a>' if link else p)
     return ''.join(out)
 
 
 def locator_map(lat, lon, label, county):
-    w, h = 220, 300
+    w, h = 480, 124
     x, y = _xy(lat, lon, w, h)
-    return (f'<figure class="loc"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Map of Nevada showing where {e(label)} is">'
-            f'{county_paths(w, h, (county,), link=False)}<circle cx="{x:.1f}" cy="{y:.1f}" r="6" class="dot"/></svg>'
-            f'<figcaption>{e(county)}{"" if county == "Carson City" else " County"} highlighted</figcaption></figure>')
+    return (f'<figure class="loc"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Map of Tennessee showing where {e(label)} is">'
+            f'{county_paths(w, h, (county,), link=False)}<circle cx="{x:.1f}" cy="{y:.1f}" r="5" class="dot"/></svg>'
+            f'<figcaption>{e(county)} County highlighted</figcaption></figure>')
 
 
-def county_map(highlight=(), w=460, h=620, labels=True):
+def county_map(highlight=(), w=980, h=250, labels=True):
     lab = ''
     if labels:
         for k in COUNTIES:
-            if k['name'] in ('Carson City', 'Storey'): continue
             x, y = _xy(k['lat'], k['lon'], w, h)
-            lab += f'<text x="{x:.0f}" y="{y:.0f}" class="clab">{e(k["name"])}</text>'
-    return (f'<figure class="cmap"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Map of Nevada\'s 17 counties">'
+            lab += f'<text x="{x:.0f}" y="{y + 3:.0f}" class="clab">{e(k["name"])}</text>'
+    return (f'<figure class="cmap"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Map of Tennessee\'s 95 counties">'
             f'{county_paths(w, h, highlight)}{lab}</svg><figcaption>Select a county to open its guide.</figcaption></figure>')
 
 
 # ================================================================ page chrome
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">')
 CSS = open(os.path.join(HERE, 'site.css'), encoding='utf-8').read()
 
 
 
-# Scrolling fun-facts bar under the header on every page, like washingtoninformation.com's.
+# Scrolling fun-facts bar under the header on every page, like the other state sites. Facts live in content.py.
 # Each page shows a rotating window of TICKER_PER_PAGE facts (seeded by its path), so the same
 # block of text is not repeated ahead of the main content on every page.
-NV_TICKER_FACTS = [
- "Nevada became the 36th state on October 31, 1864 🎉",
- "Nevada joined the Union during the Civil War, which is why it is called the Battle Born State ⚔️",
- "Nevada is the driest state in the United States ☀️",
- "Nevada has more than 300 named mountain ranges ⛰",
- "Boundary Peak, at over 13,000 feet, is the highest point in Nevada 🏔",
- "Nevada is the seventh-largest state by area 🗺",
- "About 80 percent of Nevada's land is managed by the federal government 🏜",
- "Nevada produces more gold than any other state 🥇",
- "The Comstock Lode, found in 1859, was the first major silver discovery in the United States 🪙",
- "Nevada's name comes from the Spanish word for snow-covered ❄️",
- "Nevada has 16 counties and one independent city, Carson City 🏛",
- "Carson City is named after the frontiersman Kit Carson 🤠",
- "Las Vegas was founded on May 15, 1905 🎰",
- "Most of the Las Vegas Strip is outside the city of Las Vegas, in Paradise and Winchester 🌃",
- "Reno calls itself The Biggest Little City in the World 🎡",
- "Nevada legalized casino gambling in 1931 🎲",
- "Nevada does not tax personal income 💰",
- "Hoover Dam was dedicated in 1935 ⚡",
- "Lake Mead, behind Hoover Dam, is the largest reservoir in the United States when full 💧",
- "Lake Tahoe is the second-deepest lake in the United States 🏞",
- "Pyramid Lake is home to the cui-ui, a fish found nowhere else on Earth 🐟",
- "Great Basin National Park protects bristlecone pines that are among the oldest living trees on Earth 🌲",
- "Valley of Fire, dedicated in 1935, is Nevada's oldest state park 🔥",
- "Life magazine named US 50 across Nevada The Loneliest Road in America in 1986 🛣",
- "State Route 375 is officially named the Extraterrestrial Highway 👽",
- "Thrust SSC set the world land speed record of 763 mph in the Black Rock Desert in 1997 🏎",
- "The Pony Express crossed Nevada in 1860 and 1861 🐎",
- "Nevada was the first state to ratify the 15th Amendment 🗳",
- "Nevada's state animal is the desert bighorn sheep 🐏",
- "Sagebrush is Nevada's state flower 🌿",
- "The mountain bluebird is Nevada's state bird 🐦",
- "Nevada has two state trees: the single-leaf piñon and the bristlecone pine 🌳",
- "The ichthyosaur, an ancient marine reptile, is Nevada's state fossil 🦕",
- "Silver is Nevada's state metal, and silver and blue are its state colors 🥈",
- "The Virgin Valley black fire opal is Nevada's state precious gemstone 💎",
- "Nevada's state song is Home Means Nevada 🎶",
- "Nevada Day, on the last Friday in October, is a state holiday 🎊",
- "The Ruby Mountains are often called the Alps of Nevada 🏔",
-]
-
 TICKER_PER_PAGE = 16
 _PAGE = {'path': ''}   # set by head() so header() can seed the facts bar for the page being built
 
 
 def ticker(seed=''):
     """Facts bar that scrolls with CSS only; the facts are written twice so translateX(-50%) loops seamlessly."""
-    facts = NV_TICKER_FACTS
+    facts = TICKER_FACTS
     if seed:
         start = sum(ord(ch) * (i + 1) for i, ch in enumerate(seed)) % len(facts)
         facts = (facts[start:] + facts[:start])[:TICKER_PER_PAGE]
     spans = ''.join(f'<span>{e(f)}</span>' for f in facts)
     dup = ''.join(f'<span aria-hidden="true">{e(f)}</span>' for f in facts)   # second copy for the loop; screen readers skip it
     dur = max(60, round(0.2 * sum(len(f) for f in facts)))
-    return (f'<div class="ticker" role="region" aria-label="Nevada fun facts"><div class="ticker-track" style="animation-duration:{dur}s">'
+    return (f'<div class="ticker" role="region" aria-label="Tennessee fun facts"><div class="ticker-track" style="animation-duration:{dur}s">'
             f'{spans}{dup}</div></div>')
 
 
@@ -287,7 +242,7 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">'
             + ('<meta name="robots" content="noindex">' if noindex else '') +
             f'<link rel="canonical" href="{url}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">'
-            f'<meta name="theme-color" content="#1d2433">'
+            f'<meta name="theme-color" content="#2a1d16">'
             f'<meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="en_US"><meta property="og:type" content="{og_type}">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">'
             f'<meta property="og:image" content="{e(img)}"><meta name="twitter:card" content="summary_large_image">'
@@ -295,23 +250,24 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
             '<a class="skip" href="#main">Skip to content</a>')
 
 
-NAV = [('Moving', '/moving-to-nevada/'), ('Visiting', '/visit-nevada/'), ('Regions', '/regions/'),
-       ('Counties', '/counties/'), ('Cities &amp; towns', '/cities/'), ('Blog', '/blog/')]
+NAV = [('Moving', '/moving-to-tennessee/'), ('Visiting', '/visit-tennessee/'), ('Regions', '/regions/'),
+       ('Counties', '/counties/'), ('Cities &amp; towns', '/cities/')] + ([('Blog', '/blog/')] if ARTS else [])
 
 
 def header(active=''):
     links = ''.join(f'<li><a href="{u}"{" aria-current=\"page\"" if u == active else ""}>{t}</a></li>' for t, u in NAV)
-    return (f'<header class="hd"><div class="wrap hd-in"><a class="logo" href="/"><svg viewBox="0 0 26 32" aria-hidden="true">'
-            f'<path d="M1 1h14l10 10v20H1z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>'
-            f'<span>Nevada Information</span></a><nav aria-label="Main"><ul>{links}</ul></nav></div></header>' + ticker(_PAGE['path']))
+    return (f'<header class="hd"><div class="wrap hd-in"><a class="logo" href="/"><svg viewBox="0 0 34 24" aria-hidden="true">'
+            f'<path d="M1 15C6 7 9 6 13 11s7-7 11-6 7 6 9 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<path d="M1 22c5-6 9-7 13-3s9-5 19-1" fill="none" stroke="#c8611f" stroke-width="2.4" stroke-linecap="round"/></svg>'
+            f'<span>Tennessee Information</span></a><nav aria-label="Main"><ul>{links}</ul></nav></div></header>' + ticker(_PAGE['path']))
 
 
 def footer(note=''):
-    return (f'<footer class="ft"><div class="wrap"><nav aria-label="Footer"><a href="/nevada/">Nevada facts</a><a href="/regions/">Regions</a>'
-            f'<a href="/counties/">Counties</a><a href="/cities/">Cities &amp; towns</a><a href="/nevada-zip-codes/">ZIP codes</a>'
-            f'<a href="/nevada-area-codes/">Area codes</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a>'
+    return (f'<footer class="ft"><div class="wrap"><nav aria-label="Footer"><a href="/tennessee/">Tennessee facts</a><a href="/regions/">Regions</a>'
+            f'<a href="/counties/">Counties</a><a href="/cities/">Cities &amp; towns</a><a href="/tennessee-zip-codes/">ZIP codes</a>'
+            f'<a href="/tennessee-area-codes/">Area codes</a>' + ('<a href="/blog/">Blog</a>' if ARTS else '') + '<a href="/about/">About</a><a href="/contact/">Contact</a>'
             f'<a href="/privacy/">Privacy</a><a href="/advertise/">Advertise</a></nav>'
-            f'<p>&copy; {YEAR} Nevada Information. An independent guide, not affiliated with the State of Nevada.{note}</p></div></footer>'
+            f'<p>&copy; {YEAR} Tennessee Information. An independent guide, not affiliated with the State of Tennessee.{note}</p></div></footer>'
             + WX_JS + '</body></html>')
 
 
@@ -339,8 +295,8 @@ def faq_block(fq, title):
 GALLERY_CURATED = json.load(open(os.path.join(HERE, 'data', 'gallery_curated.json'), encoding='utf-8'))
 
 
-def gallery(item, name):
-    curated = GALLERY_CURATED.get(slug(name))
+def gallery(item, name, key=None):
+    curated = GALLERY_CURATED.get(key or slug(name))
     if curated is not None:       # hand-picked, license-checked photos for the biggest places
         photos = curated
     else:
@@ -354,9 +310,9 @@ def gallery(item, name):
     for p in photos:
         cap = photo_filter.tidy(p.get('caption') or p['file'])
         if len(cap) > 110: cap = cap[:108].rsplit(' ', 1)[0].rstrip(',;:') + '...'
-        if re.match(r'^[\w-]*\d{5,}', cap): cap = f'{name}, Nevada'
+        if re.match(r'^[\w-]*\d{5,}', cap): cap = f'{name}, Tennessee'
         credit = e(p.get('artist') or 'Wikimedia Commons') + (f', {e(p["license"])}' if p.get('license') else '')
-        figs.append(f'<figure><img src="{e(p["src"])}" alt="{e(cap if name.lower() in cap.lower() else cap + " in " + name + ", Nevada")}" '
+        figs.append(f'<figure><img src="{e(p["src"])}" alt="{e(cap if name.lower() in cap.lower() else cap + " in " + name + ", Tennessee")}" '
                     f'loading="lazy" width="960" height="640"><figcaption>{e(cap)}<small>Photo: {credit}, {a_ext(p["page"], "source")}</small></figcaption></figure>')
     return f'<h2 id="photos">{e(name)} in pictures</h2><div class="gallery">{"".join(figs)}</div>'
 
@@ -381,46 +337,121 @@ def weather(name, lat, lon, tz):
 
 
 # ================================================================ place data helpers
-TZ_NAME = {'America/Los_Angeles': 'Pacific Time', 'America/Denver': 'Mountain Time'}
+TZ_NAME = {'America/New_York': 'Eastern Time', 'America/Chicago': 'Central Time'}
+CONSOLIDATED = {'Nashville': 'Davidson', 'Hartsville': 'Trousdale', 'Lynchburg': 'Moore'}   # metro governments that cover the whole county
+HUBS = ('Nashville', 'Memphis', 'Knoxville', 'Chattanooga')
+
+
+def county_tz(county): return 'America/New_York' if county in EASTERN else 'America/Chicago'
 
 
 def zips_for(p):
     z = ZIPS.get(p['geoid'], {})
-    return z.get('zips', []), (p.get('tz_override') or z.get('timezones') or ['America/Los_Angeles'])
+    return z.get('zips', []), [county_tz(p['county'])]
 
 
-def area_codes(county): return ['702', '725'] if county == 'Clark' else ['775']
+def area_codes(p):
+    """Tennessee area codes for a place, from the phone exchanges of its ZIP codes; 615 and 629 always go together."""
+    codes = {c for c in ZIPS.get(p['geoid'], {}).get('area_codes', []) if c in TN_AREA_CODES}
+    if '615' in codes or '629' in codes: codes |= {'615', '629'}
+    return sorted(codes)
 
 
-def electric(p):
-    return ELECTRIC_PLACE.get(p['name']) or ELECTRIC_COUNTY.get(p['county'], [NV_ENERGY])
+def county_area_codes(county):
+    codes = set()
+    for p in PLACES:
+        if p['county'] == county: codes |= set(area_codes(p))
+    return sorted(codes)
 
 
-def gas(county):
-    if county in GAS_NORTH_NVE:
-        return f'{a_ext(L["nve_gas"], "NV Energy")} in the Reno&ndash;Sparks area, or propane in outlying areas'
-    return f'{a_ext(L["southwest_gas"], "Southwest Gas")} where lines reach, otherwise propane'
+def electric(p): return ELECTRIC_PLACE.get(p['name']) or [TVA_LPC]
+
+
+def gas(p):
+    g = GAS_PLACE.get(p['name'])
+    return f'{a_ext(g[1], e(g[0]))}' if g else 'the local city or utility district gas system where lines reach, otherwise propane'
 
 
 def place_kind(p):
-    if p['name'] == 'Carson City': return 'consolidated city and state capital'
-    return 'incorporated city' if p['type'] == 'city' else 'unincorporated town (census-designated place)'
+    if p['name'] in CONSOLIDATED: return 'consolidated city-county government'
+    return {'city': 'incorporated city', 'town': 'incorporated town'}.get(p.get('kind'), 'unincorporated community (census-designated place)')
+
+
+def pname(p): return p.get('label', p['name'])
+
+
+def plink(p): return f'<a href="/cities/{p["slug"]}/">{e(pname(p))}</a>'
 
 
 def nearby_high_schools(p, k=4):
     hs = [s for s in SCHOOLS if s['school_level'] == 3 and s.get('school_type') == 1 and not s.get('virtual') and s.get('latitude')
-          and (s.get('enrollment') or 0) > 40 and 'CORRECTIONAL' not in (s.get('lea_name') or '')]
+          and (s.get('enrollment') or 0) > 40 and DISTRICTS.get(s['leaid'], {}).get('type') == 1]
     ranked = sorted(((miles(p, {'lat': s['latitude'], 'lon': s['longitude']}), s) for s in hs), key=lambda t: t[0])
-    return [(d, s) for d, s in ranked[:k] if d < 40]
+    return [(d, s) for d, s in ranked[:k] if d < 30]
 
 
 def title_case_school(s):
-    s = s.title()
-    for a, b in ((' J-Shs', ' Jr./Sr. High School'), (' Hs', ' High School'), ("'S", "'s"), (' Jr/Sr', ' Jr./Sr.'), (' Of ', ' of ')): s = s.replace(a, b)
+    s = re.sub(r'\s*-\s*', '-', s.title())
+    s = re.sub(r' (Hs|High Sch)$', ' High School', s)
+    for a, b in (("'S ", "'s "), (' Of ', ' of '), (' And ', ' and '), (' Ii', ' II'), ('Mcm', 'McM'), ('Mck', 'McK'), ('Dek', 'DeK')): s = s.replace(a, b)
     return s
 
 
-def county_label(c): return c if c == 'Carson City' else f'{c} County'
+# ---------------------------------------------------------------- school districts
+def district_name(leaid):
+    if leaid in DISTRICT_NAME: return DISTRICT_NAME[leaid]
+    nm = DISTRICTS[leaid]['name']
+    if nm.endswith('County'): return nm + ' Schools'
+    return nm if 'School' in nm else nm + ' City Schools'
+
+
+def district_url(leaid): return L['nces_district'] + leaid
+
+
+def district_link(leaid): return a_ext(district_url(leaid), e(district_name(leaid)))
+
+
+def _regular(s):
+    return (s.get('school_type') == 1 and not s.get('virtual') and s.get('charter') != 1 and s.get('latitude')
+            and DISTRICTS.get(s['leaid'], {}).get('type') == 1)
+
+
+REG_SCHOOLS = [s for s in SCHOOLS if _regular(s)]
+CNTY_FIPS = {k['name']: k['geoid'] for k in COUNTIES}
+
+
+def county_district(county):
+    """The county-wide school system, matched by name ("X County") because some NCES county codes are off."""
+    for lid, d in DISTRICTS.items():
+        if d['type'] == 1 and d['name'] == f'{county} County': return lid
+    return None
+
+
+def county_districts(county):
+    """Every regular district with schools located in the county, largest first."""
+    from collections import Counter
+    c = Counter(s['leaid'] for s in REG_SCHOOLS if s.get('county_code') == CNTY_FIPS[county])
+    return [lid for lid, _ in c.most_common()]
+
+
+def place_districts(p):
+    """Most likely district for a place: the one running most regular schools within 4 miles of its center,
+    then the county system as a second option when it differs."""
+    from collections import Counter
+    near = Counter(s['leaid'] for s in REG_SCHOOLS if miles(p, {'lat': s['latitude'], 'lon': s['longitude']}) <= 4)
+    out = [near.most_common(1)[0][0]] if near else []
+    cd = county_district(p['county'])
+    if cd and cd not in out: out.append(cd)
+    if not out: out = county_districts(p['county'])[:2]
+    return out
+
+
+def county_label(c): return f'{c} County'
+
+
+def and_list(xs):
+    xs = list(xs)
+    return ' and '.join(xs) if len(xs) < 3 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
 
 
 def county_link(c): return f'<a href="/counties/{slug(c)}/">{e(county_label(c))}</a>'
@@ -429,16 +460,20 @@ def county_link(c): return f'<a href="/counties/{slug(c)}/">{e(county_label(c))}
 def region_link(r): return f'<a href="/regions/{REGIONS[r]["slug"]}/">{e(r)}</a>'
 
 
+def seat_place(k):
+    return next((p for p in PLACES if p['name'] == k['seat'] and p['county'] == k['name']), None)
+
+
 # ================================================================ city / town pages
 RANKED = sorted(PLACES, key=lambda x: -x['pop2020'])
 RANK = {p['geoid']: i for i, p in enumerate(RANKED, 1)}
 
 
 def place_title(p, nz):
-    nm = p['name']
+    nm = pname(p)
     z = 'ZIP Code' if nz == 1 else 'ZIP Codes'
-    for t in (f'{nm}, Nevada: Population, {z}, Schools & Weather', f'{nm}, Nevada: Population, {z} & Weather',
-              f'{nm}, NV: Population, {z} & Weather', f'{nm}, NV: Population & {z}', f'{nm}, Nevada Guide'):
+    for t in (f'{nm}, Tennessee: Population, {z}, Schools & Weather', f'{nm}, Tennessee: Population, {z} & Weather',
+              f'{nm}, TN: Population, {z} & Weather', f'{nm}, TN: Population & {z}', f'{nm}, Tennessee Guide', f'{nm}, TN Guide'):
         if len(t) <= 60: return t
     return t
 
@@ -450,145 +485,159 @@ def place_faq(p, near):
     if p.get('pop2010') and p['type'] == 'city': a += f" ({'up' if p['pop2020'] >= p['pop2010'] else 'down'} from {n(p['pop2010'])} in 2010)"
     a += '.'
     if p.get('est2024'): a += f" The Census Bureau estimated {n(p['est2024'])} residents in mid-2024."
-    fq.append((f'What is the population of {nm}, Nevada?', a, None))
+    fq.append((f'What is the population of {nm}, Tennessee?', a, None))
     rk = RANK[p['geoid']]
     a = f"{nm} covers about {p['land_sqmi']:,.1f} square miles of land"
     if p['land_sqmi'] > 0 and p['pop2020']: a += f", about {p['pop2020'] / p['land_sqmi']:,.0f} people per square mile"
-    a += '. ' + ('It is the largest place in Nevada by population.' if rk == 1 else
-                 f"By 2020 population it ranks {ordinal(rk)} of the {len(PLACES)} cities and census-designated towns in Nevada.")
-    fq.append((f'How big is {nm}, Nevada?', a, None))
-    a = (f"{nm} is in {county_label(cty)}, in the {reg} region." if cty != 'Carson City'
-         else "Carson City is an independent, consolidated city: it is its own county-equivalent and is not part of any county.")
-    if p['type'] == 'cdp':
-        a += f" It is an unincorporated town, so {county_label(cty)} provides local government services."
-    seat = COUNTY[cty]['seat']
-    if seat and seat != nm and cty != 'Carson City': a += f" The county seat is {seat}."
-    elif seat == nm and cty != 'Carson City': a += f" {nm} is the county seat."
-    fq.append((f'What county is {nm}, Nevada in?', a, None))
+    a += '. ' + ('It is the largest city in Tennessee by population.' if rk == 1 else
+                 f"By 2020 population it ranks {ordinal(rk)} of the {len(PLACES)} cities, towns and census-designated places in Tennessee.")
+    fq.append((f'How big is {nm}, Tennessee?', a, None))
+    if nm in CONSOLIDATED:
+        a = f"{nm} has a consolidated metropolitan government with {county_label(cty)}, in the {reg} region, so the city and county are run as one."
+    else:
+        a = f"{nm} is in {county_label(cty)}, in the {reg} region."
+        if p['type'] == 'cdp': a += f" It is not incorporated, so {county_label(cty)} provides local government services."
+        seat = COUNTY[cty]['seat']
+        if seat and seat != nm: a += f" The county seat is {seat}."
+        elif seat == nm: a += f" {nm} is the county seat."
+    fq.append((f'What county is {nm}, Tennessee in?', a, None))
     zl, tzs = zips_for(p)
     if zl:
         a = (f"The ZIP code covering {nm} is {zl[0]}." if len(zl) == 1 else
              f"ZIP codes that cover part of {nm} include {', '.join(zl[:12])}" + (f" and {len(zl) - 12} more." if len(zl) > 12 else '.'))
         a += ' Mailing addresses do not always match town boundaries, so confirm a specific address with USPS.'
-        fq.append((f'What is the ZIP code for {nm}, Nevada?', a, None))
-    fq.append((f'What area code does {nm} use?', (
-        f"{nm} uses area codes 702 and 725, which overlay each other across Clark County, so local calls need all ten digits." if cty == 'Clark'
-        else f"{nm} uses area code 775, which covers all of Nevada outside Clark County."), None))
-    if tzs != ['America/Los_Angeles']:
-        fq.append((f'What time zone is {nm} in?', f"{nm} keeps {' / '.join(TZ_NAME.get(t, t) for t in tzs)}, unlike most of Nevada, which is on Pacific Time.", None))
-    for hub in ('Las Vegas', 'Reno'):
-        if nm == hub: continue
-        h = next(x for x in PLACES if x['name'] == hub)
-        d = miles(p, h)
-        if d < 450:
-            fq.append((f'How far is {nm} from {hub}?', f"{nm} is about {d:.0f} miles from {hub} in a straight line. Driving distance is longer and depends on the route.", None))
-            break
+        fq.append((f'What is the ZIP code for {nm}, Tennessee?', a, None))
+    ac = area_codes(p)
+    if ac:
+        if set(ac) >= {'615', '629'}:
+            a = f"{nm} uses area codes {' and '.join(ac)}. Area codes 615 and 629 overlay each other, so local calls need all ten digits."
+        else:
+            a = f"{nm} uses area code{'s' if len(ac) > 1 else ''} {' and '.join(ac)}."
+        fq.append((f'What area code does {nm} use?', a, None))
+    tz = TZ_NAME[tzs[0]]
+    fq.append((f'What time zone is {nm} in?', f"{nm} is on {tz}. " + (
+        'East Tennessee keeps Eastern Time, while Middle and West Tennessee and a few southeastern counties keep Central Time.' if tz == 'Eastern Time'
+        else 'Middle and West Tennessee keep Central Time; most of East Tennessee is one hour ahead on Eastern Time.'), None))
+    if nm not in HUBS:
+        d, h = min((miles(p, x), x) for x in PLACES if x['name'] in HUBS)
+        fq.append((f'How far is {nm} from {h["name"]}?', f"{nm} is about {d:.0f} miles from {h['name']} in a straight line. Driving distance is longer and depends on the route.", None))
     if near:
         d, o = near[0]
-        fq.append((f'What towns are near {nm}?', f"The closest is {o['name']}, about {d:.0f} miles away. Others nearby include {', '.join(x['name'] for _, x in near[1:4])}.", None))
-    dist = SCHOOL_DISTRICTS[cty]
-    fq.append((f'What school district serves {nm}?', f"Public schools in {nm} are run by the {dist[0]}; Nevada has one school district per county. The school a student attends depends on the home address.",
-               f"Public schools in {e(nm)} are run by the {a_ext(dist[1], e(dist[0]))}; Nevada has one school district per county. The school a student attends depends on the home address."))
-    a = ("Nevada has no state personal income tax. Sales tax is 6.85% at minimum statewide and higher in some counties (8.375% in Clark County). "
+        fq.append((f'What towns are near {nm}?', f"The closest is {pname(o)}, about {d:.0f} miles away. Others nearby include {and_list(pname(x) for _, x in near[1:4])}.", None))
+    ds = place_districts(p)
+    if ds:
+        t = f"Public schools in and around {nm} are run by {district_name(ds[0])}"
+        h = f"Public schools in and around {e(nm)} are run by {district_link(ds[0])}"
+        if len(ds) > 1:
+            t += f"; some addresses are served by {district_name(ds[1])}"; h += f"; some addresses are served by {district_link(ds[1])}"
+        tail = '. The school a student attends depends on the home address.'
+        fq.append((f'What school district serves {nm}?', t + tail, h + tail))
+    a = ("Tennessee has no state income tax on wages or salaries. The state sales tax is 7% (4% on groceries), and counties and cities add a local rate of up to 2.75%. "
          "Housing is the biggest cost difference between towns.")
-    fq.append((f'What is the cost of living in {nm}, Nevada?', a + ' See our moving guide for more on taxes and costs.',
-               e(a) + ' See our <a href="/moving-to-nevada/#costs">Nevada moving guide</a> for more on taxes and costs.'))
-    fq.append((f'How soon do I need a Nevada license and plates after moving to {nm}?',
-               "New residents must get a Nevada driver's license and register their vehicles within 30 days of moving to the state.", None))
+    fq.append((f'What is the cost of living in {nm}, Tennessee?', a + ' See our moving guide for more on taxes and costs.',
+               e(a) + ' See our <a href="/moving-to-tennessee/#costs">Tennessee moving guide</a> for more on taxes and costs.'))
+    fq.append((f'How soon do I need a Tennessee license and plates after moving to {nm}?',
+               "New residents must get a Tennessee driver's license within 30 days of becoming residents, and should register their vehicles with the county clerk within 30 days as well.", None))
     return fq
 
 
 def place_page(p):
-    nm, cty = p['name'], p['county']; reg = REGION_OF[cty]; x = CUSTOM.get(nm, {})
-    path = f'/cities/{slug(nm)}/'
+    nm, cty = p['name'], p['county']; reg = REGION_OF[cty]; x = CUSTOM.get(nm, {}) if 'label' not in p else {}
+    path = f'/cities/{p["slug"]}/'
     zl, tzs = zips_for(p)
     near = sorted(((miles(p, o), o) for o in PLACES if o is not p), key=lambda t: t[0])[:8]
     pop = n(p['pop2020'])
-    rows = [('County', county_link(cty) if cty != 'Carson City' else 'Independent city (county-equivalent)'),
-            ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
+    ac = area_codes(p)
+    rows = [('County', county_link(cty)), ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
     if p.get('est2024'): rows.append(('Population estimate (2024)', n(p['est2024'])))
     if p.get('pop2010') and p['type'] == 'city': rows.append(('Population (2010 Census)', f"{n(p['pop2010'])} ({e(p['change'])} by 2020)"))
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
     if p.get('elev_ft'): rows.append(('Elevation', f"{n(p['elev_ft'])} ft"))
-    if p.get('incorporated'): rows.append(('Incorporated', e(p['incorporated'])))
     if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
-    rows.append(('Area code' if cty != 'Clark' else 'Area codes', ' and '.join(area_codes(cty)) + ' (<a href="/nevada-area-codes/">Nevada area codes</a>)'))
-    rows.append(('Time zone', ' / '.join(TZ_NAME.get(t, t) for t in tzs)))
+    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', ' and '.join(ac) + ' (<a href="/tennessee-area-codes/">Tennessee area codes</a>)'))
+    rows.append(('Time zone', TZ_NAME[tzs[0]]))
     if p.get('website'): rows.append(('Official website', a_ext(p['website'], e(host(p['website'])))))
-    if TRANSIT.get(cty): rows.append(('Public transit', a_ext(TRANSIT[cty][1], e(TRANSIT[cty][0]))))
+    if TRANSIT_PLACE.get(nm): rows.append(('Public transit', a_ext(TRANSIT_PLACE[nm][1], e(TRANSIT_PLACE[nm][0]))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
 
-    lead = (f'{e(nm)} is an {e(place_kind(p))} in {county_link(cty) if cty != "Carson City" else "western Nevada"}, in the {region_link(reg)} region, '
-            f'with {pop} residents at the 2020 Census.' if nm != 'Carson City' else
-            f'Carson City is Nevada\'s capital and an independent consolidated city in the {region_link(reg)} region, with {pop} residents at the 2020 Census.')
-    if p['type'] == 'cdp' and nm != 'Carson City':
+    art = 'an' if place_kind(p)[0] in 'aeiou' else 'a'
+    if nm == 'Nashville':
+        lead = f'Nashville is the capital of Tennessee and its largest city, governed together with Davidson County as Metro Nashville, in the {region_link(reg)} region, with {pop} residents at the 2020 Census.'
+    elif nm in CONSOLIDATED:
+        lead = f'{e(nm)} shares a consolidated metropolitan government with {county_link(cty)}, in the {region_link(reg)} region, with {pop} residents at the 2020 Census.'
+    else:
+        lead = f'{e(nm)} is {art} {e(place_kind(p))} in {county_link(cty)}, in the {region_link(reg)} region, with {pop} residents at the 2020 Census.'
+    if p['type'] == 'cdp':
         lead += f' Because it is not incorporated, {e(county_label(cty))} runs local services such as roads, policing and planning.'
-    bg = PLACE_ABOUT.get(nm)
+    bg = PLACE_ABOUT.get(p['slug'])
     about = f'<p>{lead}</p>' + (f'<p>{bg}</p>' if bg else '') + f'<p>{place_story(p, cty)}</p>'
 
-    el = electric(p)
-    el_html = ' or '.join(a_ext(u, e(t)) for t, u in el)
-    dist = SCHOOL_DISTRICTS[cty]
+    el_html = ' or '.join(a_ext(u, e(t)) for t, u in electric(p))
+    ds = place_districts(p)
     hs = nearby_high_schools(p)
     hs_html = ''.join(f'<li>{a_ext("https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=" + s["ncessch"], e(title_case_school(s["school_name"])))}'
-                      f' <span class="m">{d:.1f} mi{", charter" if s.get("charter") == 1 else ""}</span></li>' for d, s in hs)
+                      f' <span class="m">{d:.1f} mi</span></li>' for d, s in hs)
     attractions = ''
     if x.get('attractions'):
         attractions = (f'<h2 id="things-to-do">Things to do in {e(nm)}</h2><ul class="list">' + ''.join(
             f'<li>{a_ext(u, e(t)) if u else "<strong>" + e(t) + "</strong>"}<span>{e(dsc)}</span></li>' for t, u, dsc in x['attractions']) + '</ul>')
     employers = x.get('employers')
+    water = (f'the City of {e(nm)}' if p['kind'] == 'city' else f'the Town of {e(nm)}' if p['kind'] == 'town' else 'a local utility district or nearby city')
+    if nm in CONSOLIDATED: water = f'Metro {e(nm)}' if nm == 'Nashville' else f'the {e(nm)} metro government or a local utility district'
     moving = (f'<h2 id="moving">Moving to {e(nm)}</h2><div class="ledger">'
-              f'<section><h3>Utilities</h3><ul><li>Electricity: {el_html} (confirm by address)</li><li>Natural gas: {gas(cty)}</li>'
-              f'<li>Water, sewer and trash: {"the City of " + e(nm) if p["type"] == "city" else e(county_label(cty)) + " or a local water district"}</li>'
+              f'<section><h3>Utilities</h3><ul><li>Electricity: {el_html} (confirm by address; TVA supplies the power)</li><li>Natural gas: {gas(p)}</li>'
+              f'<li>Water and sewer: {water} (confirm by address)</li>'
               f'<li>Internet: compare providers on the {a_ext(L["fcc"], "FCC broadband map")}</li></ul></section>'
-              f'<section><h3>Schools</h3><ul><li>District: {a_ext(dist[1], e(dist[0]))}</li>'
+              f'<section><h3>Schools</h3><ul>' + ''.join(f'<li>{"District" if i == 0 else "Also serving the area"}: {district_link(lid)}</li>' for i, lid in enumerate(ds))
               + (f'<li>Nearest public high schools:<ul class="sub">{hs_html}</ul></li>' if hs_html else '')
               + f'<li>{a_ext(L["nces"], "Look up the schools for an address (NCES)")}</li></ul></section>'
-              f'<section><h3>Car and license</h3><ul><li>Nevada license and registration within <strong>30 days</strong> of moving</li>'
-              f'<li>{a_ext(L["dmv_new"], "DMV new resident guide")}</li><li>Most vehicles need a smog check in the Las Vegas and Reno areas</li></ul></section>'
+              f'<section><h3>Car and license</h3><ul><li>Tennessee driver\'s license within <strong>30 days</strong> of becoming a resident</li>'
+              f'<li>Register your vehicle with the {e(county_label(cty))} Clerk</li>'
+              f'<li>{a_ext(L["dl_new"], "Driver Services new resident guide")}</li><li>No emissions test is required anywhere in Tennessee</li></ul></section>'
               f'<section><h3>Jobs</h3><ul>' + (f'<li>Major employers: {e(employers)}</li>' if employers else '')
-              + f'<li>{a_ext(L["employnv"], "EmployNV job board")}</li><li>{a_ext(L["detr"], "Nevada DETR")} (unemployment and job training)</li></ul></section>'
+              + f'<li>{a_ext(L["jobs4tn"], "Jobs4TN job board")}</li><li>{a_ext(L["labor"], "Tennessee Department of Labor")} (unemployment and job training)</li></ul></section>'
               f'<section><h3>Voting</h3><ul><li>{a_ext(L["register"], "Register to vote online")}</li>'
-              f'<li>Active registered voters are mailed a ballot unless they opt out</li>'
-              + (f'<li>{a_ext(COUNTY[cty]["website"], e(county_label(cty)) + " website")} (clerk and elections)</li>' if COUNTY[cty].get('website') else '')
+              f'<li>Bring a government photo ID to vote; absentee voting by mail requires a reason or age 60+</li>'
+              + (f'<li>{a_ext(COUNTY[cty]["website"], e(county_label(cty)) + " website")}</li>' if COUNTY[cty].get('website') else '')
               + f'</ul></section>'
-              f'<section><h3>Help and health care</h3><ul><li>{a_ext(L["access_nv"], "Access Nevada")} for SNAP and Medicaid</li>'
-              f'<li>{a_ext(L["healthlink"], "Nevada Health Link")} for health insurance</li><li>{a_ext(L["nv211"], "Nevada 211")}, or dial 211</li></ul></section></div>')
-    near_html = ''.join(f'<li><a href="/cities/{slug(o["name"])}/">{e(o["name"])}</a><span>{d:.0f} mi, pop. {n(o["pop2020"])}</span></li>' for d, o in near[:6])
+              f'<section><h3>Help and health care</h3><ul><li>{a_ext(L["dhs"], "Tennessee Department of Human Services")} for SNAP</li>'
+              f'<li>{a_ext(L["tenncare"], "TennCare")} (Medicaid) or {a_ext(L["healthcare_gov"], "HealthCare.gov")} for health insurance</li><li>{a_ext(L["tn211"], "Tennessee 211")}, or dial 211</li></ul></section></div>')
+    near_html = ''.join(f'<li>{plink(o)}<span>{d:.0f} mi, pop. {n(o["pop2020"])}</span></li>' for d, o in near[:6])
     fq = place_faq(p, near)
-    fq = fq + local_guide.faq(slug(nm))
-    faq_html, faq_ld = faq_block(fq, f'{e(nm)}, Nevada: common questions')
+    fq = fq + local_guide.faq(p['slug'])
+    faq_html, faq_ld = faq_block(fq, f'{e(nm)}, Tennessee: common questions')
     local = []
-    if p.get('website'): local.append(a_ext(p['website'], f'{"City" if p["type"] == "city" else "Town"} of {e(nm)} official website'))
-    if COUNTY[cty].get('website') and cty != 'Carson City': local.append(a_ext(COUNTY[cty]['website'], f'{e(county_label(cty))} official website'))
+    if p.get('website'): local.append(a_ext(p['website'], f'{"Town" if p["kind"] == "town" else "City"} of {e(nm)} official website'))
+    if COUNTY[cty].get('website') and nm not in CONSOLIDATED: local.append(a_ext(COUNTY[cty]['website'], f'{e(county_label(cty))} official website'))
     if p.get('wiki_url'): local.append(a_ext(p['wiki_url'], f'{e(nm)} on Wikipedia'))
     links = '<ul class="links">' + ''.join(f'<li>{x_}</li>' for x_ in local + [a_ext(u, t) for t, u in STATE_LINKS]) + '</ul>'
 
     tagline = x.get('tagline') or f'{place_kind(p).capitalize()} in {county_label(cty)}'
-    pills = (f'<span>Pop. {pop}</span><span>{e(county_label(cty))}</span>' +
-             ('<span>State capital</span>' if nm == 'Carson City' else '<span>County seat</span>' if COUNTY[cty]['seat'] == nm else ''))
+    pills = (f'<span>Pop. {pop}</span><span>{e(county_label(cty))}</span><span>{TZ_NAME[tzs[0]]}</span>' +
+             ('<span>State capital</span>' if nm == 'Nashville' else '<span>County seat</span>' if COUNTY[cty]['seat'] == nm else ''))
     nz = len(zl)
     title = place_title(p, nz)
-    desc = fit_desc(f'{nm}, Nevada: {pop} residents (2020 Census), {county_label(cty)}.',
+    desc = fit_desc(f'{nm}, Tennessee: {pop} residents (2020 Census), {county_label(cty)}.',
                     f'ZIP code{"s" if nz != 1 else ""}, schools, weather,' if nz else 'Schools, weather,',
-                    'things to do,' if x.get('attractions') else '', 'nearby towns and moving tips.', f'Updated guide to {nm}, NV.')
+                    'things to do,' if x.get('attractions') else '', 'nearby towns and moving tips.', f'Guide to {nm}, TN.')
     crumbs = [('Home', '/'), ('Cities & towns', '/cities/'), (county_label(cty), f'/counties/{slug(cty)}/'), (nm, path)]
-    ld_city = {'@context': 'https://schema.org', '@type': 'City' if p['type'] == 'city' else 'Place', 'name': f'{nm}, Nevada', 'url': BASE_URL + path,
+    ld_city = {'@context': 'https://schema.org', '@type': 'City' if p['type'] == 'city' else 'Place', 'name': f'{nm}, Tennessee', 'url': BASE_URL + path,
                'geo': {'@type': 'GeoCoordinates', 'latitude': p['lat'], 'longitude': p['lon']},
-               'containedInPlace': {'@type': 'AdministrativeArea', 'name': f'{county_label(cty)}, Nevada'}}
+               'containedInPlace': {'@type': 'AdministrativeArea', 'name': f'{county_label(cty)}, Tennessee'}}
     same = [u for u in (p.get('wiki_url'), p.get('website')) if u]
     if same: ld_city['sameAs'] = same
-    toc = [('About', 'about'), ('Quick facts', 'facts'), ('Weather', 'weather')] + ([('Photos', 'photos')] if gallery(p, nm) else []) \
-        + local_guide.toc(slug(nm), nm) \
+    gal = gallery(p, nm, p['slug'])
+    toc = [('About', 'about'), ('Quick facts', 'facts'), ('Weather', 'weather')] + ([('Photos', 'photos')] if gal else []) \
+        + local_guide.toc(p['slug'], nm) \
         + ([('Things to do', 'things-to-do')] if attractions else []) + [('Moving', 'moving'), ('Nearby', 'nearby'), ('FAQ', 'faq')]
     return (head(title, desc, path, 'article', p.get('image'), (ld_city, crumbs_ld(crumbs), faq_ld))
-            + header('/cities/') + hero(f'{e(nm)}, Nevada', e(tagline), pills, nm, crumbs)
+            + header('/cities/') + hero(f'{e(nm)}, Tennessee', e(tagline), pills, p['slug'], crumbs)
             + '<main id="main" class="wrap page">' + toc_html(toc)
             + f'<div class="body"><h2 id="about">About {e(nm)}</h2><div class="prose">{about}</div>'
             + f'<h2 id="facts">Quick facts</h2><div class="facts"><table>{facts}</table>{locator_map(p["lat"], p["lon"], nm, cty)}</div>'
-            + weather(nm, p['lat'], p['lon'], tzs[0]) + gallery(p, nm) + local_guide.render(slug(nm), e(nm), h2_class='lg') + attractions + moving
-            + (f'<h2 id="guides">{e(nm)} in our guides</h2>' + blog.cards(CITY_POSTS[slug(nm)][:4], e) if CITY_POSTS.get(slug(nm)) else '')
+            + weather(nm, p['lat'], p['lon'], tzs[0]) + gal + local_guide.render(p['slug'], e(nm), h2_class='lg') + attractions + moving
+            + (f'<h2 id="guides">{e(nm)} in our guides</h2>' + blog.cards(CITY_POSTS[p['slug']][:4], e) if CITY_POSTS.get(p['slug']) else '')
             + f'<h2 id="nearby">Towns near {e(nm)}</h2><ul class="near">{near_html}</ul>'
             + faq_html + f'<h2 id="links">Official links</h2>{links}</div></main>'
             + footer(' Population: U.S. Census Bureau. Schools: NCES Common Core of Data.'))
@@ -603,125 +652,138 @@ def county_page(k):
     nm = k['name']; lab = county_label(nm); reg = REGION_OF[nm]
     path = f'/counties/{slug(nm)}/'
     members = sorted([p for p in PLACES if p['county'] == nm], key=lambda x: -x['pop2020'])
-    in_places = sum(p['pop2020'] for p in members)
-    dist = SCHOOL_DISTRICTS[nm]
-    rows = [('Region', region_link(reg)), ('County seat', (f'<a href="/cities/{slug(k["seat"])}/">{e(k["seat"])}</a>' if any(p['name'] == k['seat'] for p in PLACES) else e(k['seat'])) or 'n/a'),
-            ('Established', e(k['est']) or 'n/a'), ('Population (2020 Census)', n(k['pop2020']))]
+    in_places = sum(p['pop2020'] for p in members if p['type'] == 'city')
+    ds = county_districts(nm)
+    sp = seat_place(k)
+    ac = county_area_codes(nm)
+    tz = TZ_NAME[county_tz(nm)]
+    rows = [('Region', region_link(reg)), ('County seat', plink(sp) if sp else (e(k['seat']) or 'n/a')), ('Population (2020 Census)', n(k['pop2020']))]
     if k.get('est2024'): rows.append(('Population estimate (2024)', n(k['est2024'])))
-    rows += [('Share of Nevada', f"{k['pop2020'] / STATE_POP2020 * 100:.1f}%"), ('Land area', f"{n(k['land_sqmi'])} sq mi"),
+    rows += [('Share of Tennessee', f"{k['pop2020'] / STATE_POP2020 * 100:.1f}%"), ('Land area', f"{n(k['land_sqmi'])} sq mi"),
              ('Density', f"{k['pop2020'] / k['land_sqmi']:,.1f} people per sq mi"),
-             ('Cities and towns', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
-             ('School district', a_ext(dist[1], e(dist[0]))), ('Area code' if nm != 'Clark' else 'Area codes', ' and '.join(area_codes(nm)))]
+             ('Cities, towns and communities', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
+             ('School district' if len(ds) == 1 else 'School districts', ', '.join(district_link(lid) for lid in ds) or 'n/a'), ('Time zone', tz)]
+    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', ' and '.join(ac)))
     if k.get('website'): rows.append(('Official website', a_ext(k['website'], e(host(k['website'])))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
-    lst = ''.join(f'<li><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a><span>{"city" if p["type"] == "city" else "town"}, pop. {n(p["pop2020"])}</span></li>' for p in members)
+    lst = ''.join(f'<li>{plink(p)}<span>{"town" if p["kind"] == "town" else "city" if p["type"] == "city" else "community (CDP)"}, pop. {n(p["pop2020"])}</span></li>' for p in members)
     rank = sorted(COUNTIES, key=lambda c: -c['pop2020']).index(k) + 1
     area_rank = sorted(COUNTIES, key=lambda c: -c['land_sqmi']).index(k) + 1
-    fq = [(f'What is the population of {lab}, Nevada?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, the {ordinal(rank)} most of Nevada's 17 counties."
+    fq = [(f'What is the population of {lab}, Tennessee?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, the {ordinal(rank)} most of Tennessee's 95 counties."
            + (f" The 2024 estimate is {n(k['est2024'])}." if k.get('est2024') else ''), None),
-          (f'What is the county seat of {lab}?', 'Carson City is an independent city and serves as its own seat of government.' if nm == 'Carson City'
-           else f"The county seat is {k['seat']}.", None),
-          (f'How big is {lab}?', f"{lab} covers about {n(k['land_sqmi'])} square miles of land, the {ordinal(area_rank)} largest of Nevada's counties.", None),
-          (f'What cities and towns are in {lab}?', (f"{lab} includes {', '.join(p['name'] for p in members[:8])}" + (f" and {len(members) - 8} other communities." if len(members) > 8 else '.')) if members else 'None are listed.', None),
-          (f'What school district serves {lab}?', f"The {dist[0]} runs public schools across the whole county.", None)]
-    if members:
-        fq.append((f'How many people in {lab} live in a city or town?', f"About {in_places / k['pop2020'] * 100:.0f}% of residents live inside a city or census-designated town; the rest live in rural areas outside them.", None))
+          (f'What is the county seat of {lab}?', f"The county seat is {k['seat']}." if k.get('seat') else 'See the county website.', None),
+          (f'How big is {lab}?', f"{lab} covers about {n(k['land_sqmi'])} square miles of land, the {ordinal(area_rank)} largest of Tennessee's 95 counties.", None),
+          (f'What cities and towns are in {lab}?', ((f"{lab} includes {', '.join(pname(p) for p in members[:8])} and {len(members) - 8} other communities.") if len(members) > 8 else f"{lab} includes {and_list(pname(p) for p in members)}.") if members else 'No incorporated cities or census-designated places are listed.', None),
+          (f'What time zone is {lab} in?', f"{lab} is on {tz}.", None)]
+    if ds:
+        fq.append((f'What school district serves {lab}?', (f"{district_name(ds[0])} runs the public schools." if len(ds) == 1 else
+                   f"Public schools are run by {', '.join(district_name(lid) for lid in ds[:-1])} and {district_name(ds[-1])}. Which one serves a home depends on the address."), None))
+    if members and nm not in CONSOLIDATED.values():
+        fq.append((f'How many people in {lab} live in a city or town?', f"About {in_places / k['pop2020'] * 100:.0f}% of residents live inside an incorporated city or town; the rest live in unincorporated areas served by the county.", None))
     faq_html, faq_ld = faq_block(fq, f'{e(lab)}: common questions')
     bg = PLACE_ABOUT.get('County:' + nm)
-    about = f'<p>{e(lab)} is in Nevada\'s {region_link(reg)} region.</p>' + (f'<p>{bg}</p>' if bg else '')
-    title = f'{lab}, Nevada: Towns, Population, Schools & Map' if len(f'{lab}, Nevada: Towns, Population, Schools & Map') <= 60 else f'{lab}, NV: Towns, Population & Map'
-    desc = fit_desc(f'{lab}, Nevada guide: {n(k["pop2020"])} residents at the 2020 Census' + (f', county seat {k["seat"]}.' if nm != 'Carson City' else '.'),
-                    f'All {len(members)} cities and towns, schools, map, facts and FAQs.', 'Plan a move or a visit.')
+    about = (f'<p>{e(lab)} is in the {region_link(reg)} region of Tennessee, on {tz}. ' + (f'Its county seat is {plink(sp) if sp else e(k["seat"])}, and ' if k.get('seat') else '')
+             + f'it had {n(k["pop2020"])} residents at the 2020 Census.</p>' + (f'<p>{bg}</p>' if bg else ''))
+    title = next((t for t in (f'{lab}, Tennessee: Towns, Population, Schools & Map', f'{lab}, TN: Towns, Population, Schools & Map', f'{lab}, TN: Towns, Population & Map') if len(t) <= 60), f'{lab}, TN: Towns & Map')
+    desc = fit_desc(f'{lab}, Tennessee guide: {n(k["pop2020"])} residents at the 2020 Census' + (f', county seat {k["seat"]}.' if k.get('seat') else '.'),
+                    f'All {len(members)} cities, towns and communities, schools, map, facts and FAQs.', 'Plan a move or a visit.')
     crumbs = [('Home', '/'), ('Counties', '/counties/'), (lab, path)]
     others = ''.join(f'<li><a href="/counties/{slug(c)}/">{e(county_label(c))}</a></li>' for c in REGIONS[reg]['counties'] if c != nm)
-    return (head(title, desc, path, 'article', k.get('image'), ({'@context': 'https://schema.org', '@type': 'AdministrativeArea', 'name': f'{lab}, Nevada', 'url': BASE_URL + path, 'description': desc,
-                 'geo': {'@type': 'GeoCoordinates', 'latitude': k['lat'], 'longitude': k['lon']}, 'containedInPlace': {'@type': 'State', 'name': 'Nevada', 'url': BASE_URL + '/nevada/'}}, crumbs_ld(crumbs), faq_ld))
-            + header('/counties/') + hero(f'{e(lab)}, Nevada', f'{e(n(k["pop2020"]))} residents, {e(reg)}', '', nm + ' county', crumbs)
+    return (head(title, desc, path, 'article', k.get('image'), ({'@context': 'https://schema.org', '@type': 'AdministrativeArea', 'name': f'{lab}, Tennessee', 'url': BASE_URL + path, 'description': desc,
+                 'geo': {'@type': 'GeoCoordinates', 'latitude': k['lat'], 'longitude': k['lon']}, 'containedInPlace': {'@type': 'State', 'name': 'Tennessee', 'url': BASE_URL + '/tennessee/'}}, crumbs_ld(crumbs), faq_ld))
+            + header('/counties/') + hero(f'{e(lab)}, Tennessee', f'{e(n(k["pop2020"]))} residents, {e(reg)}', '', nm + ' county', crumbs)
             + '<main id="main" class="wrap page">' + toc_html([('About', 'about'), ('Facts', 'facts'), ('Towns', 'towns'), ('FAQ', 'faq')])
             + f'<div class="body"><h2 id="about">About {e(lab)}</h2><div class="prose">{about}</div>'
             + f'<h2 id="facts">Quick facts</h2><div class="facts"><table>{facts}</table>{locator_map(k["lat"], k["lon"], lab, nm)}</div>'
-            + f'<h2 id="towns">Cities and towns in {e(lab)}</h2>' + (f'<ul class="near">{lst}</ul>' if lst else '<p>No incorporated cities or census-designated towns.</p>')
+            + f'<h2 id="towns">Cities and towns in {e(lab)}</h2>' + (f'<ul class="near">{lst}</ul>' if lst else '<p>No incorporated cities or census-designated places.</p>')
             + faq_html + (f'<h2>Other counties in the {e(reg)} region</h2><ul class="links">{others}</ul>' if others else '') + '</div></main>'
-            + footer(' Population and area: U.S. Census Bureau.'))
+            + footer(' Population and area: U.S. Census Bureau. Schools: NCES Common Core of Data.'))
 
 
 # ================================================================ index pages
 def cities_index():
     letters = sorted({p['name'][0] for p in PLACES})
     groups = ''.join(f'<h2 id="l-{c}">{c}</h2><ul class="near az">' + ''.join(
-        f'<li data-n="{e(p["name"].lower())}"><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a><span>{e(county_label(p["county"]))}, pop. {n(p["pop2020"])}</span></li>'
+        f'<li data-n="{e(p["name"].lower())}">{plink(p)}<span>{e(county_label(p["county"]))}, pop. {n(p["pop2020"])}</span></li>'
         for p in PLACES if p['name'][0] == c) + '</ul>' for c in letters)
     alpha = ''.join(f'<a href="#l-{c}">{c}</a>' for c in letters)
-    top = ''.join(f'<tr><td>{i}</td><td><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a></td><td>{e(county_label(p["county"]))}</td><td>{"City" if p["type"] == "city" else "Town (CDP)"}</td><td class="r">{n(p["pop2020"])}</td></tr>'
+    kind = lambda p: 'Town' if p['kind'] == 'town' else 'City' if p['type'] == 'city' else 'CDP'
+    top = ''.join(f'<tr><td>{i}</td><td>{plink(p)}</td><td>{e(county_label(p["county"]))}</td><td>{kind(p)}</td><td class="r">{n(p["pop2020"])}</td></tr>'
                   for i, p in enumerate(RANKED[:25], 1))
     js = ("<script>(function(){var q=document.getElementById('q');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();"
           "document.querySelectorAll('.az li').forEach(function(li){li.hidden=v&&li.dataset.n.indexOf(v)<0});"
           "document.querySelectorAll('.az').forEach(function(u){var h=u.previousElementSibling;var any=[].some.call(u.children,function(l){return !l.hidden});u.hidden=!any;h.hidden=!any})})})();</script>")
     nc = sum(p['type'] == 'city' for p in PLACES)
-    title = 'List of Cities in Nevada: All 133 Cities & Towns A–Z'
-    desc = fit_desc(f'Every Nevada city and town: the {nc} incorporated cities and {len(PLACES) - nc} census-designated towns, with population, county and a guide to each one.', 'Search by name.')
+    ntown = sum(p['kind'] == 'town' for p in PLACES)
+    title = f'List of Cities in Tennessee: All {len(PLACES)} Cities & Towns A–Z'
+    desc = fit_desc(f'Every Tennessee city and town: the {nc} incorporated cities and towns and {len(PLACES) - nc} census-designated places, with population, county and a guide to each.', 'Search by name.')
     crumbs = [('Home', '/'), ('Cities & towns', '/cities/')]
-    body = (f'<div class="prose"><p>Nevada has only {nc} incorporated cities, counting Carson City. Many of its biggest communities, including '
-            f'Paradise, Spring Valley, Enterprise and Sunrise Manor around the Las Vegas Strip, are unincorporated towns that the Census Bureau '
-            f'counts as census-designated places (CDPs). This directory covers all {len(PLACES)} of them.</p></div>'
-            f'<label class="search"><span>Find a city or town</span><input id="q" type="search" autocomplete="off" placeholder="Type a name, e.g. Pahrump"></label>'
+    body = (f'<div class="prose"><p>Tennessee has {nc} incorporated municipalities: {nc - ntown} cities and {ntown} towns, counting the consolidated '
+            f'metro governments of Nashville, Hartsville and Lynchburg. The Census Bureau also counts {len(PLACES) - nc} unincorporated communities as census-designated places (CDPs), '
+            f'such as Halls and Seymour near Knoxville and Fairfield Glade on the Cumberland Plateau. This directory covers all {len(PLACES)} of them.</p></div>'
+            f'<label class="search"><span>Find a city or town</span><input id="q" type="search" autocomplete="off" placeholder="Type a name, e.g. Cookeville"></label>'
             f'<nav class="alpha" aria-label="Jump to letter">{alpha}</nav>{groups}'
-            f'<h2 id="largest">The 25 largest places in Nevada</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th>#</th><th>Name</th><th>County</th><th>Type</th><th class="r">Population (2020)</th></tr></thead><tbody>{top}</tbody></table></div>')
-    items = [{'@type': 'ListItem', 'position': i, 'name': f'{p["name"]}, Nevada', 'url': f'{BASE_URL}/cities/{slug(p["name"])}/'} for i, p in enumerate(PLACES, 1)]
-    coll = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'List of Cities in Nevada', 'description': desc, 'url': BASE_URL + '/cities/',
-            'about': {'@type': 'State', 'name': 'Nevada', 'url': BASE_URL + '/nevada/'}, 'mainEntity': {'@type': 'ItemList', 'name': 'Cities and towns in Nevada', 'numberOfItems': len(items), 'itemListElement': items}}
-    return (head(title.replace('133', str(len(PLACES))), desc, '/cities/', ld_objs=(coll, crumbs_ld(crumbs))) + header('/cities/')
-            + hero('List of Cities and Towns in Nevada (A–Z)', f'{len(PLACES)} places, from Las Vegas to Jarbidge', '', 'cities index', crumbs)
+            f'<h2 id="largest">The 25 largest places in Tennessee</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th>#</th><th>Name</th><th>County</th><th>Type</th><th class="r">Population (2020)</th></tr></thead><tbody>{top}</tbody></table></div>')
+    items = [{'@type': 'ListItem', 'position': i, 'name': f'{pname(p)}, Tennessee', 'url': f'{BASE_URL}/cities/{p["slug"]}/'} for i, p in enumerate(PLACES, 1)]
+    coll = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'List of Cities in Tennessee', 'description': desc, 'url': BASE_URL + '/cities/',
+            'about': {'@type': 'State', 'name': 'Tennessee', 'url': BASE_URL + '/tennessee/'}, 'mainEntity': {'@type': 'ItemList', 'name': 'Cities and towns in Tennessee', 'numberOfItems': len(items), 'itemListElement': items}}
+    return (head(title, desc, '/cities/', ld_objs=(coll, crumbs_ld(crumbs))) + header('/cities/')
+            + hero('List of Cities and Towns in Tennessee (A–Z)', f'{len(PLACES)} places, from Memphis to Mountain City', '', 'cities index', crumbs)
             + f'<main id="main" class="wrap narrow">{body}</main>' + js + footer(' Population: U.S. Census Bureau, 2020 Census.'))
 
 
 def counties_index():
     rows = ''.join(f'<tr><td><a href="/counties/{slug(k["name"])}/">{e(county_label(k["name"]))}</a></td><td>{e(k["seat"])}</td><td>{e(REGION_OF[k["name"]])}</td>'
                    f'<td class="r">{n(k["pop2020"])}</td><td class="r">{n(k["land_sqmi"])}</td></tr>' for k in sorted(COUNTIES, key=lambda c: -c['pop2020']))
-    title = "Nevada Counties: Map and Guide to All 17"
-    desc = fit_desc("Map and guide to Nevada's 16 counties and the independent city of Carson City: county seats, population, land area, towns and school districts.", 'Pick one to start.')
+    big = max(COUNTIES, key=lambda c: c['pop2020']); small = min(COUNTIES, key=lambda c: c['pop2020'])
+    title = "Tennessee Counties: Map and Guide to All 95"
+    desc = fit_desc("Map and guide to all 95 Tennessee counties: county seats, population, land area, time zones, towns and school districts for each one.", 'Pick a county to start.')
     crumbs = [('Home', '/'), ('Counties', '/counties/')]
-    body = (f'<div class="split">{county_map()}<div class="prose"><p>Nevada is divided into 16 counties plus Carson City, an independent city '
-            f'that serves as its own county. Clark County alone holds {COUNTY["Clark"]["pop2020"] / STATE_POP2020 * 100:.0f}% of the state\'s people; '
-            f'Esmeralda County, the least populous, had {n(COUNTY["Esmeralda"]["pop2020"])} residents at the 2020 Census.</p>'
-            f'<p>Each county also runs its own school district, so the county you live in decides which district your children attend.</p></div></div>'
+    body = (f'<div class="split">{county_map()}<div class="prose"><p>Tennessee is divided into 95 counties. {e(big["name"])} County, home of Memphis, is the most populous, with '
+            f'{n(big["pop2020"])} residents at the 2020 Census, and {e(small["name"])} County is the least populous, with {n(small["pop2020"])}. '
+            f'Nashville, Hartsville and Lynchburg each share a consolidated government with their county.</p>'
+            f'<p>The 30 counties of East Tennessee keep Eastern Time; the other 65 keep Central Time. Most counties run one school system, '
+            f'and some cities run their own, so check which district serves an address.</p></div></div>'
             f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>County</th><th>Seat</th><th>Region</th><th class="r">Population (2020)</th><th class="r">Land (sq mi)</th></tr></thead><tbody>{rows}</tbody></table></div>')
     return (head(title, desc, '/counties/', ld_objs=(crumbs_ld(crumbs),)) + header('/counties/')
-            + hero("Nevada's counties", '16 counties and one independent city', '', 'counties index', crumbs)
+            + hero("Tennessee's counties", '95 counties across East, Middle and West Tennessee', '', 'counties index', crumbs)
             + f'<main id="main" class="wrap">{body}</main>' + footer(' Population and area: U.S. Census Bureau.'))
 
 
 def region_page(r):
     v = REGIONS[r]; path = f'/regions/{v["slug"]}/'
-    full = r if 'Nevada' in r else f'{r}, Nevada'
+    full = r if 'Tennessee' in r else f'{r}, Tennessee'
     members = sorted([p for p in PLACES if REGION_OF[p['county']] == r], key=lambda x: -x['pop2020'])
     pop = sum(COUNTY[c]['pop2020'] for c in v['counties'])
     land = sum(COUNTY[c]['land_sqmi'] for c in v['counties'])
     ncity = sum(p['type'] == 'city' for p in members)
-    lst = ''.join(f'<li><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a><span>{e(county_label(p["county"]))}, pop. {n(p["pop2020"])}</span></li>' for p in members)
+    lst = ''.join(f'<li>{plink(p)}<span>{e(county_label(p["county"]))}, pop. {n(p["pop2020"])}</span></li>' for p in members)
     cts = ''.join(f'<li><a href="/counties/{slug(c)}/">{e(county_label(c))}</a><span>pop. {n(COUNTY[c]["pop2020"])}</span></li>' for c in v['counties'])
-    title = f'{full}: Cities, Counties & Travel Guide' if len(f'{full}: Cities, Counties & Travel Guide') <= 60 else f'{full}: Region Guide'
-    desc = fit_desc(f'{r} region of Nevada: {n(pop)} residents across {len(v["counties"])} {"county" if len(v["counties"]) == 1 else "counties"} and {len(members)} cities and towns.',
+    title = next((t for t in (f'{full}: Cities, Counties & Travel Guide', f'{r}: Cities, Counties & Travel Guide', f'{full}: Region Guide', f'{r}: Region Guide') if len(t) <= 60), f'{r} Region Guide')
+    desc = fit_desc(f'{r} region of Tennessee: {n(pop)} residents across {len(v["counties"])} counties and {len(members)} cities, towns and communities.',
                     'What living here is like, what to see and a guide to every town.')
     crumbs = [('Home', '/'), ('Regions', '/regions/'), (r, path)]
     cnames = [county_label(c) for c in v['counties']]
-    clist = cnames[0] if len(cnames) == 1 else ', '.join(cnames[:-1]) + ' and ' + cnames[-1]
-    fq = [(f'What counties are in the {r} region?', f"The {r} region covers {clist}.", None),
-          (f'What is the population of the {r} region?', f"About {n(pop)} people lived in the region at the 2020 Census, about {pop / STATE_POP2020 * 100:.1f}% of Nevada's population.", None),
-          (f'How big is the {r} region?', f"Its {'county covers' if len(cnames) == 1 else 'counties cover'} about {n(land)} square miles of land.", None)]
+    clist = ', '.join(cnames[:-1]) + ' and ' + cnames[-1]
+    tzs = {TZ_NAME[county_tz(c)] for c in v['counties']}
+    fq = [(f'What counties are in the {r} region?', f"The {r} region covers {len(cnames)} counties: {clist}.", None),
+          (f'What is the population of the {r} region?', f"About {n(pop)} people lived in the region at the 2020 Census, about {pop / STATE_POP2020 * 100:.1f}% of Tennessee's population.", None),
+          (f'How big is the {r} region?', f"Its counties cover about {n(land)} square miles of land.", None),
+          (f'What time zone is the {r} region in?', (f"The whole region is on {tzs.pop()}." if len(tzs) == 1 else
+           f"Most of the region is on {TZ_NAME[county_tz(v['counties'][0])]}, but " + ', '.join(county_label(c) for c in v['counties'] if county_tz(c) != county_tz(v['counties'][0]))
+           + f" {'keeps' if sum(county_tz(c) != county_tz(v['counties'][0]) for c in v['counties']) == 1 else 'keep'} {TZ_NAME['America/Chicago' if county_tz(v['counties'][0]) == 'America/New_York' else 'America/New_York']}."), None)]
     if members:
         top = members[0]
-        fq.append((f'What is the largest city or town in the {r} region?',
-                   f"{top['name']} is the largest, with {n(top['pop2020'])} residents at the 2020 Census"
-                   + (", though it is an unincorporated town rather than a city." if top['type'] != 'city' else '.'), None))
+        fq.append((f'What is the largest city in the {r} region?',
+                   f"{pname(top)} is the largest, with {n(top['pop2020'])} residents at the 2020 Census.", None))
         fq.append((f'How many cities and towns are in the {r} region?',
-                   f"This guide lists {len(members)}: {ncity} incorporated {'city' if ncity == 1 else 'cities'} and {len(members) - ncity} census-designated {'town' if len(members) - ncity == 1 else 'towns'}.", None))
+                   f"This guide lists {len(members)}: {ncity} incorporated cities and towns" + (f" and {len(members) - ncity} census-designated place{'s' if len(members) - ncity != 1 else ''}." if len(members) > ncity else '.'), None))
     faq_html, faq_ld = faq_block(fq, f'{e(r)}: common questions')
     place_ld = {'@context': 'https://schema.org', '@type': 'Place', 'name': full, 'url': BASE_URL + path, 'description': desc,
-                'containedInPlace': {'@type': 'State', 'name': 'Nevada', 'url': BASE_URL + '/nevada/'},
-                'containsPlace': [{'@type': 'AdministrativeArea', 'name': f'{c}, Nevada', 'url': f'{BASE_URL}/counties/{slug(c0)}/'} for c, c0 in zip(cnames, v['counties'])]}
+                'containedInPlace': {'@type': 'State', 'name': 'Tennessee', 'url': BASE_URL + '/tennessee/'},
+                'containsPlace': [{'@type': 'AdministrativeArea', 'name': f'{c}, Tennessee', 'url': f'{BASE_URL}/counties/{slug(c0)}/'} for c, c0 in zip(cnames, v['counties'])]}
     return (head(title, desc, path, ld_objs=(place_ld, crumbs_ld(crumbs), faq_ld)) + header('/regions/')
-            + hero(e(full), f'{n(pop)} residents, {len(members)} cities and towns', '', r, crumbs)
+            + hero(e(full), f'{n(pop)} residents, {len(members)} cities, towns and communities', '', r, crumbs)
             + f'<main id="main" class="wrap"><div class="split">{county_map(v["counties"], labels=False)}<div class="prose"><p>{e(v["desc"])}</p>'
             + f'<h2>Living in {e(r)}</h2><p>{e(v["living"])}</p><h2>Visiting {e(r)}</h2><p>{e(v["visit"])}</p></div></div>'
             + f'<h2>Counties in {e(r)}</h2><ul class="near">{cts}</ul><h2>Cities and towns in {e(r)}</h2><ul class="near">{lst}</ul>'
@@ -733,12 +795,12 @@ def regions_index():
     cards = ''
     for r, v in REGIONS.items():
         pop = sum(COUNTY[c]['pop2020'] for c in v['counties'])
-        cards += (f'<li><a href="/regions/{v["slug"]}/"><b>{e(r)}</b></a><span>{n(pop)} residents, '
-                  f'{", ".join(county_label(c) for c in v["counties"])}</span><p>{e(v["desc"].split(". ")[0])}.</p></li>')
+        cards += (f'<li><a href="/regions/{v["slug"]}/"><b>{e(r)}</b></a><span>{n(pop)} residents in {len(v["counties"])} counties</span>'
+                  f'<p>{e(v["desc"].split(". ")[0])}.</p></li>')
     crumbs = [('Home', '/'), ('Regions', '/regions/')]
-    return (head('Regions of Nevada: Six Areas to Live and Explore', fit_desc('The six regions of Nevada, from Las Vegas and the Mojave to Reno-Tahoe, the Ruby Mountains and Great Basin National Park.', 'Cities, counties and what each area is like.'),
+    return (head('Regions of Tennessee: Nine Areas to Live and Explore', fit_desc('The nine regions of Tennessee, from the Tri-Cities and the Smokies to Nashville, the Upper Cumberland and Memphis.', 'Cities, counties and what each area is like.'),
                  '/regions/', ld_objs=(crumbs_ld(crumbs),)) + header('/regions/')
-            + hero('Regions of Nevada', 'Six regions, each built from whole counties', '', 'regions', crumbs)
+            + hero('Regions of Tennessee', 'Nine regions across the three Grand Divisions, each built from whole counties', '', 'regions', crumbs)
             + f'<main id="main" class="wrap"><div class="split">{county_map()}<ul class="regions">{cards}</ul></div></main>' + footer())
 
 
@@ -746,36 +808,45 @@ def zip_page():
     rows = ''
     for p in PLACES:
         zl, _ = zips_for(p)
-        if zl: rows += f'<tr><td><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a></td><td>{e(county_label(p["county"]))}</td><td>{", ".join(zl)}</td></tr>'
+        if zl: rows += f'<tr><td>{plink(p)}</td><td>{e(county_label(p["county"]))}</td><td>{", ".join(zl)}</td></tr>'
     allz = sorted({z for v in ZIPS.values() for z in v['zips']})
-    fq = [('How many ZIP codes does Nevada have?', 'Nevada ZIP codes run from 889 to 898. Las Vegas Valley codes start with 890 and 891, Reno-area codes with 894 and 895, and rural northern Nevada with 893, 894 and 898.', None),
-          ('Why does my ZIP code say Las Vegas when I live in Paradise or Spring Valley?', 'The Postal Service uses "Las Vegas" as the mailing city for most of the unincorporated valley, even though Paradise, Spring Valley, Enterprise and similar towns are separate communities governed by Clark County.', None),
+    fq = [('What ZIP codes does Tennessee use?', 'Tennessee ZIP codes run from 370 to 385. Nashville-area codes start with 370 and 372, Chattanooga with 374, Memphis with 380 and 381, Knoxville with 377 to 379, and the Tri-Cities with 376.', None),
+          ('Why does my mailing address name a different town?', 'The Postal Service names each ZIP code after its main post office, so homes outside a city limit, or in a census-designated place, often have a nearby city in their mailing address.', None),
           ('How were these ZIP codes matched to towns?', 'We used the Census Bureau\'s 2020 relationship file between ZIP Code Tabulation Areas and places, listing a ZIP code when a meaningful share of it falls inside the town. Always confirm an address with USPS.', None)]
-    faq_html, faq_ld = faq_block(fq, 'Nevada ZIP code questions')
-    crumbs = [('Home', '/'), ('ZIP codes', '/nevada-zip-codes/')]
-    return (head('Nevada ZIP Codes by City and Town', fit_desc('Nevada ZIP codes for every city and census-designated town, from Las Vegas and Henderson to Reno, Pahrump and Elko.', 'Look up a town to see the ZIP codes inside it.'),
-                 '/nevada-zip-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
-            + hero('Nevada ZIP codes', f'{len(allz)} ZIP codes across {sum(1 for p in PLACES if zips_for(p)[0])} cities and towns', '', 'zip', crumbs)
+    faq_html, faq_ld = faq_block(fq, 'Tennessee ZIP code questions')
+    crumbs = [('Home', '/'), ('ZIP codes', '/tennessee-zip-codes/')]
+    return (head('Tennessee ZIP Codes by City and Town', fit_desc('Tennessee ZIP codes for every city, town and census-designated place, from Memphis and Nashville to Knoxville, Chattanooga and Johnson City.', 'Look up a town to see its ZIP codes.'),
+                 '/tennessee-zip-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
+            + hero('Tennessee ZIP codes', f'{len(allz)} ZIP codes across {sum(1 for p in PLACES if zips_for(p)[0])} cities, towns and communities', '', 'zip', crumbs)
             + f'<main id="main" class="wrap narrow"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>City or town</th><th>County</th><th>ZIP codes</th></tr></thead><tbody>{rows}</tbody></table></div>{faq_html}</main>'
             + footer(' ZIP-to-place matching: U.S. Census Bureau 2020 ZCTA relationship file.'))
 
 
+AREA_CODES = [
+    ('901', 'Memphis and Shelby County, plus Tipton and Fayette counties.'),
+    ('731', 'West Tennessee outside the Memphis area: Jackson, Dyersburg, Union City, Paris and Martin.'),
+    ('615', 'Nashville and the surrounding Middle Tennessee counties. Area code 629 overlays it, so local calls need ten digits.'),
+    ('629', 'An overlay on the same area as 615, added in 2015. New numbers in the Nashville area can get either code.'),
+    ('931', 'The rest of Middle Tennessee around the Nashville area: Clarksville, Columbia, Cookeville, Tullahoma and Crossville.'),
+    ('865', 'Knoxville and the surrounding counties, including Oak Ridge, Maryville and the Sevier County resort towns.'),
+    ('423', 'Chattanooga and southeast Tennessee, the Tri-Cities of Johnson City, Kingsport and Bristol, and the northeast corner.'),
+]
+
+
 def area_code_page():
-    big775 = [p['name'] for p in RANKED if p['county'] != 'Clark'][:10]
-    big702 = [p['name'] for p in RANKED if p['county'] == 'Clark'][:10]
-    fq = [('What are the area codes in Nevada?', 'Nevada has three: 702 and 725, which overlay each other in Clark County, and 775 for the rest of the state.', None),
-          ('Do I need to dial 10 digits in Las Vegas?', 'Yes. Because 702 and 725 share the same area, local calls in Clark County need the area code plus the seven-digit number.', None),
-          ('Which area code is Reno?', 'Reno, Sparks, Carson City, Elko, Pahrump and every other place outside Clark County use 775.', None),
-          ('When did 775 start?', 'Area code 775 was split from 702 in 1998. Before that, 702 covered all of Nevada.', None)]
-    faq_html, faq_ld = faq_block(fq, 'Nevada area code questions')
-    crumbs = [('Home', '/'), ('Area codes', '/nevada-area-codes/')]
-    lnk = lambda names: ', '.join(f'<a href="/cities/{slug(x)}/">{e(x)}</a>' for x in names)
-    return (head('Nevada Area Codes: 702, 725 and 775 Map & Cities', fit_desc('Nevada area codes explained: 702 and 725 for Las Vegas and Clark County, 775 for Reno, Carson City and the rest of the state.', 'See which code each town uses.'),
-                 '/nevada-area-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
-            + hero('Nevada area codes', '702 and 725 in Clark County, 775 everywhere else', '', 'area codes', crumbs)
-            + f'<main id="main" class="wrap"><div class="split">{county_map(("Clark",), labels=True)}<div class="prose">'
-            + f'<h2>702 and 725: Clark County</h2><p>Area code 702 serves Las Vegas and the rest of Clark County. Area code 725 was added in 2014 as an overlay, so new numbers in the same area can get either code and every local call needs ten digits. Largest places: {lnk(big702)}.</p>'
-            + f'<h2>775: the rest of Nevada</h2><p>Area code 775 covers all 16 other county areas, from Reno and Lake Tahoe to Elko, Ely and Pahrump. Largest places: {lnk(big775)}.</p></div></div>{faq_html}</main>'
+    def biggest(code, k=8):
+        return ', '.join(plink(p) for p in [p for p in RANKED if code in area_codes(p)][:k])
+    fq = [('What are the area codes in Tennessee?', 'Tennessee has seven: 901 (Memphis), 731 (West Tennessee), 615 and 629 (Nashville area), 931 (surrounding Middle Tennessee), 865 (Knoxville) and 423 (Chattanooga and the Tri-Cities).', None),
+          ('Do I need to dial 10 digits in Nashville?', 'Yes. Because 615 and 629 share the same area, local calls there need the area code plus the seven-digit number.', None),
+          ('What area code is Memphis?', 'Memphis and most of Shelby County use 901.', None),
+          ('What area code is Knoxville?', 'Knoxville uses 865. Chattanooga, Johnson City, Kingsport and Bristol use 423.', None)]
+    faq_html, faq_ld = faq_block(fq, 'Tennessee area code questions')
+    crumbs = [('Home', '/'), ('Area codes', '/tennessee-area-codes/')]
+    secs = ''.join(f'<h2>{c}</h2><p>{e(t)} Largest places: {biggest(c)}.</p>' for c, t in AREA_CODES)
+    return (head('Tennessee Area Codes: Map and Cities for All 7 Codes', fit_desc('Tennessee area codes explained: 901 Memphis, 731 West Tennessee, 615 and 629 Nashville, 931 Middle Tennessee, 865 Knoxville and 423 Chattanooga.', 'See which code each town uses.'),
+                 '/tennessee-area-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
+            + hero('Tennessee area codes', 'Seven area codes, from 901 in Memphis to 423 in the Tri-Cities', '', 'area codes', crumbs)
+            + f'<main id="main" class="wrap narrow prose">{county_map(labels=False)}{secs}<p class="src">Area codes for each town come from the phone exchanges in its ZIP codes, so a town near a boundary can show more than one.</p>{faq_html}</main>'
             + footer())
 
 
@@ -785,42 +856,44 @@ def simple_page(path, title, desc, h1, sub, body, typ='WebPage'):
             + header() + hero(e(h1), sub, '', h1, crumbs) + f'<main id="main" class="wrap narrow prose">{body}</main>' + footer())
 
 
-ABOUT = f'''<p>Nevada Information is an independent guide to the State of Nevada. It has a page for every incorporated city and census-designated town in the state, each of the 17 counties, and six regions, plus guides for people moving to or visiting Nevada.</p>
-<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2024 estimates). School data comes from the National Center for Education Statistics. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
-<h2>What we are not</h2><p>We are not part of, or endorsed by, the State of Nevada or any city or county government. For official business, follow the government links on each page.</p>
+ABOUT = f'''<p>Tennessee Information is an independent guide to the State of Tennessee. It has a page for every incorporated city and town and every census-designated place in the state, each of the 95 counties, and nine regions, plus guides for people moving to or visiting Tennessee.</p>
+<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2024 estimates). School and district data comes from the National Center for Education Statistics. Tax, license and voting rules link to the Tennessee state agencies that publish them. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
+<h2>What we are not</h2><p>We are not part of, or endorsed by, the State of Tennessee or any city or county government. For official business, follow the government links on each page.</p>
 <h2>Corrections</h2><p>If something is out of date or wrong, <a href="/contact/">tell us</a> and we will fix it.</p>'''
-CONTACT = f'''<p>Questions, corrections and suggestions about any Nevada city, county or guide are welcome.</p>
+CONTACT = f'''<p>Questions, corrections and suggestions about any Tennessee city, county or guide are welcome.</p>
 <p>Email: <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></p>
 <p>When reporting a correction, include the page address and, if you can, a source for the right information.</p>'''
-ADVERTISE = f'''<p>Nevada Information reaches people researching a move to Nevada or planning a trip, town by town. Banner placements and sponsorships are available on city, county, region and guide pages.</p>
+ADVERTISE = f'''<p>Tennessee Information reaches people researching a move to Tennessee or planning a trip, town by town. Banner placements and sponsorships are available on city, county, region and guide pages.</p>
 <p>Email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> with the area and audience you want to reach.</p>'''
-PRIVACY = f'''<p><em>Last updated: November 20, 2026</em></p>
+ANALYTICS_TEXT = ('<h2>Analytics</h2><p>We use Google Analytics, loaded through Google Tag Manager, to count visits and see which pages are useful. It sets cookies and collects data such as your browser, approximate location and the pages you view. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out add-on</a> or by blocking cookies.</p>'
+                  if GTM_ID or ANALYTICS_ID else '<h2>Analytics</h2><p>This site does not currently use analytics or tracking cookies. If we add a visitor-counting service such as Google Analytics, this policy will say so first.</p>')
+PRIVACY = f'''<p><em>Last updated: December 12, 2026</em></p>
 <h2>Information we collect</h2><p>This site has no accounts or sign-up forms. If you email us, we keep your message and address only to reply.</p>
 <h2>Weather and fonts</h2><p>City pages request a forecast from Open-Meteo using the town's coordinates, not your location. Fonts load from Google Fonts, which receives your IP address as part of the request.</p>
-<h2>Analytics</h2><p>We use Google Analytics, loaded through Google Tag Manager, to count visits and see which pages are useful. It sets cookies and collects data such as your browser, approximate location and the pages you view. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out add-on</a> or by blocking cookies.</p>
+{ANALYTICS_TEXT}
 <h2>Advertising</h2><p>If we show ads, advertisers or ad networks may use cookies to measure them. We do not sell personal information.</p>
 <h2>Children</h2><p>This site is not directed at children under 13, and we do not knowingly collect their information.</p>
 <h2>Contact</h2><p>Questions about this policy: <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>'''
 
 
 def not_found():
-    big = ''.join(f'<li><a href="/cities/{slug(p["name"])}/">{e(p["name"])}</a></li>' for p in RANKED[:8])
-    return (head('Page Not Found | Nevada Information', 'This page does not exist. Find a Nevada city, town or county from the directory.', '/404.html', noindex=True)
+    big = ''.join(f'<li>{plink(p)}</li>' for p in RANKED[:8])
+    return (head('Page Not Found | Tennessee Information', 'This page does not exist. Find a Tennessee city, town or county from the directory.', '/404.html', noindex=True)
             + header() + hero('That page isn\'t here', 'The address may be mistyped, or the page may have moved.', '', '404')
-            + f'<main id="main" class="wrap narrow prose"><p>Try the <a href="/cities/">cities and towns directory</a> or the <a href="/counties/">county list</a>. Popular towns:</p><ul class="links">{big}</ul></main>' + footer())
+            + f'<main id="main" class="wrap narrow prose"><p>Try the <a href="/cities/">cities and towns directory</a> or the <a href="/counties/">county list</a>. Popular places:</p><ul class="links">{big}</ul></main>' + footer())
 
 
 # ================================================================ server config
-HTACCESS = r'''# Nevada Information - Apache config (for the VPS). Cloudflare Pages uses _headers / _redirects instead.
+HTACCESS = r'''# Tennessee Information - Apache config (only if the site is ever served from Apache). Cloudflare uses worker/index.js and _headers.
 Options -Indexes
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
-# one hop to https://nevadainformation.com/...
+# one hop to https://tennesseeinformation.com/...
 RewriteCond %{HTTP_HOST} ^www\. [NC,OR]
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://nevadainformation.com/$1 [R=301,L]
+RewriteRule ^(.*)$ https://tennesseeinformation.com/$1 [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+(.*?/)?index\.html[\s?]
 RewriteRule ^ /%1 [R=301,L,NE]
 </IfModule>
@@ -860,27 +933,29 @@ def main():
     def put(path, html_):
         write(path, html_); urls.append(path)
         hashes[path] = hashlib.sha256(html_.encode('utf-8')).hexdigest()
-    ctx = dict(PLACES=PLACES, COUNTIES=COUNTIES, COUNTY=COUNTY, RANKED=RANKED, REGIONS=REGIONS, REGION_OF=REGION_OF, STATE_POP2020=STATE_POP2020,
+    ctx = dict(PLACES=PLACES, COUNTIES=COUNTIES, COUNTY=COUNTY, RANKED=RANKED, REGIONS=REGIONS, REGION_OF=REGION_OF, STATE_POP2020=STATE_POP2020, STATE_EST2024=STATE_EST2024,
                head=head, header=header, footer=footer, hero=hero, crumbs_ld=crumbs_ld, faq_block=faq_block, toc_html=toc_html, county_map=county_map,
-               fit_desc=fit_desc, e=e, n=n, slug=slug, a_ext=a_ext, county_label=county_label, L=L, CUSTOM=CUSTOM, ridges=ridges, BASE_URL=BASE_URL, ARTS=ARTS, blog_block=lambda arts, title, k=4: blog.block(arts, title, e, k))
+               fit_desc=fit_desc, e=e, n=n, slug=slug, plink=plink, pname=pname, a_ext=a_ext, county_label=county_label, L=L, CUSTOM=CUSTOM, ridges=ridges,
+               BASE_URL=BASE_URL, ARTS=ARTS, county_paths=county_paths, EASTERN=EASTERN, blog_block=lambda arts, title, k=4: blog.block(arts, title, e, k))
     put('/', pages.home(ctx))
-    put('/nevada/', pages.nevada(ctx))
-    put('/moving-to-nevada/', pages.moving(ctx))
-    put('/visit-nevada/', pages.visiting(ctx))
-    put('/blog/', blog.index_page(ARTS, ctx))
-    for a in ARTS: put(f'/blog/{a["slug"]}/', blog.article_page(a, ARTS, ctx))
+    put('/tennessee/', pages.tennessee(ctx))
+    put('/moving-to-tennessee/', pages.moving(ctx))
+    put('/visit-tennessee/', pages.visiting(ctx))
+    if ARTS:
+        put('/blog/', blog.index_page(ARTS, ctx))
+        for a in ARTS: put(f'/blog/{a["slug"]}/', blog.article_page(a, ARTS, ctx))
     put('/regions/', regions_index())
     for r in REGIONS: put(f'/regions/{REGIONS[r]["slug"]}/', region_page(r))
     put('/counties/', counties_index())
     for k in COUNTIES: put(f'/counties/{slug(k["name"])}/', county_page(k))
     put('/cities/', cities_index())
-    for p in PLACES: put(f'/cities/{slug(p["name"])}/', place_page(p))
-    put('/nevada-zip-codes/', zip_page())
-    put('/nevada-area-codes/', area_code_page())
-    put('/about/', simple_page('/about/', 'About Nevada Information | Independent Nevada Guide', fit_desc('About Nevada Information: an independent, free guide to every Nevada city, town and county, with sources for every figure.', 'Who we are and how the site works.'), 'About Nevada Information', 'An independent, plain-language guide to Nevada.', ABOUT, 'AboutPage'))
-    put('/contact/', simple_page('/contact/', 'Contact Nevada Information', fit_desc('Contact Nevada Information with questions, corrections or suggestions about any Nevada city, town, county or guide.', 'We read every message.'), 'Contact us', 'Questions and corrections are welcome.', CONTACT, 'ContactPage'))
-    put('/privacy/', simple_page('/privacy/', 'Privacy Policy | Nevada Information', fit_desc('Privacy policy for nevadainformation.com: what information we collect, how cookies, analytics and third-party services are used, and your choices.'), 'Privacy policy', 'How nevadainformation.com handles information.', PRIVACY))
-    put('/advertise/', simple_page('/advertise/', 'Advertise on Nevada Information', fit_desc('Advertise on Nevada Information and reach people researching a move to Nevada or planning a trip, with placements on city, county and region pages.'), 'Advertise with us', 'Reach people planning a Nevada move or trip.', ADVERTISE))
+    for p in PLACES: put(f'/cities/{p["slug"]}/', place_page(p))
+    put('/tennessee-zip-codes/', zip_page())
+    put('/tennessee-area-codes/', area_code_page())
+    put('/about/', simple_page('/about/', 'About Tennessee Information | Independent Tennessee Guide', fit_desc('About Tennessee Information: an independent, free guide to every Tennessee city, town and county, with sources for every figure.', 'Who we are and how the site works.'), 'About Tennessee Information', 'An independent, plain-language guide to Tennessee.', ABOUT, 'AboutPage'))
+    put('/contact/', simple_page('/contact/', 'Contact Tennessee Information', fit_desc('Contact Tennessee Information with questions, corrections or suggestions about any Tennessee city, town, county or guide.', 'We read every message.'), 'Contact us', 'Questions and corrections are welcome.', CONTACT, 'ContactPage'))
+    put('/privacy/', simple_page('/privacy/', 'Privacy Policy | Tennessee Information', fit_desc('Privacy policy for tennesseeinformation.com: what information we collect, how cookies, analytics and third-party services are used, and your choices.'), 'Privacy policy', 'How tennesseeinformation.com handles information.', PRIVACY))
+    put('/advertise/', simple_page('/advertise/', 'Advertise on Tennessee Information', fit_desc('Advertise on Tennessee Information and reach people researching a move to Tennessee or planning a trip, with placements on city, county and region pages.'), 'Advertise with us', 'Reach people planning a Tennessee move or trip.', ADVERTISE))
     write('/404.html', not_found())
     # lastmod = the day a page's HTML last changed (not the build date), so search engines can trust it
     # and the IndexNow job only resubmits pages that really changed. State is kept in build/data/lastmod.json.

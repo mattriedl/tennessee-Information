@@ -1,7 +1,7 @@
 """Renders the hand-researched "local guide" section for the largest city pages.
 
 Data lives in data/city_local.json (built from data/city_local_src.py). Shared by the
-Washington, Oregon and Nevada sites; keep the three copies identical apart from DATA.
+Washington, Oregon, Nevada and Tennessee sites; keep the copies identical apart from DATA.
 """
 import json, os, re, datetime
 

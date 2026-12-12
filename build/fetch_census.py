@@ -112,6 +112,28 @@ if need(wd_path):
     json.dump(out, open(wd_path, 'w'), indent=0, ensure_ascii=False)
     print(f'wikidata: {len(out)} items', flush=True)
 
+# The three consolidated city-county governments carry a GNIS ID for the "balance" area, which Wikidata
+# links to a thin item. Point them at the city's own Wikipedia article and item instead.
+CONSOLIDATED = {'2405092': 'Nashville, Tennessee', '2405085': 'Hartsville, Tennessee', '2405090': 'Lynchburg, Tennessee'}
+wd = json.load(open(wd_path))
+if any(urllib.parse.unquote(wd.get(g, {}).get('article', '').split('/wiki/')[-1]).replace('_', ' ') != t for g, t in CONSOLIDATED.items()):
+    try:
+        for g, title in CONSOLIDATED.items():
+            q = f'''SELECT ?item ?article ?image ?website ?elev ?commons WHERE {{
+ ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name "{title}"@en.
+ OPTIONAL {{ ?item wdt:P18 ?image }} OPTIONAL {{ ?item wdt:P856 ?website }} OPTIONAL {{ ?item wdt:P2044 ?elev }} OPTIONAL {{ ?item wdt:P373 ?commons }} }}'''
+            d = json.loads(get('https://query.wikidata.org/sparql', urllib.parse.urlencode({'query': q}).encode(), 'application/sparql-results+json', tries=3))
+            o = {}
+            for b in d['results']['bindings']:
+                for k in ('item', 'article', 'image', 'website', 'elev', 'commons'):
+                    if k in b and k not in o: o[k] = b[k]['value']
+            if o.get('article'): wd[g] = o
+            time.sleep(2)
+        json.dump(wd, open(wd_path, 'w'), indent=0, ensure_ascii=False)
+        print('wikidata: consolidated cities updated', flush=True)
+    except SystemExit:
+        print('  consolidated city lookup unavailable, continuing', flush=True)
+
 # ---------------------------------------------------------------- ZIP codes
 zip_path = os.path.join(DATA, 'place_zips.json')
 if need(zip_path):

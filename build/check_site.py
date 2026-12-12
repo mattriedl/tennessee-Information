@@ -18,7 +18,7 @@ for f in pages:
     for href in re.findall(r'href="([^"]+)"', s):
         href = html.unescape(href)
         if href.startswith(('http://', 'https://')):
-            if 'nevadainformation.com' not in href and 'fonts.g' not in href: ext.setdefault(href, rel)
+            if 'tennesseeinformation.com' not in href and 'fonts.g' not in href: ext.setdefault(href, rel)
         elif href.startswith('/'):
             p = href.split('#')[0].split('?')[0]
             target = os.path.join(ROOT, p.lstrip('/'))
@@ -28,7 +28,7 @@ print(f'{len(pages)} pages, {len(ext)} distinct external links')
 
 if '--external' in sys.argv:
     def check(u):
-        req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (compatible; NevadaInformationLinkCheck/1.0)'})
+        req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (compatible; TennesseeInformationLinkCheck/1.0)'})
         try:
             with urllib.request.urlopen(req, timeout=25) as r: return u, r.status
         except urllib.error.HTTPError as e: return u, e.code

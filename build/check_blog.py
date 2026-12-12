@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SEO and quality gate for Nevada Information blog articles.
+"""SEO and quality gate for Tennessee Information blog articles.
 
   python3 build/check_blog.py <slug>   check one article (metadata, body and built page)
   python3 build/check_blog.py --all    check every article
@@ -15,9 +15,9 @@ ROOT = os.path.dirname(HERE)
 PUB = os.path.join(ROOT, 'public')
 ARTS = os.path.join(HERE, 'data', 'blog_articles.json')
 CONTENT = os.path.join(HERE, 'blog_content')
-TRUSTED = ('.gov', '.us', '.edu', 'nps.gov', 'blm.gov', 'fs.usda.gov', 'noaa.gov', 'weather.gov', 'travelnevada.com',
-           'visitlasvegas.com', 'visitrenotahoe.com', 'lvcva.com', 'census.gov', 'nvroads.com', 'rtcsnv.com', 'rtcwashoe.com')
-CATS = ('Moving to Nevada', 'Living in Nevada', 'Visiting Nevada')
+TRUSTED = ('.gov', '.us', '.edu', 'nps.gov', 'blm.gov', 'fs.usda.gov', 'noaa.gov', 'weather.gov', 'tnvacation.com',
+           'tn.gov', 'tnstateparks.com', 'tva.com', 'census.gov', 'tdot.tn.gov', 'visitmusiccity.com', 'memphistravel.com')
+CATS = ('Moving to Tennessee', 'Living in Tennessee', 'Visiting Tennessee')
 
 
 def text_of(h): return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h))).strip()
@@ -102,7 +102,7 @@ def check(slug, strict=True):
         if not os.path.exists(f): P(f'internal link {u} points to a page that does not exist')
         if not p.endswith('/') and '.' not in p.rsplit('/', 1)[-1]: W(f'internal link {u} should end with a slash')
     if len(external) < 3: P(f'cite 3+ external sources, found {len(external)}')
-    if len({u for u in external if any(t in u for t in TRUSTED)}) < 2: P('2+ external links must be official sources (.gov, NPS, BLM, LVCVA, Travel Nevada...)')
+    if len({u for u in external if any(t in u for t in TRUSTED)}) < 2: P('2+ external links must be official sources (.gov, NPS, BLM, TVA, TN Vacation...)')
     for tag in re.findall(r'<a [^>]*href="http[^"]*"[^>]*>', body):
         if 'target="_blank"' not in tag or 'rel="noopener"' not in tag: P('external links need target="_blank" rel="noopener"'); break
 
@@ -132,7 +132,7 @@ def check(slug, strict=True):
         types = [json.loads(j).get('@type') for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)]
         for t in ('Article', 'BreadcrumbList', 'FAQPage'):
             if t not in types: P(f'built page is missing {t} structured data')
-        if f'<link rel="canonical" href="https://nevadainformation.com/blog/{slug}/">' not in h: P('canonical tag missing or wrong')
+        if f'<link rel="canonical" href="https://tennesseeinformation.com/blog/{slug}/">' not in h: P('canonical tag missing or wrong')
         if len(re.findall(r'<h1', h)) != 1: P('built page must have exactly one <h1>')
         if f'/blog/{slug}/' not in open(os.path.join(PUB, 'sitemap.xml')).read(): P('article missing from sitemap.xml')
         if f'/blog/{slug}/' not in open(os.path.join(PUB, 'blog', 'index.html')).read(): P('article missing from /blog/')

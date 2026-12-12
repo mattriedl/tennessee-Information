@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Nevada Information - data assembler.
+"""Tennessee Information - data assembler.
 
 Combines the raw downloads in build/sources/ (Census, Wikidata, Wikipedia, Commons)
 into build/data/places.json and build/data/counties.json, which the site generator reads.
 
-Raw sources (re-download with build/fetch_sources.py):
-  census_raw.json   2020 Census redistricting counts (P1), 2010 Gazetteer counts, Vintage 2024 estimates,
+Raw sources (re-download with build/fetch_census.py and build/fetch_sources.py):
+  census_raw.json   2020 Census redistricting counts (P1), 2010 Census counts, Vintage 2024 estimates,
                     2020 Gazetteer place list (land area, internal point)
   county_gaz.json   2020 Gazetteer counties
-  wd.json           Wikidata per GNIS ID: Wikipedia article, image, official website, inception, elevation, seat
+  wd.json           Wikidata per GNIS ID: Wikipedia article, image, official website, elevation, seat
   wiki.json         Wikipedia lead text (REST API)
   images.json       Wikimedia Commons photos per place (author + license)
 Run: python3 build/assemble.py
@@ -30,13 +30,15 @@ wd = load('wd.json', {})
 wiki = load('wiki.json', {})
 images = load('images.json', {})
 cgaz = load('county_gaz.json', [])
-geo = json.load(open(os.path.join(DATA, 'nevada_counties_geo.json')))['counties']
+geo = json.load(open(os.path.join(DATA, 'tennessee_counties_geo.json')))['counties']
 
 # Hand-checked corrections: values Wikidata gets wrong or lacks.
 WEBSITE_FIX = {}
-# Wikidata still lists retired Clark County town-advisory-board pages (all 404) and some mismatched ones; drop them.
-DROP_SITE = ('clarkcountynv.gov/depts/', 'town-liaison')
-TZ_OVERRIDE = {'West Wendover': ['America/Denver'], 'Jackpot': ['America/Denver']}  # both keep Mountain Time by local practice
+DROP_SITE = ()
+# Census names for the consolidated city-county governments, shortened to the names people use.
+NAME_FIX = {'Nashville-Davidson metropolitan government (balance)': 'Nashville', 'Hartsville/Trousdale County': 'Hartsville',
+            'Lynchburg, Moore County metropolitan government': 'Lynchburg'}
+CITY_LSAD = ('25', '43', '00', 'MG')  # 25 city, 43 town, 00/MG consolidated governments; 57 = census-designated place
 
 
 def inside(lon, lat, ring):
@@ -80,7 +82,10 @@ def year(v):
 
 
 def clean_name(n):
-    return re.sub(r' (city|CDP)$', '', n)
+    return NAME_FIX.get(n) or re.sub(r' (city|town|CDP)$', '', n)
+
+
+def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace("'", '')).strip('-')
 
 
 places = []
@@ -98,15 +103,22 @@ for p in raw['places']:
     if pop10:
         change = f'{(pop20 - pop10) / pop10 * 100:+.1f}%'
     places.append({
-        'name': name, 'geoid': g, 'type': 'city' if p['LSAD'] in ('25', '00') else 'cdp',
+        'name': name, 'geoid': g, 'type': 'city' if p['LSAD'] in CITY_LSAD else 'cdp',
+        'kind': 'town' if p['LSAD'] == '43' else ('city' if p['LSAD'] in CITY_LSAD else 'cdp'),
         'county': county_of(lon, lat), 'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2024': est,
         'land_sqmi': float(p['ALAND_SQMI']), 'water_sqmi': float(p['AWATER_SQMI'] or 0), 'lat': lat, 'lon': lon,
-        'incorporated': year(item.get('inception')) if p['LSAD'] in ('25', '00') else '',
         'elev_ft': round(float(item['elev']) * 3.28084) if item.get('elev') else None,
         'website': '' if any(d in item.get('website', '') for d in DROP_SITE) else WEBSITE_FIX.get(name, item.get('website', '')), 'wiki_url': art or '',
         'summary': w.get('extract') or w.get('summary') or '', 'image': img, 'image_file': imgfile,
-        'photos': images.get(gn, []), 'tz_override': TZ_OVERRIDE.get(name),
+        'photos': images.get(gn, []),
     })
+
+# Two or more places share a name (Halls, Oak Grove, Walnut Grove): their pages get the county in the address.
+from collections import Counter
+dup = Counter(p['name'] for p in places)
+for p in places:
+    p['slug'] = slugify(p['name'] + (f" {p['county']} County" if dup[p['name']] > 1 else ''))
+    if dup[p['name']] > 1: p['label'] = f"{p['name']} ({p['county']} County)"
 
 pops = {k: v for k, v in raw['pop20'].items() if len(k) == 5}
 counties = []
@@ -119,7 +131,7 @@ for r in cgaz:
     counties.append({
         'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2024': raw['est'].get(g, [None])[0],
         'land_sqmi': float(r['ALAND_SQMI']), 'lat': float(r['INTPTLAT']), 'lon': float(r['INTPTLONG']),
-        'est': year(item.get('inception')), 'seat': item.get('seatLabel', ''), 'website': item.get('website', ''),
+        'seat': item.get('seatLabel', ''), 'website': item.get('website', ''),
         'wiki_url': art or '', 'summary': w.get('extract') or w.get('summary') or '', 'image': img, 'image_file': imgfile,
     })
 

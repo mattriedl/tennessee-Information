@@ -1,7 +1,7 @@
 """Picks gallery photos worth showing: drops off-topic, upsetting, private or low-value Wikimedia
 Commons images and ranks the rest so landmarks and scenery come first.
 
-Shared by the Washington, Oregon and Nevada sites; keep the copies identical.
+Shared by the Washington, Oregon, Nevada and Tennessee sites; keep the copies identical.
 Usage: pick(photos, place_name, get=lambda p: (file, caption), limit=6, exclude=set_of_files)
 """
 import re
