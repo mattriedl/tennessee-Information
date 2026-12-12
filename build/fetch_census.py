@@ -57,15 +57,22 @@ if need(raw_path):
     counties = tsv(get(G + f'2020_gaz_counties_{ST}.txt'))
     json.dump(counties, open(os.path.join(SRC, 'county_gaz.json'), 'w'), indent=0)
     pop20, pop10, est = {}, {}, {}
-    for r in census_api(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=place:*&in=state:{ST}'):
-        pop20[ST + r['place']] = [int(r['P1_001N']), r['NAME'].split(',')[0]]
-    for r in census_api(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=county:*&in=state:{ST}'):
-        pop20[ST + r['county']] = [int(r['P1_001N']), r['NAME'].split(',')[0]]
-    pop20[ST] = [int(census_api(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=state:{ST}')[0]['P1_001N']), 'Tennessee']
-    for r in census_api(f'https://api.census.gov/data/2010/dec/sf1?get=NAME,P001001&for=place:*&in=state:{ST}'):
-        pop10[ST + r['place']] = [int(r['P001001']), r['NAME'].split(',')[0]]
-    for r in census_api(f'https://api.census.gov/data/2010/dec/sf1?get=NAME,P001001&for=county:*&in=state:{ST}'):
-        pop10[ST + r['county']] = [int(r['P001001']), r['NAME'].split(',')[0]]
+    # 2020 Census counts (P1_001N) from the PL 94-171 redistricting file (legacy pipe-delimited format)
+    import zipfile
+    z = zipfile.ZipFile(io.BytesIO(get(f'https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Tennessee/{ABBR.lower()}2020.pl.zip')))
+    geo = {}
+    for line in z.read(f'{ABBR.lower()}geo2020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        if f[2] in ('040', '050', '160') and f[4] == '00': geo[f[7]] = (f[8].split('US')[-1], f[87] if len(f) > 87 else '')
+    for line in z.read(f'{ABBR.lower()}000012020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        if f[4] in geo:
+            g, name = geo[f[4]]
+            pop20[g] = [int(f[5]), name]
+    # 2010 Census counts from the 2010 Gazetteer files (POP10 column)
+    for fn in (f'Gaz_places_{ST}.txt', f'Gaz_counties_{ST}.txt'):
+        for r in tsv(get('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/' + fn)):
+            pop10[r['GEOID']] = [int(r['POP10']), r['NAME']]
     sub = csv.DictReader(io.StringIO(get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv').decode('latin-1')))
     for r in sub:
         if r['SUMLEV'] == '162': est[ST + r['PLACE']] = [int(r['POPESTIMATE2024']), r['NAME']]

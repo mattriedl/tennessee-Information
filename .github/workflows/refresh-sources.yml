@@ -55,7 +55,7 @@ jobs:
       - name: Commit changes
         if: always()
         run: |
-          git add build/sources build/data public
+          git add -A build $( [ -d public ] && echo public )
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Refresh Wikipedia and Commons data and rebuild site"
           git pull --rebase origin main
