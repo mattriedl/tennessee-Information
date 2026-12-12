@@ -208,7 +208,7 @@ def tennessee(c):
     desc = c['fit_desc']('Tennessee facts: statehood in 1796, capital Nashville, population, the three Grand Divisions, geography, time zones, area codes and state symbols, with sources.', 'A quick reference.')
     state_ld = {'@context': 'https://schema.org', '@type': 'State', 'name': 'Tennessee', 'url': c['BASE_URL'] + '/tennessee/', 'description': desc,
                 'alternateName': ['The Volunteer State'], 'containedInPlace': {'@type': 'Country', 'name': 'United States'}}
-    return (c['head']('Tennessee Facts: Capital, Population, Geography & Symbols', desc, '/tennessee/', 'article', ld_objs=(state_ld, c['crumbs_ld'](crumbs), faq_ld))
+    return (c['head']('Tennessee Facts: Fun Facts, Capital, Population & Symbols', desc, '/tennessee/', 'article', ld_objs=(state_ld, c['crumbs_ld'](crumbs), faq_ld))
             + c['header']() + c['hero']('Tennessee Facts: Capital, Population &amp; Geography', 'The Volunteer State in figures', '', 'Tennessee facts', crumbs)
             + f'<main id="main" class="wrap page">{body}</main>' + c['footer']())
 
