@@ -311,7 +311,10 @@ def gallery(item, name, key=None):
         cap = photo_filter.tidy(p.get('caption') or p['file'])
         if len(cap) > 110: cap = cap[:108].rsplit(' ', 1)[0].rstrip(',;:') + '...'
         if re.match(r'^[\w-]*\d{5,}', cap): cap = f'{name}, Tennessee'
-        credit = e(p.get('artist') or 'Wikimedia Commons') + (f', {e(p["license"])}' if p.get('license') else '')
+        who = re.sub(r'^(.+?)\1$', r'\1', (p.get('artist') or '').strip()) or 'Wikimedia Commons'
+        who = re.sub(r'\s*\((?:[^)]*@[^)]*|photographer|talk)\)', '', who).strip() or 'Wikimedia Commons'
+        if who.lower().startswith('unknown'): who = 'unknown photographer'
+        credit = e(who) + (f', {e(p["license"])}' if p.get('license') else '')
         figs.append(f'<figure><img src="{e(p["src"])}" alt="{e(cap if name.lower() in cap.lower() else cap + " in " + name + ", Tennessee")}" '
                     f'loading="lazy" width="960" height="640"><figcaption>{e(cap)}<small>Photo: {credit}, {a_ext(p["page"], "source")}</small></figcaption></figure>')
     return f'<h2 id="photos">{e(name)} in pictures</h2><div class="gallery">{"".join(figs)}</div>'
