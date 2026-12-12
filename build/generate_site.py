@@ -34,6 +34,7 @@ GTM_ID       = 'GTM-WS7ZHVF8'   # Google Tag Manager container (loads GA4 G-690E
 GTM_HEAD     = (f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>'
                 '<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag(\'js\', new Date());</script>') if GTM_ID else ''
 INDEXNOW_KEY = '2698eec829835cf78016cfccf01444b1'   # IndexNow key file served at /<key>.txt
+INDEXNOW_KEYS_EXTRA = ['206a442d121240e283bf13645e6143cc']   # OpenSEO's IndexNow key, also served at /<key>.txt
 YEAR = date.today().year
 TODAY = date.today().isoformat()
 
@@ -983,6 +984,8 @@ def main():
     write('/.assetsignore', '.htaccess\n')   # Cloudflare: don't serve the Apache config
     write('/_headers', HEADERS)
     write(f'/{INDEXNOW_KEY}.txt', INDEXNOW_KEY)
+    for extra_key in INDEXNOW_KEYS_EXTRA:
+        write(f'/{extra_key}.txt', extra_key)
     print(f'Built {len(urls)} pages into public/ ({len(PLACES)} cities and towns, {len(COUNTIES)} counties, {len(REGIONS)} regions).')
 
 
