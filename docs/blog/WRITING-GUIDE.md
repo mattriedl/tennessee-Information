@@ -17,6 +17,19 @@ The blog posts **twice a week** on purpose. In late November 2026 Google pulled 
 Matt's newest sites right after a burst of fast publishing. Fewer, clearly better articles is the response.
 Every article must earn its place.
 
+**Queued articles come first.** Before choosing a topic, look in `docs/blog/queue/`. If it holds an article
+(a pair of files named `NN-<slug>.json` and `NN-<slug>.html`), this run publishes the lowest-numbered one
+instead of researching a new topic:
+1. Re-check every date, price, hour, opening status and "this season" claim in it against the official sources
+   it cites (rule 6 still applies), and fix anything that changed or has gone stale.
+2. Set `date` and `dateModified` to today's date.
+3. Append the JSON object to `build/data/blog_articles.json`, save the HTML as `build/blog_content/<slug>.html`,
+   and delete both queue files.
+4. Build and pass every check in section 4, publish as section 5 says, and move its row in `topics.md` from
+   Queued to Published.
+This counts as the run's one article. Its information-gain points are in the queue table in `topics.md`; list
+them in the report. When the queue is empty, carry on with section 1 as usual.
+
 1. **Information gain or no article.** Before writing, read the top 5 results for the primary keyword
    (`get_serp_results`, then open them). Write down at least **3 specific things this article will give the
    reader that none of them do**: for example verified current dates, prices or hours; a comparison table built
