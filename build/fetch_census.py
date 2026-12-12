@@ -69,10 +69,16 @@ if need(raw_path):
         if f[4] in geo:
             g, name = geo[f[4]]
             pop20[g] = [int(f[5]), name]
-    # 2010 Census counts from the 2010 Gazetteer files (POP10 column)
-    for fn in (f'Gaz_places_{ST}.txt', f'Gaz_counties_{ST}.txt'):
-        for r in tsv(get('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/' + fn)):
-            pop10[r['GEOID']] = [int(r['POP10']), r['NAME']]
+    # 2010 Census counts (CENSUS2010POP) from the Vintage 2020 population estimates file
+    try:
+        for r in csv.DictReader(io.StringIO(get(f'https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/cities/SUB-EST2020_{ST}.csv', tries=3).decode('latin-1'))):
+            v = (r.get('CENSUS2010POP') or '').strip()
+            if not v.isdigit(): continue
+            if r['SUMLEV'] == '162': pop10[ST + r['PLACE']] = [int(v), r['NAME']]
+            elif r['SUMLEV'] == '050': pop10[ST + r['COUNTY']] = [int(v), r['NAME']]
+            elif r['SUMLEV'] == '040': pop10[ST] = [int(v), r['NAME']]
+    except SystemExit:
+        print('  2010 counts unavailable, continuing without them', flush=True)
     sub = csv.DictReader(io.StringIO(get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv').decode('latin-1')))
     for r in sub:
         if r['SUMLEV'] == '162': est[ST + r['PLACE']] = [int(r['POPESTIMATE2024']), r['NAME']]
