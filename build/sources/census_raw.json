@@ -1,0 +1,12994 @@
+{
+"pop20": {
+"47": [
+6910840,
+"Tennessee"
+],
+"47001": [
+77123,
+"Anderson County"
+],
+"47003": [
+50237,
+"Bedford County"
+],
+"47005": [
+15864,
+"Benton County"
+],
+"47007": [
+14913,
+"Bledsoe County"
+],
+"47009": [
+135280,
+"Blount County"
+],
+"47011": [
+108620,
+"Bradley County"
+],
+"47013": [
+39272,
+"Campbell County"
+],
+"47015": [
+14506,
+"Cannon County"
+],
+"47017": [
+28440,
+"Carroll County"
+],
+"47019": [
+56356,
+"Carter County"
+],
+"47021": [
+41072,
+"Cheatham County"
+],
+"47023": [
+17341,
+"Chester County"
+],
+"47025": [
+32043,
+"Claiborne County"
+],
+"47027": [
+7581,
+"Clay County"
+],
+"47029": [
+35999,
+"Cocke County"
+],
+"47031": [
+57889,
+"Coffee County"
+],
+"47033": [
+13911,
+"Crockett County"
+],
+"47035": [
+61145,
+"Cumberland County"
+],
+"47037": [
+715884,
+"Davidson County"
+],
+"47039": [
+11435,
+"Decatur County"
+],
+"47041": [
+20080,
+"DeKalb County"
+],
+"47043": [
+54315,
+"Dickson County"
+],
+"47045": [
+36801,
+"Dyer County"
+],
+"47047": [
+41990,
+"Fayette County"
+],
+"47049": [
+18489,
+"Fentress County"
+],
+"47051": [
+42774,
+"Franklin County"
+],
+"47053": [
+50429,
+"Gibson County"
+],
+"47055": [
+30346,
+"Giles County"
+],
+"47057": [
+23527,
+"Grainger County"
+],
+"47059": [
+70152,
+"Greene County"
+],
+"47061": [
+13529,
+"Grundy County"
+],
+"47063": [
+64499,
+"Hamblen County"
+],
+"47065": [
+366207,
+"Hamilton County"
+],
+"47067": [
+6662,
+"Hancock County"
+],
+"47069": [
+25462,
+"Hardeman County"
+],
+"47071": [
+26831,
+"Hardin County"
+],
+"47073": [
+56721,
+"Hawkins County"
+],
+"47075": [
+17864,
+"Haywood County"
+],
+"47077": [
+27842,
+"Henderson County"
+],
+"47079": [
+32199,
+"Henry County"
+],
+"47081": [
+24925,
+"Hickman County"
+],
+"47083": [
+8283,
+"Houston County"
+],
+"47085": [
+18990,
+"Humphreys County"
+],
+"47087": [
+11617,
+"Jackson County"
+],
+"47089": [
+54683,
+"Jefferson County"
+],
+"47091": [
+17948,
+"Johnson County"
+],
+"47093": [
+478971,
+"Knox County"
+],
+"47095": [
+7005,
+"Lake County"
+],
+"47097": [
+25143,
+"Lauderdale County"
+],
+"47099": [
+44159,
+"Lawrence County"
+],
+"47101": [
+12582,
+"Lewis County"
+],
+"47103": [
+35319,
+"Lincoln County"
+],
+"47105": [
+54886,
+"Loudon County"
+],
+"47107": [
+53276,
+"McMinn County"
+],
+"47109": [
+25866,
+"McNairy County"
+],
+"47111": [
+25216,
+"Macon County"
+],
+"47113": [
+98823,
+"Madison County"
+],
+"47115": [
+28837,
+"Marion County"
+],
+"47117": [
+34318,
+"Marshall County"
+],
+"47119": [
+100974,
+"Maury County"
+],
+"47121": [
+12758,
+"Meigs County"
+],
+"47123": [
+46250,
+"Monroe County"
+],
+"47125": [
+220069,
+"Montgomery County"
+],
+"47127": [
+6461,
+"Moore County"
+],
+"47129": [
+21035,
+"Morgan County"
+],
+"47131": [
+30787,
+"Obion County"
+],
+"47133": [
+22511,
+"Overton County"
+],
+"47135": [
+8366,
+"Perry County"
+],
+"47137": [
+5001,
+"Pickett County"
+],
+"47139": [
+17544,
+"Polk County"
+],
+"47141": [
+79854,
+"Putnam County"
+],
+"47143": [
+32870,
+"Rhea County"
+],
+"47145": [
+53404,
+"Roane County"
+],
+"47147": [
+72803,
+"Robertson County"
+],
+"47149": [
+341486,
+"Rutherford County"
+],
+"47151": [
+21850,
+"Scott County"
+],
+"47153": [
+15826,
+"Sequatchie County"
+],
+"47155": [
+98380,
+"Sevier County"
+],
+"47157": [
+929744,
+"Shelby County"
+],
+"47159": [
+19904,
+"Smith County"
+],
+"47161": [
+13657,
+"Stewart County"
+],
+"47163": [
+158163,
+"Sullivan County"
+],
+"47165": [
+196281,
+"Sumner County"
+],
+"47167": [
+60970,
+"Tipton County"
+],
+"47169": [
+11615,
+"Trousdale County"
+],
+"47171": [
+17928,
+"Unicoi County"
+],
+"47173": [
+19802,
+"Union County"
+],
+"47175": [
+6168,
+"Van Buren County"
+],
+"47177": [
+40953,
+"Warren County"
+],
+"47179": [
+133001,
+"Washington County"
+],
+"47181": [
+16232,
+"Wayne County"
+],
+"47183": [
+32902,
+"Weakley County"
+],
+"47185": [
+27351,
+"White County"
+],
+"47187": [
+247726,
+"Williamson County"
+],
+"47189": [
+147737,
+"Wilson County"
+],
+"4700200": [
+624,
+"Adams city"
+],
+"4700240": [
+2265,
+"Adamsville town"
+],
+"4700440": [
+2336,
+"Alamo town"
+],
+"4700540": [
+10978,
+"Alcoa city"
+],
+"4700620": [
+981,
+"Alexandria town"
+],
+"4700640": [
+3963,
+"Algood city"
+],
+"4700660": [
+555,
+"Allardt city"
+],
+"4700940": [
+1117,
+"Altamont town"
+],
+"4701220": [
+508,
+"Andersonville CDP"
+],
+"4701480": [
+4428,
+"Apison CDP"
+],
+"4701640": [
+1217,
+"Ardmore city"
+],
+"4701740": [
+14549,
+"Arlington town"
+],
+"4702180": [
+5193,
+"Ashland City town"
+],
+"4702320": [
+14084,
+"Athens city"
+],
+"4702340": [
+10008,
+"Atoka town"
+],
+"4702380": [
+940,
+"Atwood town"
+],
+"4702400": [
+272,
+"Auburntown town"
+],
+"4702780": [
+436,
+"Baileyton town"
+],
+"4703078": [
+523,
+"Baneberry city"
+],
+"4703120": [
+1426,
+"Banner Hill CDP"
+],
+"4703440": [
+57786,
+"Bartlett city"
+],
+"4703680": [
+1578,
+"Baxter town"
+],
+"4703760": [
+2967,
+"Bean Station city"
+],
+"4704000": [
+379,
+"Beech Bluff CDP"
+],
+"4704240": [
+434,
+"Beersheba Springs town"
+],
+"4704460": [
+410,
+"Bell Buckle town"
+],
+"4704620": [
+2901,
+"Belle Meade city"
+],
+"4704720": [
+2463,
+"Bells city"
+],
+"4704920": [
+96,
+"Belvidere CDP"
+],
+"4705040": [
+1523,
+"Benton town"
+],
+"4705140": [
+2112,
+"Berry Hill city"
+],
+"4705380": [
+742,
+"Bethel Springs town"
+],
+"4705500": [
+313,
+"Bethpage CDP"
+],
+"4705840": [
+291,
+"Big Rock CDP"
+],
+"4705860": [
+486,
+"Big Sandy town"
+],
+"4706020": [
+1837,
+"Biltmore CDP"
+],
+"4706340": [
+2084,
+"Blaine city"
+],
+"4706440": [
+310,
+"Blanche CDP"
+],
+"4706640": [
+8918,
+"Bloomingdale CDP"
+],
+"4706740": [
+3120,
+"Blountville CDP"
+],
+"4706960": [
+1822,
+"Bluff City city"
+],
+"4707120": [
+112,
+"Bogota CDP"
+],
+"4707180": [
+5205,
+"Bolivar city"
+],
+"4707240": [
+430,
+"Bon Air CDP"
+],
+"4707280": [
+1279,
+"Bon Aqua Junction CDP"
+],
+"4707620": [
+297,
+"Bowman CDP"
+],
+"4707840": [
+255,
+"Braden town"
+],
+"4707860": [
+1001,
+"Bradford town"
+],
+"4708080": [
+166,
+"Bransford CDP"
+],
+"4708280": [
+45373,
+"Brentwood city"
+],
+"4708400": [
+334,
+"Briceville CDP"
+],
+"4708500": [
+2888,
+"Brighton town"
+],
+"4708540": [
+27147,
+"Bristol city"
+],
+"4708920": [
+9788,
+"Brownsville city"
+],
+"4708960": [
+1507,
+"Bruceton town"
+],
+"4709200": [
+71,
+"Buchanan CDP"
+],
+"4709560": [
+756,
+"Bulls Gap town"
+],
+"4709860": [
+367,
+"Burlison town"
+],
+"4709880": [
+1573,
+"Burns town"
+],
+"4710080": [
+297,
+"Butler CDP"
+],
+"4710180": [
+798,
+"Byrdstown town"
+],
+"4710440": [
+536,
+"Calhoun town"
+],
+"4710560": [
+3674,
+"Camden city"
+],
+"4711280": [
+2291,
+"Carthage town"
+],
+"4711360": [
+2212,
+"Caryville town"
+],
+"4711440": [
+608,
+"Castalian Springs CDP"
+],
+"4711980": [
+301,
+"Cedar Hill city"
+],
+"4712100": [
+1422,
+"Celina city"
+],
+"4712380": [
+297,
+"Centertown town"
+],
+"4712420": [
+3532,
+"Centerville town"
+],
+"4712460": [
+2114,
+"Central CDP"
+],
+"4712880": [
+1717,
+"Chapel Hill town"
+],
+"4713020": [
+664,
+"Charleston city"
+],
+"4713080": [
+1656,
+"Charlotte town"
+],
+"4714000": [
+181099,
+"Chattanooga city"
+],
+"4714220": [
+543,
+"Chesterfield CDP"
+],
+"4714520": [
+94,
+"Chewalla CDP"
+],
+"4714620": [
+100,
+"Childers Hill CDP"
+],
+"4714860": [
+4305,
+"Christiana CDP"
+],
+"4714980": [
+6998,
+"Church Hill city"
+],
+"4715120": [
+596,
+"Clarkrange CDP"
+],
+"4715140": [
+379,
+"Clarksburg town"
+],
+"4715160": [
+166722,
+"Clarksville city"
+],
+"4715400": [
+47356,
+"Cleveland city"
+],
+"4715480": [
+2651,
+"Clifton city"
+],
+"4715580": [
+10056,
+"Clinton city"
+],
+"4715880": [
+2361,
+"Coalfield CDP"
+],
+"4715920": [
+784,
+"Coalmont city"
+],
+"4716060": [
+150,
+"Coker Creek CDP"
+],
+"4716300": [
+11109,
+"Collegedale city"
+],
+"4716420": [
+51324,
+"Collierville town"
+],
+"4716480": [
+898,
+"Collinwood city"
+],
+"4716500": [
+3055,
+"Colonial Heights CDP"
+],
+"4716540": [
+41690,
+"Columbia city"
+],
+"4716740": [
+95,
+"Conasauga CDP"
+],
+"4716920": [
+34842,
+"Cookeville city"
+],
+"4716980": [
+4480,
+"Coopertown town"
+],
+"4717000": [
+443,
+"Copperhill city"
+],
+"4717180": [
+1228,
+"Cornersville town"
+],
+"4717300": [
+807,
+"Cosby CDP"
+],
+"4717340": [
+66,
+"Cottage Grove town"
+],
+"4717420": [
+397,
+"Cottontown CDP"
+],
+"4717520": [
+316,
+"Counce CDP"
+],
+"4717680": [
+8663,
+"Covington city"
+],
+"4717700": [
+1759,
+"Cowan city"
+],
+"4717840": [
+720,
+"Crab Orchard city"
+],
+"4718420": [
+1789,
+"Cross Plains city"
+],
+"4718540": [
+12071,
+"Crossville city"
+],
+"4718620": [
+1594,
+"Crump city"
+],
+"4718820": [
+305,
+"Cumberland City town"
+],
+"4718880": [
+313,
+"Cumberland Gap town"
+],
+"4719360": [
+85,
+"Dancyville CDP"
+],
+"4719380": [
+3344,
+"Dandridge town"
+],
+"4719500": [
+364,
+"Darden CDP"
+],
+"4719700": [
+7065,
+"Dayton city"
+],
+"4719880": [
+1563,
+"Decatur town"
+],
+"4719900": [
+807,
+"Decaturville town"
+],
+"4719920": [
+2379,
+"Decherd city"
+],
+"4720080": [
+777,
+"Delano CDP"
+],
+"4720120": [
+73,
+"Dellrose CDP"
+],
+"4720620": [
+16058,
+"Dickson city"
+],
+"4720930": [
+1160,
+"Dodson Branch CDP"
+],
+"4721400": [
+1826,
+"Dover city"
+],
+"4721420": [
+342,
+"Dowelltown town"
+],
+"4721500": [
+493,
+"Doyle town"
+],
+"4721540": [
+3019,
+"Dresden town"
+],
+"4721740": [
+461,
+"Ducktown city"
+],
+"4721860": [
+103,
+"Dukedom CDP"
+],
+"4722000": [
+5357,
+"Dunlap city"
+],
+"4722180": [
+2308,
+"Dyer city"
+],
+"4722200": [
+16164,
+"Dyersburg city"
+],
+"4722340": [
+5393,
+"Eagleton Village CDP"
+],
+"4722360": [
+813,
+"Eagleville city"
+],
+"4722500": [
+1725,
+"East Cleveland CDP"
+],
+"4722720": [
+22167,
+"East Ridge city"
+],
+"4722920": [
+763,
+"Eastview town"
+],
+"4723440": [
+297,
+"Elgin CDP"
+],
+"4723500": [
+14546,
+"Elizabethton city"
+],
+"4723660": [
+545,
+"Elkton city"
+],
+"4723880": [
+429,
+"Embreeville CDP"
+],
+"4724040": [
+1483,
+"Englewood town"
+],
+"4724240": [
+188,
+"Enville town"
+],
+"4724320": [
+1224,
+"Erin city"
+],
+"4724360": [
+6083,
+"Erwin town"
+],
+"4724400": [
+147,
+"Essary Springs CDP"
+],
+"4724440": [
+2267,
+"Estill Springs town"
+],
+"4724460": [
+537,
+"Ethridge town"
+],
+"4724480": [
+3603,
+"Etowah city"
+],
+"4724640": [
+239,
+"Eva CDP"
+],
+"4724960": [
+141,
+"Fairfield CDP"
+],
+"4724980": [
+9152,
+"Fairfield Glade CDP"
+],
+"4724990": [
+481,
+"Fairgarden CDP"
+],
+"4725080": [
+2193,
+"Fairmount CDP"
+],
+"4725440": [
+9357,
+"Fairview city"
+],
+"4725540": [
+1248,
+"Fall Branch CDP"
+],
+"4725560": [
+1873,
+"Falling Water CDP"
+],
+"4725740": [
+267,
+"Farner CDP"
+],
+"4725760": [
+23506,
+"Farragut town"
+],
+"4725920": [
+7068,
+"Fayetteville city"
+],
+"4726120": [
+1611,
+"Fincastle CDP"
+],
+"4726160": [
+276,
+"Finger city"
+],
+"4726180": [
+774,
+"Finley CDP"
+],
+"4726490": [
+561,
+"Flat Top Mountain CDP"
+],
+"4726580": [
+722,
+"Flintville CDP"
+],
+"4727020": [
+5038,
+"Forest Hills city"
+],
+"4727640": [
+882,
+"Fowlkes CDP"
+],
+"4727700": [
+124,
+"Frankewing CDP"
+],
+"4727740": [
+83454,
+"Franklin city"
+],
+"4727960": [
+613,
+"Friendship city"
+],
+"4728060": [
+896,
+"Friendsville city"
+],
+"4728380": [
+469,
+"Gadsden town"
+],
+"4728420": [
+920,
+"Gainesboro town"
+],
+"4728540": [
+44431,
+"Gallatin city"
+],
+"4728560": [
+528,
+"Gallaway city"
+],
+"4728680": [
+289,
+"Garland town"
+],
+"4728740": [
+664,
+"Gates town"
+],
+"4728800": [
+3577,
+"Gatlinburg city"
+],
+"4728960": [
+41333,
+"Germantown city"
+],
+"4729020": [
+366,
+"Gibson town"
+],
+"4729160": [
+476,
+"Gilt Edge city"
+],
+"4729260": [
+1189,
+"Gladeville CDP"
+],
+"4729300": [
+1369,
+"Gleason town"
+],
+"4729920": [
+17789,
+"Goodlettsville city"
+],
+"4730120": [
+1363,
+"Gordonsville town"
+],
+"4730220": [
+228,
+"Graball CDP"
+],
+"4730280": [
+338,
+"Grand Junction city"
+],
+"4730700": [
+1293,
+"Gray CDP"
+],
+"4730760": [
+1471,
+"Graysville town"
+],
+"4730880": [
+1102,
+"Greenback city"
+],
+"4730960": [
+6898,
+"Greenbrier town"
+],
+"4730980": [
+15479,
+"Greeneville town"
+],
+"4731000": [
+2031,
+"Greenfield city"
+],
+"4731100": [
+6518,
+"Green Hill CDP"
+],
+"4731220": [
+79,
+"Greenvale CDP"
+],
+"4731400": [
+465,
+"Griffith Creek CDP"
+],
+"4731420": [
+1219,
+"Grimsley CDP"
+],
+"4731490": [
+1742,
+"Gruetli-Laager city"
+],
+"4731680": [
+414,
+"Guys town"
+],
+"4731810": [
+10341,
+"Halls CDP"
+],
+"4731820": [
+2091,
+"Halls town"
+],
+"4732040": [
+2030,
+"Hampton CDP"
+],
+"4732520": [
+5892,
+"Harriman city"
+],
+"4732600": [
+7902,
+"Harrison CDP"
+],
+"4732640": [
+4400,
+"Harrogate city"
+],
+"4732742": [
+11615,
+"Hartsville/Trousdale County"
+],
+"4733120": [
+635,
+"Helenwood CDP"
+],
+"4733260": [
+6308,
+"Henderson city"
+],
+"4733280": [
+61753,
+"Hendersonville city"
+],
+"4733360": [
+871,
+"Henning town"
+],
+"4733400": [
+446,
+"Henry town"
+],
+"4733680": [
+224,
+"Hickman CDP"
+],
+"4733920": [
+78,
+"Hickory Valley town"
+],
+"4734580": [
+338,
+"Hilham CDP"
+],
+"4734700": [
+433,
+"Hillsboro CDP"
+],
+"4735160": [
+3668,
+"Hohenwald city"
+],
+"4735220": [
+95,
+"Holladay CDP"
+],
+"4735280": [
+683,
+"Hollow Rock town"
+],
+"4735880": [
+2087,
+"Hopewell CDP"
+],
+"4736000": [
+511,
+"Hornbeak town"
+],
+"4736080": [
+264,
+"Hornsby town"
+],
+"4736460": [
+7874,
+"Humboldt city"
+],
+"4736500": [
+1803,
+"Hunter CDP"
+],
+"4736580": [
+4439,
+"Huntingdon town"
+],
+"4736600": [
+886,
+"Huntland town"
+],
+"4736640": [
+1270,
+"Huntsville town"
+],
+"4736700": [
+58,
+"Huron CDP"
+],
+"4737360": [
+274,
+"Iron City CDP"
+],
+"4737600": [
+2306,
+"Jacksboro town"
+],
+"4737620": [
+81,
+"Jacks Creek CDP"
+],
+"4737640": [
+68205,
+"Jackson city"
+],
+"4737780": [
+1935,
+"Jamestown city"
+],
+"4737820": [
+3612,
+"Jasper town"
+],
+"4737960": [
+8419,
+"Jefferson City city"
+],
+"4738020": [
+2154,
+"Jellico city"
+],
+"4738300": [
+1026,
+"John Sevier CDP"
+],
+"4738320": [
+71046,
+"Johnson City city"
+],
+"4738540": [
+5860,
+"Jonesborough town"
+],
+"4738765": [
+834,
+"Kahite CDP"
+],
+"4738800": [
+3536,
+"Karns CDP"
+],
+"4739140": [
+1205,
+"Kenton town"
+],
+"4739400": [
+1545,
+"Kimball town"
+],
+"4739560": [
+55442,
+"Kingsport city"
+],
+"4739620": [
+5953,
+"Kingston city"
+],
+"4739660": [
+2824,
+"Kingston Springs town"
+],
+"4740000": [
+190740,
+"Knoxville city"
+],
+"4740160": [
+5584,
+"Lafayette city"
+],
+"4740180": [
+7430,
+"La Follette city"
+],
+"4740200": [
+123,
+"La Grange town"
+],
+"4740350": [
+13904,
+"Lakeland city"
+],
+"4740540": [
+1856,
+"Lakesite city"
+],
+"4740560": [
+4629,
+"Lake Tansi CDP"
+],
+"4740732": [
+1161,
+"Lakewood Park CDP"
+],
+"4741200": [
+38719,
+"La Vergne city"
+],
+"4741240": [
+81,
+"Lavinia CDP"
+],
+"4741340": [
+11633,
+"Lawrenceburg city"
+],
+"4741520": [
+38431,
+"Lebanon city"
+],
+"4741760": [
+10117,
+"Lenoir City city"
+],
+"4741780": [
+308,
+"Lenox CDP"
+],
+"4741800": [
+464,
+"Leoma CDP"
+],
+"4741860": [
+12288,
+"Lewisburg city"
+],
+"4741980": [
+7956,
+"Lexington city"
+],
+"4742040": [
+334,
+"Liberty town"
+],
+"4742720": [
+997,
+"Linden town"
+],
+"4743140": [
+3905,
+"Livingston town"
+],
+"4743160": [
+919,
+"Lobelville city"
+],
+"4743420": [
+1198,
+"Lone Oak CDP"
+],
+"4743640": [
+2058,
+"Lookout Mountain town"
+],
+"4743700": [
+1739,
+"Loretto city"
+],
+"4743780": [
+5991,
+"Loudon city"
+],
+"4743820": [
+4384,
+"Louisville city"
+],
+"4744200": [
+197,
+"Luray CDP"
+],
+"4744300": [
+1017,
+"Luttrell town"
+],
+"4744360": [
+763,
+"Lyles CDP"
+],
+"4744382": [
+6461,
+"Lynchburg, Moore County metropolitan government"
+],
+"4744420": [
+292,
+"Lynnville town"
+],
+"4744700": [
+586,
+"McDonald CDP"
+],
+"4744840": [
+1643,
+"McEwen city"
+],
+"4744940": [
+5529,
+"McKenzie city"
+],
+"4745000": [
+288,
+"McLemoresville town"
+],
+"4745100": [
+13788,
+"McMinnville city"
+],
+"4745320": [
+5132,
+"Madisonville city"
+],
+"4745500": [
+12212,
+"Manchester city"
+],
+"4746240": [
+10825,
+"Martin city"
+],
+"4746380": [
+31907,
+"Maryville city"
+],
+"4746400": [
+2760,
+"Mascot CDP"
+],
+"4746420": [
+1337,
+"Mason town"
+],
+"4746540": [
+583,
+"Maury City town"
+],
+"4746680": [
+472,
+"Mayland CDP"
+],
+"4746700": [
+2456,
+"Maynardville city"
+],
+"4747000": [
+5126,
+"Medina city"
+],
+"4747020": [
+189,
+"Medon city"
+],
+"4748000": [
+633104,
+"Memphis city"
+],
+"4748120": [
+150,
+"Mercer CDP"
+],
+"4748180": [
+679,
+"Michie town"
+],
+"4748340": [
+658,
+"Middleton city"
+],
+"4748360": [
+11695,
+"Middle Valley CDP"
+],
+"4748460": [
+1220,
+"Midtown CDP"
+],
+"4748660": [
+8171,
+"Milan city"
+],
+"4748920": [
+271,
+"Milledgeville town"
+],
+"4748980": [
+6299,
+"Millersville city"
+],
+"4749060": [
+10582,
+"Millington city"
+],
+"4749360": [
+504,
+"Minor Hill city"
+],
+"4749420": [
+77,
+"Miston CDP"
+],
+"4749460": [
+163,
+"Mitchellville city"
+],
+"4749740": [
+1393,
+"Monteagle town"
+],
+"4749760": [
+2746,
+"Monterey town"
+],
+"4749940": [
+877,
+"Mooresburg CDP"
+],
+"4750200": [
+238,
+"Morris Chapel CDP"
+],
+"4750220": [
+733,
+"Morrison town"
+],
+"4750280": [
+30431,
+"Morristown city"
+],
+"4750300": [
+572,
+"Moscow city"
+],
+"4750320": [
+2479,
+"Mosheim town"
+],
+"4750400": [
+2415,
+"Mountain City town"
+],
+"4750580": [
+5473,
+"Mount Carmel town"
+],
+"4750780": [
+39289,
+"Mount Juliet city"
+],
+"4751080": [
+4784,
+"Mount Pleasant city"
+],
+"4751402": [
+1705,
+"Mowbray Mountain CDP"
+],
+"4751540": [
+6302,
+"Munford city"
+],
+"4751560": [
+152769,
+"Murfreesboro city"
+],
+"4752006": [
+689447,
+"Nashville-Davidson metropolitan government (balance)"
+],
+"4752400": [
+3349,
+"Newbern town"
+],
+"4752520": [
+398,
+"New Deal CDP"
+],
+"4752780": [
+987,
+"New Hope city"
+],
+"4752820": [
+1804,
+"New Johnsonville city"
+],
+"4752940": [
+1349,
+"New Market town"
+],
+"4753000": [
+6868,
+"Newport city"
+],
+"4753140": [
+2769,
+"New Tazewell town"
+],
+"4753240": [
+1646,
+"New Union CDP"
+],
+"4753380": [
+772,
+"Niota city"
+],
+"4753400": [
+514,
+"Nixon CDP"
+],
+"4753460": [
+13829,
+"Nolensville town"
+],
+"4753520": [
+148,
+"Norene CDP"
+],
+"4753580": [
+108,
+"Normandy town"
+],
+"4753600": [
+1599,
+"Norris city"
+],
+"4754280": [
+191,
+"Oakdale town"
+],
+"4754640": [
+238,
+"Oak Grove CDP"
+],
+"4754700": [
+4482,
+"Oak Grove CDP"
+],
+"4754780": [
+4891,
+"Oak Hill city"
+],
+"4754920": [
+8936,
+"Oakland town"
+],
+"4755120": [
+31402,
+"Oak Ridge city"
+],
+"4755240": [
+991,
+"Obion town"
+],
+"4755280": [
+201,
+"Ocoee CDP"
+],
+"4755800": [
+3297,
+"Oliver Springs town"
+],
+"4755820": [
+1441,
+"Olivet CDP"
+],
+"4755860": [
+3787,
+"Oneida town"
+],
+"4755900": [
+684,
+"Ooltewah CDP"
+],
+"4755980": [
+929,
+"Orebank CDP"
+],
+"4756020": [
+947,
+"Orlinda city"
+],
+"4756040": [
+87,
+"Orme town"
+],
+"4756560": [
+551,
+"Palmer town"
+],
+"4756580": [
+162,
+"Palmersville CDP"
+],
+"4756720": [
+10316,
+"Paris city"
+],
+"4756800": [
+2422,
+"Park City CDP"
+],
+"4756870": [
+284,
+"Parker's Crossroads city"
+],
+"4757040": [
+217,
+"Parrottsville town"
+],
+"4757080": [
+2100,
+"Parsons city"
+],
+"4757480": [
+2072,
+"Pegram town"
+],
+"4757500": [
+371,
+"Pelham CDP"
+],
+"4757740": [
+528,
+"Petersburg town"
+],
+"4757780": [
+459,
+"Petros CDP"
+],
+"4757900": [
+607,
+"Philadelphia city"
+],
+"4758080": [
+6343,
+"Pigeon Forge city"
+],
+"4758120": [
+1824,
+"Pikeville city"
+],
+"4758240": [
+2439,
+"Pine Crest CDP"
+],
+"4758780": [
+464,
+"Pinson CDP"
+],
+"4758840": [
+2263,
+"Piperton city"
+],
+"4758940": [
+454,
+"Pittman Center town"
+],
+"4759020": [
+2060,
+"Plainview city"
+],
+"4759240": [
+540,
+"Pleasant Hill town"
+],
+"4759560": [
+4807,
+"Pleasant View city"
+],
+"4759640": [
+176,
+"Pocahontas CDP"
+],
+"4760280": [
+13156,
+"Portland city"
+],
+"4760480": [
+13802,
+"Powell CDP"
+],
+"4760500": [
+1296,
+"Powells Crossroads town"
+],
+"4760800": [
+121,
+"Prospect CDP"
+],
+"4761040": [
+8397,
+"Pulaski city"
+],
+"4761160": [
+706,
+"Puryear city"
+],
+"4761520": [
+325,
+"Ramer city"
+],
+"4761560": [
+258,
+"Randolph CDP"
+],
+"4761635": [
+885,
+"Rarity Bay CDP"
+],
+"4761960": [
+11899,
+"Red Bank city"
+],
+"4762000": [
+1205,
+"Red Boiling Springs city"
+],
+"4762580": [
+688,
+"Riceville CDP"
+],
+"4763060": [
+1690,
+"Ridgely town"
+],
+"4763080": [
+446,
+"Ridgeside city"
+],
+"4763140": [
+2155,
+"Ridgetop city"
+],
+"4763340": [
+7800,
+"Ripley city"
+],
+"4763800": [
+246,
+"Rives town"
+],
+"4763840": [
+1078,
+"Roan Mountain CDP"
+],
+"4763920": [
+254,
+"Robbins CDP"
+],
+"4764160": [
+822,
+"Rockford city"
+],
+"4764400": [
+1279,
+"Rockvale CDP"
+],
+"4764440": [
+5444,
+"Rockwood city"
+],
+"4764668": [
+1628,
+"Rocky Top city"
+],
+"4764820": [
+4671,
+"Rogersville town"
+],
+"4765240": [
+1041,
+"Rossville town"
+],
+"4765642": [
+2047,
+"Rural Hill CDP"
+],
+"4765740": [
+822,
+"Russellville CDP"
+],
+"4765760": [
+1163,
+"Rutherford town"
+],
+"4765820": [
+1321,
+"Rutledge town"
+],
+"4766160": [
+790,
+"St. Joseph city"
+],
+"4766220": [
+3021,
+"Sale Creek CDP"
+],
+"4766340": [
+420,
+"Saltillo town"
+],
+"4766360": [
+210,
+"Samburg town"
+],
+"4766660": [
+414,
+"Sardis town"
+],
+"4766680": [
+112,
+"Saulsbury town"
+],
+"4766720": [
+7213,
+"Savannah city"
+],
+"4766880": [
+877,
+"Scotts Hill town"
+],
+"4766940": [
+4446,
+"Selmer town"
+],
+"4766960": [
+622,
+"Sequatchie CDP"
+],
+"4767120": [
+17889,
+"Sevierville city"
+],
+"4767140": [
+2535,
+"Sewanee CDP"
+],
+"4767200": [
+14705,
+"Seymour CDP"
+],
+"4767230": [
+3331,
+"Shackle Island CDP"
+],
+"4767540": [
+935,
+"Sharon town"
+],
+"4767760": [
+23557,
+"Shelbyville city"
+],
+"4767920": [
+122,
+"Sherwood CDP"
+],
+"4768040": [
+163,
+"Shiloh CDP"
+],
+"4768540": [
+8852,
+"Signal Mountain town"
+],
+"4768560": [
+97,
+"Silerton town"
+],
+"4769080": [
+170,
+"Slayden town"
+],
+"4769320": [
+5004,
+"Smithville city"
+],
+"4769420": [
+53070,
+"Smyrna town"
+],
+"4769460": [
+1282,
+"Sneedville town"
+],
+"4769560": [
+13070,
+"Soddy-Daisy city"
+],
+"4769620": [
+3415,
+"Somerville town"
+],
+"4769680": [
+1490,
+"South Carthage town"
+],
+"4769740": [
+7673,
+"South Cleveland CDP"
+],
+"4769900": [
+2245,
+"South Fulton city"
+],
+"4770060": [
+3106,
+"South Pittsburg city"
+],
+"4770180": [
+4998,
+"Sparta city"
+],
+"4770240": [
+1462,
+"Spencer town"
+],
+"4770400": [
+1949,
+"Spring City town"
+],
+"4770500": [
+18782,
+"Springfield city"
+],
+"4770580": [
+50005,
+"Spring Hill city"
+],
+"4770680": [
+3978,
+"Spurgeon CDP"
+],
+"4770820": [
+417,
+"Stanton town"
+],
+"4770840": [
+335,
+"Stantonville town"
+],
+"4770900": [
+82,
+"Statesville CDP"
+],
+"4771500": [
+2405,
+"Strawberry Plains CDP"
+],
+"4771800": [
+1271,
+"Sullivan Gardens CDP"
+],
+"4772040": [
+856,
+"Summertown CDP"
+],
+"4772140": [
+519,
+"Sunbright city"
+],
+"4772380": [
+1882,
+"Surgoinsville town"
+],
+"4772540": [
+6312,
+"Sweetwater city"
+],
+"4772780": [
+256,
+"Taft CDP"
+],
+"4773120": [
+2348,
+"Tazewell town"
+],
+"4773220": [
+909,
+"Telford CDP"
+],
+"4773260": [
+762,
+"Tellico Plains town"
+],
+"4773270": [
+7311,
+"Tellico Village CDP"
+],
+"4773460": [
+1332,
+"Tennessee Ridge town"
+],
+"4773900": [
+7485,
+"Thompson's Station town"
+],
+"4774100": [
+1877,
+"Three Way city"
+],
+"4774540": [
+3976,
+"Tiptonville town"
+],
+"4774640": [
+270,
+"Toone town"
+],
+"4774860": [
+550,
+"Townsend city"
+],
+"4774880": [
+1406,
+"Tracy City town"
+],
+"4775000": [
+4240,
+"Trenton city"
+],
+"4775100": [
+799,
+"Trezevant town"
+],
+"4775160": [
+547,
+"Trimble town"
+],
+"4775240": [
+1423,
+"Troy town"
+],
+"4775300": [
+263,
+"Tuckers Crossroads CDP"
+],
+"4775320": [
+20339,
+"Tullahoma city"
+],
+"4775560": [
+3298,
+"Tusculum city"
+],
+"4775820": [
+3833,
+"Unicoi town"
+],
+"4775940": [
+11170,
+"Union City city"
+],
+"4776180": [
+1394,
+"Unionville CDP"
+],
+"4776660": [
+1926,
+"Valley Forge CDP"
+],
+"4776860": [
+374,
+"Vanleer town"
+],
+"4777400": [
+93,
+"Viola town"
+],
+"4777480": [
+1574,
+"Vonore town"
+],
+"4777540": [
+1981,
+"Walden town"
+],
+"4777700": [
+281,
+"Walland CDP"
+],
+"4777760": [
+359,
+"Walnut Grove CDP"
+],
+"4777820": [
+911,
+"Walnut Grove CDP"
+],
+"4777900": [
+2331,
+"Walnut Hill CDP"
+],
+"4777980": [
+407,
+"Walterhill CDP"
+],
+"4778100": [
+848,
+"Wartburg city"
+],
+"4778120": [
+653,
+"Wartrace town"
+],
+"4778240": [
+353,
+"Watauga city"
+],
+"4778320": [
+1553,
+"Watertown city"
+],
+"4778560": [
+4297,
+"Waverly city"
+],
+"4778600": [
+2317,
+"Waynesboro city"
+],
+"4779420": [
+2718,
+"Westmoreland town"
+],
+"4779500": [
+164,
+"Westpoint CDP"
+],
+"4779980": [
+3862,
+"White Bluff town"
+],
+"4780200": [
+12982,
+"White House city"
+],
+"4780360": [
+2471,
+"White Pine town"
+],
+"4780500": [
+274,
+"Whiteside CDP"
+],
+"4780540": [
+2606,
+"Whiteville town"
+],
+"4780580": [
+95,
+"Whitlock CDP"
+],
+"4780620": [
+1641,
+"Whitwell city"
+],
+"4780720": [
+161,
+"Wildersville CDP"
+],
+"4780740": [
+1157,
+"Wildwood CDP"
+],
+"4780760": [
+3286,
+"Wildwood Lake CDP"
+],
+"4781020": [
+349,
+"Williston city"
+],
+"4781080": [
+9375,
+"Winchester city"
+],
+"4781280": [
+947,
+"Winfield town"
+],
+"4781560": [
+2703,
+"Woodbury town"
+],
+"4781700": [
+346,
+"Woodland Mills city"
+],
+"4782120": [
+257,
+"Wrigley CDP"
+],
+"4782200": [
+91,
+"Wynnburg CDP"
+],
+"4782360": [
+236,
+"Yorkville city"
+],
+"4782440": [
+103,
+"Yuma CDP"
+]
+},
+"pop10": {
+"47": [
+6346105,
+"Tennessee"
+],
+"4700200": [
+633,
+"Adams city"
+],
+"4700240": [
+2207,
+"Adamsville town"
+],
+"4700440": [
+2461,
+"Alamo town"
+],
+"4700540": [
+8449,
+"Alcoa city"
+],
+"4700620": [
+966,
+"Alexandria town"
+],
+"4700640": [
+3495,
+"Algood city"
+],
+"4700660": [
+634,
+"Allardt city"
+],
+"4700940": [
+1045,
+"Altamont town"
+],
+"4701640": [
+1213,
+"Ardmore city"
+],
+"4701740": [
+11517,
+"Arlington town"
+],
+"4702180": [
+4541,
+"Ashland City town"
+],
+"4702320": [
+13458,
+"Athens city"
+],
+"4702340": [
+8387,
+"Atoka town"
+],
+"4702380": [
+938,
+"Atwood town"
+],
+"4702400": [
+269,
+"Auburntown town"
+],
+"4702780": [
+431,
+"Baileyton town"
+],
+"4703078": [
+482,
+"Baneberry city"
+],
+"4703440": [
+54613,
+"Bartlett city"
+],
+"4703680": [
+1365,
+"Baxter town"
+],
+"4703760": [
+2826,
+"Bean Station city"
+],
+"4704240": [
+477,
+"Beersheba Springs town"
+],
+"4704460": [
+500,
+"Bell Buckle town"
+],
+"4704620": [
+2912,
+"Belle Meade city"
+],
+"4704720": [
+2437,
+"Bells city"
+],
+"4705040": [
+1385,
+"Benton town"
+],
+"4705140": [
+537,
+"Berry Hill city"
+],
+"4705380": [
+718,
+"Bethel Springs town"
+],
+"4705860": [
+557,
+"Big Sandy town"
+],
+"4706340": [
+1856,
+"Blaine city"
+],
+"4706960": [
+1733,
+"Bluff City city"
+],
+"4707180": [
+5417,
+"Bolivar city"
+],
+"4707840": [
+282,
+"Braden town"
+],
+"4707860": [
+1048,
+"Bradford town"
+],
+"4708280": [
+37060,
+"Brentwood city"
+],
+"4708500": [
+2735,
+"Brighton town"
+],
+"4708540": [
+26702,
+"Bristol city"
+],
+"4708920": [
+10292,
+"Brownsville city"
+],
+"4708960": [
+1478,
+"Bruceton town"
+],
+"4709560": [
+738,
+"Bulls Gap town"
+],
+"4709860": [
+425,
+"Burlison town"
+],
+"4709880": [
+1468,
+"Burns town"
+],
+"4710180": [
+803,
+"Byrdstown town"
+],
+"4710440": [
+490,
+"Calhoun town"
+],
+"4710560": [
+3582,
+"Camden city"
+],
+"4711280": [
+2306,
+"Carthage town"
+],
+"4711360": [
+2297,
+"Caryville town"
+],
+"4711980": [
+314,
+"Cedar Hill city"
+],
+"4712100": [
+1495,
+"Celina city"
+],
+"4712380": [
+243,
+"Centertown town"
+],
+"4712420": [
+3644,
+"Centerville town"
+],
+"4712880": [
+1445,
+"Chapel Hill town"
+],
+"4713020": [
+651,
+"Charleston city"
+],
+"4713080": [
+1235,
+"Charlotte town"
+],
+"4714000": [
+167674,
+"Chattanooga city"
+],
+"4714980": [
+6737,
+"Church Hill city"
+],
+"4715140": [
+393,
+"Clarksburg town"
+],
+"4715160": [
+132929,
+"Clarksville city"
+],
+"4715400": [
+41285,
+"Cleveland city"
+],
+"4715480": [
+2694,
+"Clifton city"
+],
+"4715580": [
+9841,
+"Clinton city"
+],
+"4715920": [
+841,
+"Coalmont city"
+],
+"4716300": [
+8282,
+"Collegedale city"
+],
+"4716420": [
+43965,
+"Collierville town"
+],
+"4716480": [
+982,
+"Collinwood city"
+],
+"4716540": [
+34681,
+"Columbia city"
+],
+"4716920": [
+30435,
+"Cookeville city"
+],
+"4716980": [
+4278,
+"Coopertown town"
+],
+"4717000": [
+354,
+"Copperhill city"
+],
+"4717180": [
+1194,
+"Cornersville town"
+],
+"4717340": [
+88,
+"Cottage Grove town"
+],
+"4717680": [
+9038,
+"Covington city"
+],
+"4717700": [
+1737,
+"Cowan city"
+],
+"4717840": [
+752,
+"Crab Orchard city"
+],
+"4718420": [
+1714,
+"Cross Plains city"
+],
+"4718540": [
+10795,
+"Crossville city"
+],
+"4718620": [
+1428,
+"Crump city"
+],
+"4718820": [
+311,
+"Cumberland City town"
+],
+"4718880": [
+494,
+"Cumberland Gap town"
+],
+"4719380": [
+2812,
+"Dandridge town"
+],
+"4719700": [
+7191,
+"Dayton city"
+],
+"4719880": [
+1598,
+"Decatur town"
+],
+"4719900": [
+867,
+"Decaturville town"
+],
+"4719920": [
+2361,
+"Decherd city"
+],
+"4720620": [
+14538,
+"Dickson city"
+],
+"4721400": [
+1417,
+"Dover city"
+],
+"4721420": [
+355,
+"Dowelltown town"
+],
+"4721500": [
+537,
+"Doyle town"
+],
+"4721540": [
+3005,
+"Dresden town"
+],
+"4721740": [
+475,
+"Ducktown city"
+],
+"4722000": [
+4815,
+"Dunlap city"
+],
+"4722180": [
+2341,
+"Dyer city"
+],
+"4722200": [
+17145,
+"Dyersburg city"
+],
+"4722360": [
+604,
+"Eagleville city"
+],
+"4722720": [
+20979,
+"East Ridge city"
+],
+"4722920": [
+705,
+"Eastview town"
+],
+"4723500": [
+14176,
+"Elizabethton city"
+],
+"4723660": [
+578,
+"Elkton city"
+],
+"4724040": [
+1532,
+"Englewood town"
+],
+"4724240": [
+189,
+"Enville town"
+],
+"4724320": [
+1324,
+"Erin city"
+],
+"4724360": [
+6097,
+"Erwin town"
+],
+"4724440": [
+2055,
+"Estill Springs town"
+],
+"4724460": [
+465,
+"Ethridge town"
+],
+"4724480": [
+3490,
+"Etowah city"
+],
+"4725440": [
+7720,
+"Fairview city"
+],
+"4725760": [
+20676,
+"Farragut town"
+],
+"4725920": [
+6827,
+"Fayetteville city"
+],
+"4726160": [
+298,
+"Finger city"
+],
+"4727020": [
+4812,
+"Forest Hills city"
+],
+"4727740": [
+62487,
+"Franklin city"
+],
+"4727960": [
+668,
+"Friendship city"
+],
+"4728060": [
+913,
+"Friendsville city"
+],
+"4728380": [
+470,
+"Gadsden town"
+],
+"4728420": [
+962,
+"Gainesboro town"
+],
+"4728540": [
+30278,
+"Gallatin city"
+],
+"4728560": [
+680,
+"Gallaway city"
+],
+"4728680": [
+310,
+"Garland town"
+],
+"4728740": [
+647,
+"Gates town"
+],
+"4728800": [
+3944,
+"Gatlinburg city"
+],
+"4728960": [
+38844,
+"Germantown city"
+],
+"4729020": [
+396,
+"Gibson town"
+],
+"4729160": [
+477,
+"Gilt Edge city"
+],
+"4729300": [
+1445,
+"Gleason town"
+],
+"4729920": [
+15921,
+"Goodlettsville city"
+],
+"4730120": [
+1213,
+"Gordonsville town"
+],
+"4730280": [
+325,
+"Grand Junction city"
+],
+"4730760": [
+1502,
+"Graysville town"
+],
+"4730880": [
+1064,
+"Greenback city"
+],
+"4730960": [
+6433,
+"Greenbrier town"
+],
+"4730980": [
+15062,
+"Greeneville town"
+],
+"4731000": [
+2182,
+"Greenfield city"
+],
+"4731490": [
+1813,
+"Gruetli-Laager city"
+],
+"4731680": [
+466,
+"Guys town"
+],
+"4731820": [
+2255,
+"Halls town"
+],
+"4732520": [
+6350,
+"Harriman city"
+],
+"4732640": [
+4389,
+"Harrogate city"
+],
+"4732742": [
+7870,
+"Hartsville/Trousdale County"
+],
+"4733260": [
+6309,
+"Henderson city"
+],
+"4733280": [
+51372,
+"Hendersonville city"
+],
+"4733360": [
+945,
+"Henning town"
+],
+"4733400": [
+464,
+"Henry town"
+],
+"4733920": [
+99,
+"Hickory Valley town"
+],
+"4735160": [
+3757,
+"Hohenwald city"
+],
+"4735280": [
+718,
+"Hollow Rock town"
+],
+"4736000": [
+424,
+"Hornbeak town"
+],
+"4736080": [
+303,
+"Hornsby town"
+],
+"4736460": [
+8452,
+"Humboldt city"
+],
+"4736580": [
+3985,
+"Huntingdon town"
+],
+"4736600": [
+872,
+"Huntland town"
+],
+"4736640": [
+1248,
+"Huntsville town"
+],
+"4737600": [
+2020,
+"Jacksboro town"
+],
+"4737640": [
+65211,
+"Jackson city"
+],
+"4737780": [
+1959,
+"Jamestown city"
+],
+"4737820": [
+3279,
+"Jasper town"
+],
+"4737960": [
+8047,
+"Jefferson City city"
+],
+"4738020": [
+2355,
+"Jellico city"
+],
+"4738320": [
+63152,
+"Johnson City city"
+],
+"4738540": [
+5051,
+"Jonesborough town"
+],
+"4739140": [
+1281,
+"Kenton town"
+],
+"4739400": [
+1395,
+"Kimball town"
+],
+"4739560": [
+48205,
+"Kingsport city"
+],
+"4739620": [
+5934,
+"Kingston city"
+],
+"4739660": [
+2756,
+"Kingston Springs town"
+],
+"4740000": [
+178874,
+"Knoxville city"
+],
+"4740160": [
+4474,
+"Lafayette city"
+],
+"4740180": [
+7456,
+"La Follette city"
+],
+"4740200": [
+133,
+"La Grange town"
+],
+"4740240": [
+1781,
+"Lake City city"
+],
+"4740350": [
+12430,
+"Lakeland city"
+],
+"4740540": [
+1826,
+"Lakesite city"
+],
+"4741200": [
+32588,
+"La Vergne city"
+],
+"4741340": [
+10428,
+"Lawrenceburg city"
+],
+"4741520": [
+26190,
+"Lebanon city"
+],
+"4741760": [
+8642,
+"Lenoir City city"
+],
+"4741860": [
+11100,
+"Lewisburg city"
+],
+"4741980": [
+7652,
+"Lexington city"
+],
+"4742040": [
+310,
+"Liberty town"
+],
+"4742720": [
+908,
+"Linden town"
+],
+"4743140": [
+4058,
+"Livingston town"
+],
+"4743160": [
+897,
+"Lobelville city"
+],
+"4743640": [
+1832,
+"Lookout Mountain town"
+],
+"4743700": [
+1714,
+"Loretto city"
+],
+"4743780": [
+5381,
+"Loudon city"
+],
+"4743820": [
+2439,
+"Louisville city"
+],
+"4744300": [
+1074,
+"Luttrell town"
+],
+"4744382": [
+6362,
+"Lynchburg, Moore County metropolitan government"
+],
+"4744420": [
+287,
+"Lynnville town"
+],
+"4744840": [
+1750,
+"McEwen city"
+],
+"4744940": [
+5310,
+"McKenzie city"
+],
+"4745000": [
+352,
+"McLemoresville town"
+],
+"4745100": [
+13605,
+"McMinnville city"
+],
+"4745320": [
+4577,
+"Madisonville city"
+],
+"4745500": [
+10102,
+"Manchester city"
+],
+"4746240": [
+11473,
+"Martin city"
+],
+"4746380": [
+27465,
+"Maryville city"
+],
+"4746420": [
+1609,
+"Mason town"
+],
+"4746540": [
+674,
+"Maury City town"
+],
+"4746700": [
+2413,
+"Maynardville city"
+],
+"4747000": [
+3479,
+"Medina city"
+],
+"4747020": [
+178,
+"Medon city"
+],
+"4748000": [
+646889,
+"Memphis city"
+],
+"4748180": [
+591,
+"Michie town"
+],
+"4748340": [
+706,
+"Middleton city"
+],
+"4748660": [
+7851,
+"Milan city"
+],
+"4748920": [
+265,
+"Milledgeville town"
+],
+"4748980": [
+6440,
+"Millersville city"
+],
+"4749060": [
+10176,
+"Millington city"
+],
+"4749360": [
+537,
+"Minor Hill city"
+],
+"4749460": [
+189,
+"Mitchellville city"
+],
+"4749740": [
+1192,
+"Monteagle town"
+],
+"4749760": [
+2850,
+"Monterey town"
+],
+"4750220": [
+694,
+"Morrison town"
+],
+"4750280": [
+29137,
+"Morristown city"
+],
+"4750300": [
+556,
+"Moscow city"
+],
+"4750320": [
+2362,
+"Mosheim town"
+],
+"4750400": [
+2531,
+"Mountain City town"
+],
+"4750580": [
+5429,
+"Mount Carmel town"
+],
+"4750780": [
+23671,
+"Mount Juliet city"
+],
+"4751080": [
+4561,
+"Mount Pleasant city"
+],
+"4751540": [
+5927,
+"Munford city"
+],
+"4751560": [
+108755,
+"Murfreesboro city"
+],
+"4752006": [
+601222,
+"Nashville-Davidson metropolitan government (balance)"
+],
+"4752400": [
+3313,
+"Newbern town"
+],
+"4752780": [
+1082,
+"New Hope city"
+],
+"4752820": [
+1951,
+"New Johnsonville city"
+],
+"4752940": [
+1334,
+"New Market town"
+],
+"4753000": [
+6945,
+"Newport city"
+],
+"4753140": [
+3037,
+"New Tazewell town"
+],
+"4753380": [
+719,
+"Niota city"
+],
+"4753460": [
+5861,
+"Nolensville town"
+],
+"4753580": [
+141,
+"Normandy town"
+],
+"4753600": [
+1491,
+"Norris city"
+],
+"4754280": [
+212,
+"Oakdale town"
+],
+"4754780": [
+4529,
+"Oak Hill city"
+],
+"4754920": [
+6623,
+"Oakland town"
+],
+"4755120": [
+29330,
+"Oak Ridge city"
+],
+"4755240": [
+1119,
+"Obion town"
+],
+"4755800": [
+3231,
+"Oliver Springs town"
+],
+"4755860": [
+3752,
+"Oneida town"
+],
+"4756020": [
+859,
+"Orlinda city"
+],
+"4756040": [
+126,
+"Orme town"
+],
+"4756560": [
+672,
+"Palmer town"
+],
+"4756720": [
+10156,
+"Paris city"
+],
+"4756870": [
+330,
+"Parker's Crossroads city"
+],
+"4757040": [
+263,
+"Parrottsville town"
+],
+"4757080": [
+2373,
+"Parsons city"
+],
+"4757480": [
+2093,
+"Pegram town"
+],
+"4757740": [
+544,
+"Petersburg town"
+],
+"4757900": [
+656,
+"Philadelphia city"
+],
+"4758080": [
+5875,
+"Pigeon Forge city"
+],
+"4758120": [
+1608,
+"Pikeville city"
+],
+"4758840": [
+1445,
+"Piperton city"
+],
+"4758940": [
+502,
+"Pittman Center town"
+],
+"4759020": [
+2125,
+"Plainview city"
+],
+"4759240": [
+563,
+"Pleasant Hill town"
+],
+"4759560": [
+4149,
+"Pleasant View city"
+],
+"4760280": [
+11480,
+"Portland city"
+],
+"4760500": [
+1322,
+"Powells Crossroads town"
+],
+"4761040": [
+7870,
+"Pulaski city"
+],
+"4761160": [
+671,
+"Puryear city"
+],
+"4761520": [
+319,
+"Ramer city"
+],
+"4761960": [
+11651,
+"Red Bank city"
+],
+"4762000": [
+1112,
+"Red Boiling Springs city"
+],
+"4763060": [
+1795,
+"Ridgely town"
+],
+"4763080": [
+390,
+"Ridgeside city"
+],
+"4763140": [
+1874,
+"Ridgetop city"
+],
+"4763340": [
+8445,
+"Ripley city"
+],
+"4763800": [
+326,
+"Rives town"
+],
+"4764160": [
+856,
+"Rockford city"
+],
+"4764440": [
+5562,
+"Rockwood city"
+],
+"4764820": [
+4420,
+"Rogersville town"
+],
+"4765240": [
+664,
+"Rossville town"
+],
+"4765760": [
+1151,
+"Rutherford town"
+],
+"4765820": [
+1122,
+"Rutledge town"
+],
+"4766160": [
+782,
+"St. Joseph city"
+],
+"4766340": [
+303,
+"Saltillo town"
+],
+"4766360": [
+217,
+"Samburg town"
+],
+"4766660": [
+381,
+"Sardis town"
+],
+"4766680": [
+81,
+"Saulsbury town"
+],
+"4766720": [
+6982,
+"Savannah city"
+],
+"4766880": [
+984,
+"Scotts Hill town"
+],
+"4766940": [
+4396,
+"Selmer town"
+],
+"4767120": [
+14807,
+"Sevierville city"
+],
+"4767540": [
+944,
+"Sharon town"
+],
+"4767760": [
+20335,
+"Shelbyville city"
+],
+"4768540": [
+7554,
+"Signal Mountain town"
+],
+"4768560": [
+111,
+"Silerton town"
+],
+"4769080": [
+178,
+"Slayden town"
+],
+"4769320": [
+4530,
+"Smithville city"
+],
+"4769420": [
+39974,
+"Smyrna town"
+],
+"4769460": [
+1387,
+"Sneedville town"
+],
+"4769560": [
+12714,
+"Soddy-Daisy city"
+],
+"4769620": [
+3094,
+"Somerville town"
+],
+"4769680": [
+1322,
+"South Carthage town"
+],
+"4769900": [
+2354,
+"South Fulton city"
+],
+"4770060": [
+2992,
+"South Pittsburg city"
+],
+"4770180": [
+4925,
+"Sparta city"
+],
+"4770240": [
+1601,
+"Spencer town"
+],
+"4770400": [
+1981,
+"Spring City town"
+],
+"4770500": [
+16440,
+"Springfield city"
+],
+"4770580": [
+29036,
+"Spring Hill city"
+],
+"4770820": [
+452,
+"Stanton town"
+],
+"4770840": [
+283,
+"Stantonville town"
+],
+"4772140": [
+552,
+"Sunbright city"
+],
+"4772380": [
+1801,
+"Surgoinsville town"
+],
+"4772540": [
+5764,
+"Sweetwater city"
+],
+"4773120": [
+2218,
+"Tazewell town"
+],
+"4773260": [
+880,
+"Tellico Plains town"
+],
+"4773460": [
+1368,
+"Tennessee Ridge town"
+],
+"4773900": [
+2194,
+"Thompson's Station town"
+],
+"4774100": [
+1709,
+"Three Way city"
+],
+"4774540": [
+4464,
+"Tiptonville town"
+],
+"4774640": [
+364,
+"Toone town"
+],
+"4774860": [
+448,
+"Townsend city"
+],
+"4774880": [
+1481,
+"Tracy City town"
+],
+"4775000": [
+4264,
+"Trenton city"
+],
+"4775100": [
+859,
+"Trezevant town"
+],
+"4775160": [
+637,
+"Trimble town"
+],
+"4775240": [
+1371,
+"Troy town"
+],
+"4775320": [
+18655,
+"Tullahoma city"
+],
+"4775560": [
+2663,
+"Tusculum city"
+],
+"4775820": [
+3632,
+"Unicoi town"
+],
+"4775940": [
+10895,
+"Union City city"
+],
+"4776860": [
+395,
+"Vanleer town"
+],
+"4777400": [
+131,
+"Viola town"
+],
+"4777480": [
+1474,
+"Vonore town"
+],
+"4777540": [
+1898,
+"Walden town"
+],
+"4778100": [
+918,
+"Wartburg city"
+],
+"4778120": [
+651,
+"Wartrace town"
+],
+"4778240": [
+458,
+"Watauga city"
+],
+"4778320": [
+1477,
+"Watertown city"
+],
+"4778560": [
+4105,
+"Waverly city"
+],
+"4778600": [
+2449,
+"Waynesboro city"
+],
+"4779420": [
+2206,
+"Westmoreland town"
+],
+"4779980": [
+3206,
+"White Bluff town"
+],
+"4780200": [
+10255,
+"White House city"
+],
+"4780360": [
+2196,
+"White Pine town"
+],
+"4780540": [
+4638,
+"Whiteville town"
+],
+"4780620": [
+1699,
+"Whitwell city"
+],
+"4781020": [
+395,
+"Williston city"
+],
+"4781080": [
+8530,
+"Winchester city"
+],
+"4781280": [
+967,
+"Winfield town"
+],
+"4781560": [
+2680,
+"Woodbury town"
+],
+"4781700": [
+378,
+"Woodland Mills city"
+],
+"4782360": [
+286,
+"Yorkville city"
+],
+"47001": [
+75129,
+"Anderson County"
+],
+"47003": [
+45058,
+"Bedford County"
+],
+"47005": [
+16489,
+"Benton County"
+],
+"47007": [
+12876,
+"Bledsoe County"
+],
+"47009": [
+123010,
+"Blount County"
+],
+"47011": [
+98963,
+"Bradley County"
+],
+"47013": [
+40716,
+"Campbell County"
+],
+"47015": [
+13801,
+"Cannon County"
+],
+"47017": [
+28522,
+"Carroll County"
+],
+"47019": [
+57424,
+"Carter County"
+],
+"47021": [
+39105,
+"Cheatham County"
+],
+"47023": [
+17131,
+"Chester County"
+],
+"47025": [
+32213,
+"Claiborne County"
+],
+"47027": [
+7861,
+"Clay County"
+],
+"47029": [
+35662,
+"Cocke County"
+],
+"47031": [
+52796,
+"Coffee County"
+],
+"47033": [
+14586,
+"Crockett County"
+],
+"47035": [
+56053,
+"Cumberland County"
+],
+"47037": [
+626681,
+"Davidson County"
+],
+"47039": [
+11757,
+"Decatur County"
+],
+"47041": [
+18723,
+"DeKalb County"
+],
+"47043": [
+49666,
+"Dickson County"
+],
+"47045": [
+38335,
+"Dyer County"
+],
+"47047": [
+38413,
+"Fayette County"
+],
+"47049": [
+17959,
+"Fentress County"
+],
+"47051": [
+41052,
+"Franklin County"
+],
+"47053": [
+49683,
+"Gibson County"
+],
+"47055": [
+29485,
+"Giles County"
+],
+"47057": [
+22657,
+"Grainger County"
+],
+"47059": [
+68831,
+"Greene County"
+],
+"47061": [
+13703,
+"Grundy County"
+],
+"47063": [
+62544,
+"Hamblen County"
+],
+"47065": [
+336463,
+"Hamilton County"
+],
+"47067": [
+6819,
+"Hancock County"
+],
+"47069": [
+27253,
+"Hardeman County"
+],
+"47071": [
+26026,
+"Hardin County"
+],
+"47073": [
+56833,
+"Hawkins County"
+],
+"47075": [
+18787,
+"Haywood County"
+],
+"47077": [
+27769,
+"Henderson County"
+],
+"47079": [
+32330,
+"Henry County"
+],
+"47081": [
+24690,
+"Hickman County"
+],
+"47083": [
+8426,
+"Houston County"
+],
+"47085": [
+18538,
+"Humphreys County"
+],
+"47087": [
+11638,
+"Jackson County"
+],
+"47089": [
+51407,
+"Jefferson County"
+],
+"47091": [
+18244,
+"Johnson County"
+],
+"47093": [
+432226,
+"Knox County"
+],
+"47095": [
+7832,
+"Lake County"
+],
+"47097": [
+27815,
+"Lauderdale County"
+],
+"47099": [
+41869,
+"Lawrence County"
+],
+"47101": [
+12161,
+"Lewis County"
+],
+"47103": [
+33361,
+"Lincoln County"
+],
+"47105": [
+48556,
+"Loudon County"
+],
+"47107": [
+52266,
+"McMinn County"
+],
+"47109": [
+26075,
+"McNairy County"
+],
+"47111": [
+22248,
+"Macon County"
+],
+"47113": [
+98294,
+"Madison County"
+],
+"47115": [
+28237,
+"Marion County"
+],
+"47117": [
+30617,
+"Marshall County"
+],
+"47119": [
+80956,
+"Maury County"
+],
+"47121": [
+11753,
+"Meigs County"
+],
+"47123": [
+44519,
+"Monroe County"
+],
+"47125": [
+172331,
+"Montgomery County"
+],
+"47127": [
+6362,
+"Moore County"
+],
+"47129": [
+21987,
+"Morgan County"
+],
+"47131": [
+31807,
+"Obion County"
+],
+"47133": [
+22083,
+"Overton County"
+],
+"47135": [
+7915,
+"Perry County"
+],
+"47137": [
+5077,
+"Pickett County"
+],
+"47139": [
+16825,
+"Polk County"
+],
+"47141": [
+72321,
+"Putnam County"
+],
+"47143": [
+31809,
+"Rhea County"
+],
+"47145": [
+54181,
+"Roane County"
+],
+"47147": [
+66283,
+"Robertson County"
+],
+"47149": [
+262604,
+"Rutherford County"
+],
+"47151": [
+22228,
+"Scott County"
+],
+"47153": [
+14112,
+"Sequatchie County"
+],
+"47155": [
+89889,
+"Sevier County"
+],
+"47157": [
+927644,
+"Shelby County"
+],
+"47159": [
+19166,
+"Smith County"
+],
+"47161": [
+13324,
+"Stewart County"
+],
+"47163": [
+156823,
+"Sullivan County"
+],
+"47165": [
+160645,
+"Sumner County"
+],
+"47167": [
+61081,
+"Tipton County"
+],
+"47169": [
+7870,
+"Trousdale County"
+],
+"47171": [
+18313,
+"Unicoi County"
+],
+"47173": [
+19109,
+"Union County"
+],
+"47175": [
+5548,
+"Van Buren County"
+],
+"47177": [
+39839,
+"Warren County"
+],
+"47179": [
+122979,
+"Washington County"
+],
+"47181": [
+17021,
+"Wayne County"
+],
+"47183": [
+35021,
+"Weakley County"
+],
+"47185": [
+25841,
+"White County"
+],
+"47187": [
+183182,
+"Williamson County"
+],
+"47189": [
+113993,
+"Wilson County"
+]
+},
+"est": {
+"47": [
+7227750,
+"Tennessee"
+],
+"4700200": [
+666,
+"Adams city"
+],
+"4700240": [
+2074,
+"Adamsville town"
+],
+"4700440": [
+2334,
+"Alamo town"
+],
+"4700540": [
+13588,
+"Alcoa city"
+],
+"4700620": [
+944,
+"Alexandria town"
+],
+"4700640": [
+4104,
+"Algood city"
+],
+"4700660": [
+602,
+"Allardt city"
+],
+"4700940": [
+1189,
+"Altamont town"
+],
+"4701640": [
+1236,
+"Ardmore city"
+],
+"4701740": [
+15550,
+"Arlington town"
+],
+"4702180": [
+5689,
+"Ashland City town"
+],
+"4702320": [
+15050,
+"Athens city"
+],
+"4702340": [
+10624,
+"Atoka town"
+],
+"4702380": [
+967,
+"Atwood town"
+],
+"4702400": [
+284,
+"Auburntown town"
+],
+"4702780": [
+450,
+"Baileyton town"
+],
+"4703078": [
+578,
+"Baneberry city"
+],
+"4703440": [
+56708,
+"Bartlett city"
+],
+"4703680": [
+2051,
+"Baxter town"
+],
+"4703760": [
+3111,
+"Bean Station city"
+],
+"4704240": [
+455,
+"Beersheba Springs town"
+],
+"4704460": [
+423,
+"Bell Buckle town"
+],
+"4704620": [
+2590,
+"Belle Meade city"
+],
+"4704720": [
+2474,
+"Bells city"
+],
+"4705040": [
+1458,
+"Benton town"
+],
+"4705140": [
+1838,
+"Berry Hill city"
+],
+"4705380": [
+748,
+"Bethel Springs town"
+],
+"4705860": [
+497,
+"Big Sandy town"
+],
+"4706340": [
+2167,
+"Blaine city"
+],
+"4706960": [
+1838,
+"Bluff City city"
+],
+"4707180": [
+5084,
+"Bolivar city"
+],
+"4707840": [
+248,
+"Braden town"
+],
+"4707860": [
+1002,
+"Bradford town"
+],
+"4708280": [
+45525,
+"Brentwood city"
+],
+"4708500": [
+2904,
+"Brighton town"
+],
+"4708540": [
+27867,
+"Bristol city"
+],
+"4708920": [
+9358,
+"Brownsville city"
+],
+"4708960": [
+1520,
+"Bruceton town"
+],
+"4709560": [
+771,
+"Bulls Gap town"
+],
+"4709860": [
+367,
+"Burlison town"
+],
+"4709880": [
+1872,
+"Burns town"
+],
+"4710180": [
+807,
+"Byrdstown town"
+],
+"4710440": [
+562,
+"Calhoun town"
+],
+"4710560": [
+3692,
+"Camden city"
+],
+"4711280": [
+2266,
+"Carthage town"
+],
+"4711360": [
+2207,
+"Caryville town"
+],
+"4711980": [
+304,
+"Cedar Hill city"
+],
+"4712100": [
+1424,
+"Celina city"
+],
+"4712380": [
+323,
+"Centertown town"
+],
+"4712420": [
+3561,
+"Centerville town"
+],
+"4712880": [
+1897,
+"Chapel Hill town"
+],
+"4713020": [
+910,
+"Charleston city"
+],
+"4713080": [
+1662,
+"Charlotte town"
+],
+"4714000": [
+191496,
+"Chattanooga city"
+],
+"4714980": [
+7310,
+"Church Hill city"
+],
+"4715140": [
+387,
+"Clarksburg town"
+],
+"4715160": [
+185690,
+"Clarksville city"
+],
+"4715400": [
+50232,
+"Cleveland city"
+],
+"4715480": [
+2124,
+"Clifton city"
+],
+"4715580": [
+10458,
+"Clinton city"
+],
+"4715920": [
+822,
+"Coalmont city"
+],
+"4716300": [
+11510,
+"Collegedale city"
+],
+"4716420": [
+51951,
+"Collierville town"
+],
+"4716480": [
+903,
+"Collinwood city"
+],
+"4716540": [
+48812,
+"Columbia city"
+],
+"4716920": [
+37102,
+"Cookeville city"
+],
+"4716980": [
+4781,
+"Coopertown town"
+],
+"4717000": [
+457,
+"Copperhill city"
+],
+"4717180": [
+1362,
+"Cornersville town"
+],
+"4717340": [
+67,
+"Cottage Grove town"
+],
+"4717680": [
+8575,
+"Covington city"
+],
+"4717700": [
+1816,
+"Cowan city"
+],
+"4717840": [
+731,
+"Crab Orchard city"
+],
+"4718420": [
+1907,
+"Cross Plains city"
+],
+"4718540": [
+12785,
+"Crossville city"
+],
+"4718620": [
+933,
+"Crump city"
+],
+"4718820": [
+323,
+"Cumberland City town"
+],
+"4718880": [
+313,
+"Cumberland Gap town"
+],
+"4719380": [
+3841,
+"Dandridge town"
+],
+"4719700": [
+7796,
+"Dayton city"
+],
+"4719880": [
+1652,
+"Decatur town"
+],
+"4719900": [
+816,
+"Decaturville town"
+],
+"4719920": [
+2479,
+"Decherd city"
+],
+"4720620": [
+16878,
+"Dickson city"
+],
+"4721400": [
+1893,
+"Dover city"
+],
+"4721420": [
+367,
+"Dowelltown town"
+],
+"4721500": [
+531,
+"Doyle town"
+],
+"4721540": [
+2930,
+"Dresden town"
+],
+"4721740": [
+448,
+"Ducktown city"
+],
+"4722000": [
+5960,
+"Dunlap city"
+],
+"4722180": [
+2328,
+"Dyer city"
+],
+"4722200": [
+15915,
+"Dyersburg city"
+],
+"4722360": [
+966,
+"Eagleville city"
+],
+"4722720": [
+21970,
+"East Ridge city"
+],
+"4722920": [
+768,
+"Eastview town"
+],
+"4723500": [
+14461,
+"Elizabethton city"
+],
+"4723660": [
+530,
+"Elkton city"
+],
+"4724040": [
+1590,
+"Englewood town"
+],
+"4724240": [
+189,
+"Enville town"
+],
+"4724320": [
+1220,
+"Erin city"
+],
+"4724360": [
+6020,
+"Erwin town"
+],
+"4724440": [
+2698,
+"Estill Springs town"
+],
+"4724460": [
+561,
+"Ethridge town"
+],
+"4724480": [
+3742,
+"Etowah city"
+],
+"4725440": [
+10535,
+"Fairview city"
+],
+"4725760": [
+25242,
+"Farragut town"
+],
+"4725920": [
+7142,
+"Fayetteville city"
+],
+"4726160": [
+279,
+"Finger city"
+],
+"4727020": [
+4455,
+"Forest Hills city"
+],
+"4727740": [
+89142,
+"Franklin city"
+],
+"4727960": [
+614,
+"Friendship city"
+],
+"4728060": [
+920,
+"Friendsville city"
+],
+"4728380": [
+476,
+"Gadsden town"
+],
+"4728420": [
+961,
+"Gainesboro town"
+],
+"4728540": [
+52489,
+"Gallatin city"
+],
+"4728560": [
+521,
+"Gallaway city"
+],
+"4728680": [
+284,
+"Garland town"
+],
+"4728740": [
+654,
+"Gates town"
+],
+"4728800": [
+3703,
+"Gatlinburg city"
+],
+"4728960": [
+40128,
+"Germantown city"
+],
+"4729020": [
+372,
+"Gibson town"
+],
+"4729160": [
+474,
+"Gilt Edge city"
+],
+"4729300": [
+1363,
+"Gleason town"
+],
+"4729920": [
+17433,
+"Goodlettsville city"
+],
+"4730120": [
+1387,
+"Gordonsville town"
+],
+"4730280": [
+330,
+"Grand Junction city"
+],
+"4730760": [
+1508,
+"Graysville town"
+],
+"4730880": [
+1224,
+"Greenback city"
+],
+"4730960": [
+7039,
+"Greenbrier town"
+],
+"4730980": [
+15979,
+"Greeneville town"
+],
+"4731000": [
+2017,
+"Greenfield city"
+],
+"4731490": [
+1789,
+"Gruetli-Laager city"
+],
+"4731680": [
+416,
+"Guys town"
+],
+"4731820": [
+2033,
+"Halls town"
+],
+"4732520": [
+6216,
+"Harriman city"
+],
+"4732640": [
+4438,
+"Harrogate city"
+],
+"4732742": [
+12159,
+"Hartsville/Trousdale County"
+],
+"4733260": [
+6519,
+"Henderson city"
+],
+"4733280": [
+63947,
+"Hendersonville city"
+],
+"4733360": [
+877,
+"Henning town"
+],
+"4733400": [
+452,
+"Henry town"
+],
+"4733920": [
+79,
+"Hickory Valley town"
+],
+"4735160": [
+4136,
+"Hohenwald city"
+],
+"4735280": [
+702,
+"Hollow Rock town"
+],
+"4736000": [
+505,
+"Hornbeak town"
+],
+"4736080": [
+257,
+"Hornsby town"
+],
+"4736460": [
+7852,
+"Humboldt city"
+],
+"4736580": [
+4502,
+"Huntingdon town"
+],
+"4736600": [
+890,
+"Huntland town"
+],
+"4736640": [
+1741,
+"Huntsville town"
+],
+"4737600": [
+2248,
+"Jacksboro town"
+],
+"4737640": [
+69303,
+"Jackson city"
+],
+"4737780": [
+2102,
+"Jamestown city"
+],
+"4737820": [
+3655,
+"Jasper town"
+],
+"4737960": [
+9013,
+"Jefferson City city"
+],
+"4738020": [
+2122,
+"Jellico city"
+],
+"4738320": [
+73635,
+"Johnson City city"
+],
+"4738540": [
+6746,
+"Jonesborough town"
+],
+"4739140": [
+1250,
+"Kenton town"
+],
+"4739400": [
+1638,
+"Kimball town"
+],
+"4739560": [
+57109,
+"Kingsport city"
+],
+"4739620": [
+6340,
+"Kingston city"
+],
+"4739660": [
+2769,
+"Kingston Springs town"
+],
+"4740000": [
+198722,
+"Knoxville city"
+],
+"4740160": [
+5919,
+"Lafayette city"
+],
+"4740180": [
+7194,
+"La Follette city"
+],
+"4740200": [
+120,
+"La Grange town"
+],
+"4740350": [
+14416,
+"Lakeland city"
+],
+"4740540": [
+1949,
+"Lakesite city"
+],
+"4741200": [
+41430,
+"La Vergne city"
+],
+"4741340": [
+12112,
+"Lawrenceburg city"
+],
+"4741520": [
+51501,
+"Lebanon city"
+],
+"4741760": [
+12041,
+"Lenoir City city"
+],
+"4741860": [
+13473,
+"Lewisburg city"
+],
+"4741980": [
+8037,
+"Lexington city"
+],
+"4742040": [
+345,
+"Liberty town"
+],
+"4742720": [
+1123,
+"Linden town"
+],
+"4743140": [
+4100,
+"Livingston town"
+],
+"4743160": [
+978,
+"Lobelville city"
+],
+"4743640": [
+2038,
+"Lookout Mountain town"
+],
+"4743700": [
+1813,
+"Loretto city"
+],
+"4743780": [
+6942,
+"Loudon city"
+],
+"4743820": [
+4334,
+"Louisville city"
+],
+"4744300": [
+1086,
+"Luttrell town"
+],
+"4744382": [
+6773,
+"Lynchburg, Moore County metropolitan government"
+],
+"4744420": [
+321,
+"Lynnville town"
+],
+"4744840": [
+1762,
+"McEwen city"
+],
+"4744940": [
+5603,
+"McKenzie city"
+],
+"4745000": [
+292,
+"McLemoresville town"
+],
+"4745100": [
+14032,
+"McMinnville city"
+],
+"4745320": [
+5395,
+"Madisonville city"
+],
+"4745500": [
+13484,
+"Manchester city"
+],
+"4746240": [
+10989,
+"Martin city"
+],
+"4746380": [
+32373,
+"Maryville city"
+],
+"4746420": [
+1343,
+"Mason town"
+],
+"4746540": [
+595,
+"Maury City town"
+],
+"4746700": [
+2598,
+"Maynardville city"
+],
+"4747000": [
+5681,
+"Medina city"
+],
+"4747020": [
+194,
+"Medon city"
+],
+"4748000": [
+610919,
+"Memphis city"
+],
+"4748180": [
+659,
+"Michie town"
+],
+"4748340": [
+737,
+"Middleton city"
+],
+"4748660": [
+8306,
+"Milan city"
+],
+"4748920": [
+275,
+"Milledgeville town"
+],
+"4748980": [
+6427,
+"Millersville city"
+],
+"4749060": [
+11486,
+"Millington city"
+],
+"4749360": [
+520,
+"Minor Hill city"
+],
+"4749460": [
+160,
+"Mitchellville city"
+],
+"4749740": [
+1440,
+"Monteagle town"
+],
+"4749760": [
+2796,
+"Monterey town"
+],
+"4750220": [
+790,
+"Morrison town"
+],
+"4750280": [
+32994,
+"Morristown city"
+],
+"4750300": [
+555,
+"Moscow city"
+],
+"4750320": [
+2560,
+"Mosheim town"
+],
+"4750400": [
+2486,
+"Mountain City town"
+],
+"4750580": [
+5549,
+"Mount Carmel town"
+],
+"4750780": [
+44066,
+"Mount Juliet city"
+],
+"4751080": [
+4871,
+"Mount Pleasant city"
+],
+"4751540": [
+6896,
+"Munford city"
+],
+"4751560": [
+168387,
+"Murfreesboro city"
+],
+"4752006": [
+704963,
+"Nashville-Davidson metropolitan government (balance)"
+],
+"4752400": [
+3247,
+"Newbern town"
+],
+"4752780": [
+973,
+"New Hope city"
+],
+"4752820": [
+1840,
+"New Johnsonville city"
+],
+"4752940": [
+1416,
+"New Market town"
+],
+"4753000": [
+6954,
+"Newport city"
+],
+"4753140": [
+2824,
+"New Tazewell town"
+],
+"4753380": [
+821,
+"Niota city"
+],
+"4753460": [
+15809,
+"Nolensville town"
+],
+"4753580": [
+105,
+"Normandy town"
+],
+"4753600": [
+1623,
+"Norris city"
+],
+"4754280": [
+199,
+"Oakdale town"
+],
+"4754780": [
+4485,
+"Oak Hill city"
+],
+"4754920": [
+10769,
+"Oakland town"
+],
+"4755120": [
+34039,
+"Oak Ridge city"
+],
+"4755240": [
+968,
+"Obion town"
+],
+"4755800": [
+3433,
+"Oliver Springs town"
+],
+"4755860": [
+3875,
+"Oneida town"
+],
+"4756020": [
+1005,
+"Orlinda city"
+],
+"4756040": [
+85,
+"Orme town"
+],
+"4756560": [
+581,
+"Palmer town"
+],
+"4756720": [
+10517,
+"Paris city"
+],
+"4756870": [
+284,
+"Parker's Crossroads city"
+],
+"4757040": [
+227,
+"Parrottsville town"
+],
+"4757080": [
+2159,
+"Parsons city"
+],
+"4757480": [
+2038,
+"Pegram town"
+],
+"4757740": [
+559,
+"Petersburg town"
+],
+"4757900": [
+682,
+"Philadelphia city"
+],
+"4758080": [
+6446,
+"Pigeon Forge city"
+],
+"4758120": [
+1879,
+"Pikeville city"
+],
+"4758840": [
+2766,
+"Piperton city"
+],
+"4758940": [
+464,
+"Pittman Center town"
+],
+"4759020": [
+2226,
+"Plainview city"
+],
+"4759240": [
+551,
+"Pleasant Hill town"
+],
+"4759560": [
+5629,
+"Pleasant View city"
+],
+"4760280": [
+13651,
+"Portland city"
+],
+"4760500": [
+1294,
+"Powells Crossroads town"
+],
+"4761040": [
+8241,
+"Pulaski city"
+],
+"4761160": [
+715,
+"Puryear city"
+],
+"4761520": [
+325,
+"Ramer city"
+],
+"4761960": [
+12073,
+"Red Bank city"
+],
+"4762000": [
+1214,
+"Red Boiling Springs city"
+],
+"4763060": [
+1666,
+"Ridgely town"
+],
+"4763080": [
+444,
+"Ridgeside city"
+],
+"4763140": [
+2143,
+"Ridgetop city"
+],
+"4763340": [
+7546,
+"Ripley city"
+],
+"4763800": [
+246,
+"Rives town"
+],
+"4764160": [
+841,
+"Rockford city"
+],
+"4764440": [
+5684,
+"Rockwood city"
+],
+"4764668": [
+1664,
+"Rocky Top city"
+],
+"4764820": [
+4720,
+"Rogersville town"
+],
+"4765240": [
+1183,
+"Rossville town"
+],
+"4765760": [
+1149,
+"Rutherford town"
+],
+"4765820": [
+1348,
+"Rutledge town"
+],
+"4766160": [
+820,
+"St. Joseph city"
+],
+"4766340": [
+430,
+"Saltillo town"
+],
+"4766360": [
+198,
+"Samburg town"
+],
+"4766660": [
+420,
+"Sardis town"
+],
+"4766680": [
+108,
+"Saulsbury town"
+],
+"4766720": [
+7565,
+"Savannah city"
+],
+"4766880": [
+891,
+"Scotts Hill town"
+],
+"4766940": [
+4590,
+"Selmer town"
+],
+"4767120": [
+18231,
+"Sevierville city"
+],
+"4767540": [
+914,
+"Sharon town"
+],
+"4767760": [
+25792,
+"Shelbyville city"
+],
+"4768540": [
+8877,
+"Signal Mountain town"
+],
+"4768560": [
+97,
+"Silerton town"
+],
+"4769080": [
+182,
+"Slayden town"
+],
+"4769320": [
+5546,
+"Smithville city"
+],
+"4769420": [
+60302,
+"Smyrna town"
+],
+"4769460": [
+1344,
+"Sneedville town"
+],
+"4769560": [
+13430,
+"Soddy-Daisy city"
+],
+"4769620": [
+3523,
+"Somerville town"
+],
+"4769680": [
+1584,
+"South Carthage town"
+],
+"4769900": [
+2177,
+"South Fulton city"
+],
+"4770060": [
+2969,
+"South Pittsburg city"
+],
+"4770180": [
+4989,
+"Sparta city"
+],
+"4770240": [
+1590,
+"Spencer city"
+],
+"4770400": [
+1996,
+"Spring City town"
+],
+"4770500": [
+19842,
+"Springfield city"
+],
+"4770580": [
+59398,
+"Spring Hill city"
+],
+"4770820": [
+415,
+"Stanton town"
+],
+"4770840": [
+342,
+"Stantonville town"
+],
+"4772140": [
+543,
+"Sunbright city"
+],
+"4772380": [
+1930,
+"Surgoinsville town"
+],
+"4772540": [
+6676,
+"Sweetwater city"
+],
+"4773120": [
+2380,
+"Tazewell town"
+],
+"4773260": [
+781,
+"Tellico Plains town"
+],
+"4773460": [
+1361,
+"Tennessee Ridge town"
+],
+"4773900": [
+9081,
+"Thompson's Station town"
+],
+"4774100": [
+1922,
+"Three Way city"
+],
+"4774540": [
+3425,
+"Tiptonville town"
+],
+"4774640": [
+265,
+"Toone town"
+],
+"4774860": [
+628,
+"Townsend city"
+],
+"4774880": [
+1446,
+"Tracy City town"
+],
+"4775000": [
+4111,
+"Trenton city"
+],
+"4775100": [
+813,
+"Trezevant town"
+],
+"4775160": [
+532,
+"Trimble town"
+],
+"4775240": [
+1407,
+"Troy town"
+],
+"4775320": [
+21035,
+"Tullahoma city"
+],
+"4775560": [
+3394,
+"Tusculum city"
+],
+"4775820": [
+3845,
+"Unicoi town"
+],
+"4775940": [
+10876,
+"Union City city"
+],
+"4776860": [
+597,
+"Vanleer town"
+],
+"4777400": [
+112,
+"Viola town"
+],
+"4777480": [
+1684,
+"Vonore town"
+],
+"4777540": [
+1974,
+"Walden town"
+],
+"4778100": [
+944,
+"Wartburg city"
+],
+"4778120": [
+670,
+"Wartrace town"
+],
+"4778240": [
+367,
+"Watauga city"
+],
+"4778320": [
+1642,
+"Watertown city"
+],
+"4778560": [
+4381,
+"Waverly city"
+],
+"4778600": [
+2311,
+"Waynesboro city"
+],
+"4779420": [
+2885,
+"Westmoreland town"
+],
+"4779980": [
+4386,
+"White Bluff town"
+],
+"4780200": [
+16463,
+"White House city"
+],
+"4780360": [
+2584,
+"White Pine town"
+],
+"4780540": [
+4564,
+"Whiteville town"
+],
+"4780620": [
+1616,
+"Whitwell city"
+],
+"4781020": [
+337,
+"Williston city"
+],
+"4781080": [
+10251,
+"Winchester city"
+],
+"4781280": [
+1020,
+"Winfield town"
+],
+"4781560": [
+2831,
+"Woodbury town"
+],
+"4781700": [
+338,
+"Woodland Mills city"
+],
+"4782360": [
+231,
+"Yorkville city"
+],
+"47001": [
+81449,
+"Anderson County"
+],
+"47003": [
+54228,
+"Bedford County"
+],
+"47005": [
+16173,
+"Benton County"
+],
+"47007": [
+15591,
+"Bledsoe County"
+],
+"47009": [
+142211,
+"Blount County"
+],
+"47011": [
+113782,
+"Bradley County"
+],
+"47013": [
+40238,
+"Campbell County"
+],
+"47015": [
+15142,
+"Cannon County"
+],
+"47017": [
+29107,
+"Carroll County"
+],
+"47019": [
+57434,
+"Carter County"
+],
+"47021": [
+42604,
+"Cheatham County"
+],
+"47023": [
+17876,
+"Chester County"
+],
+"47025": [
+33070,
+"Claiborne County"
+],
+"47027": [
+7857,
+"Clay County"
+],
+"47029": [
+37596,
+"Cocke County"
+],
+"47031": [
+61285,
+"Coffee County"
+],
+"47033": [
+13973,
+"Crockett County"
+],
+"47035": [
+65618,
+"Cumberland County"
+],
+"47037": [
+729505,
+"Davidson County"
+],
+"47039": [
+11800,
+"Decatur County"
+],
+"47041": [
+21747,
+"DeKalb County"
+],
+"47043": [
+57641,
+"Dickson County"
+],
+"47045": [
+36403,
+"Dyer County"
+],
+"47047": [
+44476,
+"Fayette County"
+],
+"47049": [
+20129,
+"Fentress County"
+],
+"47051": [
+45137,
+"Franklin County"
+],
+"47053": [
+51422,
+"Gibson County"
+],
+"47055": [
+30971,
+"Giles County"
+],
+"47057": [
+25073,
+"Grainger County"
+],
+"47059": [
+73398,
+"Greene County"
+],
+"47061": [
+14148,
+"Grundy County"
+],
+"47063": [
+67715,
+"Hamblen County"
+],
+"47065": [
+386256,
+"Hamilton County"
+],
+"47067": [
+7038,
+"Hancock County"
+],
+"47069": [
+25434,
+"Hardeman County"
+],
+"47071": [
+27617,
+"Hardin County"
+],
+"47073": [
+59371,
+"Hawkins County"
+],
+"47075": [
+17097,
+"Haywood County"
+],
+"47077": [
+28183,
+"Henderson County"
+],
+"47079": [
+32883,
+"Henry County"
+],
+"47081": [
+25859,
+"Hickman County"
+],
+"47083": [
+8538,
+"Houston County"
+],
+"47085": [
+19554,
+"Humphreys County"
+],
+"47087": [
+12376,
+"Jackson County"
+],
+"47089": [
+59217,
+"Jefferson County"
+],
+"47091": [
+18506,
+"Johnson County"
+],
+"47093": [
+506748,
+"Knox County"
+],
+"47095": [
+6422,
+"Lake County"
+],
+"47097": [
+24630,
+"Lauderdale County"
+],
+"47099": [
+46467,
+"Lawrence County"
+],
+"47101": [
+13418,
+"Lewis County"
+],
+"47103": [
+36751,
+"Lincoln County"
+],
+"47105": [
+62129,
+"Loudon County"
+],
+"47107": [
+56754,
+"McMinn County"
+],
+"47109": [
+26103,
+"McNairy County"
+],
+"47111": [
+27189,
+"Macon County"
+],
+"47113": [
+100409,
+"Madison County"
+],
+"47115": [
+29826,
+"Marion County"
+],
+"47117": [
+37847,
+"Marshall County"
+],
+"47119": [
+113411,
+"Maury County"
+],
+"47121": [
+13937,
+"Meigs County"
+],
+"47123": [
+49154,
+"Monroe County"
+],
+"47125": [
+246025,
+"Montgomery County"
+],
+"47127": [
+6773,
+"Moore County"
+],
+"47129": [
+21954,
+"Morgan County"
+],
+"47131": [
+30261,
+"Obion County"
+],
+"47133": [
+23551,
+"Overton County"
+],
+"47135": [
+8987,
+"Perry County"
+],
+"47137": [
+5108,
+"Pickett County"
+],
+"47139": [
+18338,
+"Polk County"
+],
+"47141": [
+84894,
+"Putnam County"
+],
+"47143": [
+34759,
+"Rhea County"
+],
+"47145": [
+56742,
+"Roane County"
+],
+"47147": [
+78459,
+"Robertson County"
+],
+"47149": [
+376996,
+"Rutherford County"
+],
+"47151": [
+22517,
+"Scott County"
+],
+"47153": [
+17620,
+"Sequatchie County"
+],
+"47155": [
+100184,
+"Sevier County"
+],
+"47157": [
+910530,
+"Shelby County"
+],
+"47159": [
+20783,
+"Smith County"
+],
+"47161": [
+14365,
+"Stewart County"
+],
+"47163": [
+162703,
+"Sullivan County"
+],
+"47165": [
+211721,
+"Sumner County"
+],
+"47167": [
+62187,
+"Tipton County"
+],
+"47169": [
+12159,
+"Trousdale County"
+],
+"47171": [
+17872,
+"Unicoi County"
+],
+"47173": [
+21064,
+"Union County"
+],
+"47175": [
+6686,
+"Van Buren County"
+],
+"47177": [
+43619,
+"Warren County"
+],
+"47179": [
+139642,
+"Washington County"
+],
+"47181": [
+15974,
+"Wayne County"
+],
+"47183": [
+33162,
+"Weakley County"
+],
+"47185": [
+29108,
+"White County"
+],
+"47187": [
+269136,
+"Williamson County"
+],
+"47189": [
+169948,
+"Wilson County"
+]
+},
+"places": [
+{
+"USPS": "TN",
+"GEOID": "4700200",
+"ANSICODE": "02403062",
+"NAME": "Adams city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "6191502",
+"AWATER": "0",
+"ALAND_SQMI": "2.391",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.58281",
+"INTPTLONG": "-87.065113"
+},
+{
+"USPS": "TN",
+"GEOID": "4700240",
+"ANSICODE": "02405121",
+"NAME": "Adamsville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "18229644",
+"AWATER": "123178",
+"ALAND_SQMI": "7.039",
+"AWATER_SQMI": "0.048",
+"INTPTLAT": "35.237529",
+"INTPTLONG": "-88.378383"
+},
+{
+"USPS": "TN",
+"GEOID": "4700440",
+"ANSICODE": "02405126",
+"NAME": "Alamo town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5687270",
+"AWATER": "0",
+"ALAND_SQMI": "2.196",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.782937",
+"INTPTLONG": "-89.116878"
+},
+{
+"USPS": "TN",
+"GEOID": "4700540",
+"ANSICODE": "02403075",
+"NAME": "Alcoa city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "38844058",
+"AWATER": "2372876",
+"ALAND_SQMI": "14.998",
+"AWATER_SQMI": "0.916",
+"INTPTLAT": "35.80957",
+"INTPTLONG": "-83.975857"
+},
+{
+"USPS": "TN",
+"GEOID": "4700620",
+"ANSICODE": "02405130",
+"NAME": "Alexandria town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5245013",
+"AWATER": "0",
+"ALAND_SQMI": "2.025",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.079081",
+"INTPTLONG": "-86.038092"
+},
+{
+"USPS": "TN",
+"GEOID": "4700640",
+"ANSICODE": "02405133",
+"NAME": "Algood city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "10591973",
+"AWATER": "0",
+"ALAND_SQMI": "4.09",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.199964",
+"INTPTLONG": "-85.446773"
+},
+{
+"USPS": "TN",
+"GEOID": "4700660",
+"ANSICODE": "02403081",
+"NAME": "Allardt city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9764289",
+"AWATER": "0",
+"ALAND_SQMI": "3.77",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.381087",
+"INTPTLONG": "-84.881393"
+},
+{
+"USPS": "TN",
+"GEOID": "4700940",
+"ANSICODE": "02405143",
+"NAME": "Altamont town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "53335825",
+"AWATER": "0",
+"ALAND_SQMI": "20.593",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.432486",
+"INTPTLONG": "-85.74331"
+},
+{
+"USPS": "TN",
+"GEOID": "4701220",
+"ANSICODE": "02586041",
+"NAME": "Andersonville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4191750",
+"AWATER": "0",
+"ALAND_SQMI": "1.618",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.196956",
+"INTPTLONG": "-84.033061"
+},
+{
+"USPS": "TN",
+"GEOID": "4701480",
+"ANSICODE": "02584570",
+"NAME": "Apison CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "41911702",
+"AWATER": "14059",
+"ALAND_SQMI": "16.182",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "35.004854",
+"INTPTLONG": "-85.009676"
+},
+{
+"USPS": "TN",
+"GEOID": "4701640",
+"ANSICODE": "02403110",
+"NAME": "Ardmore city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "12167031",
+"AWATER": "18261",
+"ALAND_SQMI": "4.698",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "35.004441",
+"INTPTLONG": "-86.850713"
+},
+{
+"USPS": "TN",
+"GEOID": "4701740",
+"ANSICODE": "02405168",
+"NAME": "Arlington town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "59607638",
+"AWATER": "34735",
+"ALAND_SQMI": "23.015",
+"AWATER_SQMI": "0.013",
+"INTPTLAT": "35.252517",
+"INTPTLONG": "-89.661149"
+},
+{
+"USPS": "TN",
+"GEOID": "4702180",
+"ANSICODE": "02405175",
+"NAME": "Ashland City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "27630180",
+"AWATER": "1934389",
+"ALAND_SQMI": "10.668",
+"AWATER_SQMI": "0.747",
+"INTPTLAT": "36.25617",
+"INTPTLONG": "-87.032741"
+},
+{
+"USPS": "TN",
+"GEOID": "4702320",
+"ANSICODE": "02403124",
+"NAME": "Athens city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "40165696",
+"AWATER": "297",
+"ALAND_SQMI": "15.508",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.457744",
+"INTPTLONG": "-84.603753"
+},
+{
+"USPS": "TN",
+"GEOID": "4702340",
+"ANSICODE": "02405181",
+"NAME": "Atoka town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "31306383",
+"AWATER": "97432",
+"ALAND_SQMI": "12.087",
+"AWATER_SQMI": "0.038",
+"INTPTLAT": "35.425858",
+"INTPTLONG": "-89.784414"
+},
+{
+"USPS": "TN",
+"GEOID": "4702380",
+"ANSICODE": "02405182",
+"NAME": "Atwood town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4490949",
+"AWATER": "0",
+"ALAND_SQMI": "1.734",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.974723",
+"INTPTLONG": "-88.668898"
+},
+{
+"USPS": "TN",
+"GEOID": "4702400",
+"ANSICODE": "02405184",
+"NAME": "Auburntown town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1475147",
+"AWATER": "0",
+"ALAND_SQMI": "0.57",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.952608",
+"INTPTLONG": "-86.093476"
+},
+{
+"USPS": "TN",
+"GEOID": "4702780",
+"ANSICODE": "02405199",
+"NAME": "Baileyton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4200334",
+"AWATER": "0",
+"ALAND_SQMI": "1.622",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.324346",
+"INTPTLONG": "-82.836049"
+},
+{
+"USPS": "TN",
+"GEOID": "4703078",
+"ANSICODE": "02403153",
+"NAME": "Baneberry city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4613396",
+"AWATER": "0",
+"ALAND_SQMI": "1.781",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.046375",
+"INTPTLONG": "-83.278211"
+},
+{
+"USPS": "TN",
+"GEOID": "4703120",
+"ANSICODE": "02402661",
+"NAME": "Banner Hill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3621983",
+"AWATER": "0",
+"ALAND_SQMI": "1.398",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.122261",
+"INTPTLONG": "-82.420288"
+},
+{
+"USPS": "TN",
+"GEOID": "4703440",
+"ANSICODE": "02403162",
+"NAME": "Bartlett city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "83601298",
+"AWATER": "34187",
+"ALAND_SQMI": "32.279",
+"AWATER_SQMI": "0.013",
+"INTPTLAT": "35.234169",
+"INTPTLONG": "-89.820266"
+},
+{
+"USPS": "TN",
+"GEOID": "4703680",
+"ANSICODE": "02405216",
+"NAME": "Baxter town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "8142901",
+"AWATER": "0",
+"ALAND_SQMI": "3.144",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.153675",
+"INTPTLONG": "-85.634918"
+},
+{
+"USPS": "TN",
+"GEOID": "4703760",
+"ANSICODE": "02403829",
+"NAME": "Bean Station city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "15512346",
+"AWATER": "5898",
+"ALAND_SQMI": "5.989",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.338425",
+"INTPTLONG": "-83.28519"
+},
+{
+"USPS": "TN",
+"GEOID": "4704000",
+"ANSICODE": "02813104",
+"NAME": "Beech Bluff CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11385713",
+"AWATER": "0",
+"ALAND_SQMI": "4.396",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.604648",
+"INTPTLONG": "-88.629207"
+},
+{
+"USPS": "TN",
+"GEOID": "4704240",
+"ANSICODE": "02405228",
+"NAME": "Beersheba Springs town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "12466903",
+"AWATER": "0",
+"ALAND_SQMI": "4.813",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.458988",
+"INTPTLONG": "-85.668903"
+},
+{
+"USPS": "TN",
+"GEOID": "4704460",
+"ANSICODE": "02405232",
+"NAME": "Bell Buckle town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1316386",
+"AWATER": "0",
+"ALAND_SQMI": "0.508",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.590792",
+"INTPTLONG": "-86.353754"
+},
+{
+"USPS": "TN",
+"GEOID": "4704620",
+"ANSICODE": "02403839",
+"NAME": "Belle Meade city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7951661",
+"AWATER": "0",
+"ALAND_SQMI": "3.07",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.099441",
+"INTPTLONG": "-86.85626"
+},
+{
+"USPS": "TN",
+"GEOID": "4704720",
+"ANSICODE": "02403848",
+"NAME": "Bells city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "6140734",
+"AWATER": "19600",
+"ALAND_SQMI": "2.371",
+"AWATER_SQMI": "0.008",
+"INTPTLAT": "35.719717",
+"INTPTLONG": "-89.085379"
+},
+{
+"USPS": "TN",
+"GEOID": "4704920",
+"ANSICODE": "02813080",
+"NAME": "Belvidere CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1233490",
+"AWATER": "0",
+"ALAND_SQMI": "0.476",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.128085",
+"INTPTLONG": "-86.188071"
+},
+{
+"USPS": "TN",
+"GEOID": "4705040",
+"ANSICODE": "02405244",
+"NAME": "Benton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7854585",
+"AWATER": "0",
+"ALAND_SQMI": "3.033",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.174905",
+"INTPTLONG": "-84.651709"
+},
+{
+"USPS": "TN",
+"GEOID": "4705140",
+"ANSICODE": "02403862",
+"NAME": "Berry Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2345866",
+"AWATER": "0",
+"ALAND_SQMI": "0.906",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.119618",
+"INTPTLONG": "-86.767453"
+},
+{
+"USPS": "TN",
+"GEOID": "4705380",
+"ANSICODE": "02405254",
+"NAME": "Bethel Springs town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5782214",
+"AWATER": "0",
+"ALAND_SQMI": "2.233",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.234146",
+"INTPTLONG": "-88.613109"
+},
+{
+"USPS": "TN",
+"GEOID": "4705500",
+"ANSICODE": "02584571",
+"NAME": "Bethpage CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3440295",
+"AWATER": "0",
+"ALAND_SQMI": "1.328",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.484267",
+"INTPTLONG": "-86.308523"
+},
+{
+"USPS": "TN",
+"GEOID": "4705840",
+"ANSICODE": "02804626",
+"NAME": "Big Rock CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4455456",
+"AWATER": "0",
+"ALAND_SQMI": "1.72",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.57663",
+"INTPTLONG": "-87.757922"
+},
+{
+"USPS": "TN",
+"GEOID": "4705860",
+"ANSICODE": "02405262",
+"NAME": "Big Sandy town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1648975",
+"AWATER": "0",
+"ALAND_SQMI": "0.637",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.232675",
+"INTPTLONG": "-88.085022"
+},
+{
+"USPS": "TN",
+"GEOID": "4706020",
+"ANSICODE": "02804627",
+"NAME": "Biltmore CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6645991",
+"AWATER": "113257",
+"ALAND_SQMI": "2.566",
+"AWATER_SQMI": "0.044",
+"INTPTLAT": "36.368736",
+"INTPTLONG": "-82.221133"
+},
+{
+"USPS": "TN",
+"GEOID": "4706340",
+"ANSICODE": "02403874",
+"NAME": "Blaine city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "24647402",
+"AWATER": "45998",
+"ALAND_SQMI": "9.516",
+"AWATER_SQMI": "0.018",
+"INTPTLAT": "36.144719",
+"INTPTLONG": "-83.69554"
+},
+{
+"USPS": "TN",
+"GEOID": "4706440",
+"ANSICODE": "02813098",
+"NAME": "Blanche CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "15235202",
+"AWATER": "0",
+"ALAND_SQMI": "5.882",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.043705",
+"INTPTLONG": "-86.753261"
+},
+{
+"USPS": "TN",
+"GEOID": "4706640",
+"ANSICODE": "02402693",
+"NAME": "Bloomingdale CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "25589033",
+"AWATER": "33",
+"ALAND_SQMI": "9.88",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.582269",
+"INTPTLONG": "-82.506765"
+},
+{
+"USPS": "TN",
+"GEOID": "4706740",
+"ANSICODE": "02402695",
+"NAME": "Blountville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "12780816",
+"AWATER": "0",
+"ALAND_SQMI": "4.935",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.532994",
+"INTPTLONG": "-82.32887"
+},
+{
+"USPS": "TN",
+"GEOID": "4706960",
+"ANSICODE": "02403884",
+"NAME": "Bluff City city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4525140",
+"AWATER": "272751",
+"ALAND_SQMI": "1.747",
+"AWATER_SQMI": "0.105",
+"INTPTLAT": "36.459484",
+"INTPTLONG": "-82.277888"
+},
+{
+"USPS": "TN",
+"GEOID": "4707120",
+"ANSICODE": "02813077",
+"NAME": "Bogota CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6265180",
+"AWATER": "0",
+"ALAND_SQMI": "2.419",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.162032",
+"INTPTLONG": "-89.43898"
+},
+{
+"USPS": "TN",
+"GEOID": "4707180",
+"ANSICODE": "02403890",
+"NAME": "Bolivar city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21014546",
+"AWATER": "26585",
+"ALAND_SQMI": "8.114",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "35.264019",
+"INTPTLONG": "-89.011896"
+},
+{
+"USPS": "TN",
+"GEOID": "4707240",
+"ANSICODE": "02804628",
+"NAME": "Bon Air CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5103277",
+"AWATER": "47739",
+"ALAND_SQMI": "1.97",
+"AWATER_SQMI": "0.018",
+"INTPTLAT": "35.933264",
+"INTPTLONG": "-85.370127"
+},
+{
+"USPS": "TN",
+"GEOID": "4707280",
+"ANSICODE": "02584572",
+"NAME": "Bon Aqua Junction CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "12199376",
+"AWATER": "0",
+"ALAND_SQMI": "4.71",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.928121",
+"INTPTLONG": "-87.312356"
+},
+{
+"USPS": "TN",
+"GEOID": "4707620",
+"ANSICODE": "02586043",
+"NAME": "Bowman CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5926555",
+"AWATER": "4346",
+"ALAND_SQMI": "2.288",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.061625",
+"INTPTLONG": "-85.035721"
+},
+{
+"USPS": "TN",
+"GEOID": "4707840",
+"ANSICODE": "02405310",
+"NAME": "Braden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9517762",
+"AWATER": "0",
+"ALAND_SQMI": "3.675",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.368471",
+"INTPTLONG": "-89.571791"
+},
+{
+"USPS": "TN",
+"GEOID": "4707860",
+"ANSICODE": "02405311",
+"NAME": "Bradford town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4584123",
+"AWATER": "0",
+"ALAND_SQMI": "1.77",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.073782",
+"INTPTLONG": "-88.81632"
+},
+{
+"USPS": "TN",
+"GEOID": "4708080",
+"ANSICODE": "02584573",
+"NAME": "Bransford CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10435485",
+"AWATER": "0",
+"ALAND_SQMI": "4.029",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.513296",
+"INTPTLONG": "-86.285261"
+},
+{
+"USPS": "TN",
+"GEOID": "4708280",
+"ANSICODE": "02403919",
+"NAME": "Brentwood city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "106473686",
+"AWATER": "113709",
+"ALAND_SQMI": "41.11",
+"AWATER_SQMI": "0.044",
+"INTPTLAT": "35.994272",
+"INTPTLONG": "-86.777625"
+},
+{
+"USPS": "TN",
+"GEOID": "4708400",
+"ANSICODE": "02804629",
+"NAME": "Briceville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1249934",
+"AWATER": "0",
+"ALAND_SQMI": "0.483",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.177839",
+"INTPTLONG": "-84.183615"
+},
+{
+"USPS": "TN",
+"GEOID": "4708500",
+"ANSICODE": "02405320",
+"NAME": "Brighton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7863603",
+"AWATER": "0",
+"ALAND_SQMI": "3.036",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.481272",
+"INTPTLONG": "-89.735359"
+},
+{
+"USPS": "TN",
+"GEOID": "4708540",
+"ANSICODE": "02403927",
+"NAME": "Bristol city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "84600599",
+"AWATER": "402258",
+"ALAND_SQMI": "32.664",
+"AWATER_SQMI": "0.155",
+"INTPTLAT": "36.558549",
+"INTPTLONG": "-82.217001"
+},
+{
+"USPS": "TN",
+"GEOID": "4708920",
+"ANSICODE": "02403941",
+"NAME": "Brownsville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "25535974",
+"AWATER": "0",
+"ALAND_SQMI": "9.859",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.589036",
+"INTPTLONG": "-89.257856"
+},
+{
+"USPS": "TN",
+"GEOID": "4708960",
+"ANSICODE": "02405335",
+"NAME": "Bruceton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4356290",
+"AWATER": "0",
+"ALAND_SQMI": "1.682",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.034881",
+"INTPTLONG": "-88.24657"
+},
+{
+"USPS": "TN",
+"GEOID": "4709200",
+"ANSICODE": "02813095",
+"NAME": "Buchanan CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2730225",
+"AWATER": "0",
+"ALAND_SQMI": "1.054",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.434018",
+"INTPTLONG": "-88.202751"
+},
+{
+"USPS": "TN",
+"GEOID": "4709560",
+"ANSICODE": "02405342",
+"NAME": "Bulls Gap town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3155162",
+"AWATER": "0",
+"ALAND_SQMI": "1.218",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.261636",
+"INTPTLONG": "-83.078843"
+},
+{
+"USPS": "TN",
+"GEOID": "4709860",
+"ANSICODE": "02405346",
+"NAME": "Burlison town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2720158",
+"AWATER": "0",
+"ALAND_SQMI": "1.05",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.55689",
+"INTPTLONG": "-89.784603"
+},
+{
+"USPS": "TN",
+"GEOID": "4709880",
+"ANSICODE": "02405348",
+"NAME": "Burns town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "8747786",
+"AWATER": "14072",
+"ALAND_SQMI": "3.378",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "36.050207",
+"INTPTLONG": "-87.298002"
+},
+{
+"USPS": "TN",
+"GEOID": "4710080",
+"ANSICODE": "02804630",
+"NAME": "Butler CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1975547",
+"AWATER": "49003",
+"ALAND_SQMI": "0.763",
+"AWATER_SQMI": "0.019",
+"INTPTLAT": "36.357069",
+"INTPTLONG": "-82.035589"
+},
+{
+"USPS": "TN",
+"GEOID": "4710180",
+"ANSICODE": "02405353",
+"NAME": "Byrdstown town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3853178",
+"AWATER": "0",
+"ALAND_SQMI": "1.488",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.573626",
+"INTPTLONG": "-85.134193"
+},
+{
+"USPS": "TN",
+"GEOID": "4710440",
+"ANSICODE": "02405362",
+"NAME": "Calhoun town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3075326",
+"AWATER": "152681",
+"ALAND_SQMI": "1.187",
+"AWATER_SQMI": "0.059",
+"INTPTLAT": "35.301834",
+"INTPTLONG": "-84.741456"
+},
+{
+"USPS": "TN",
+"GEOID": "4710560",
+"ANSICODE": "02403977",
+"NAME": "Camden city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "14702998",
+"AWATER": "0",
+"ALAND_SQMI": "5.677",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.066251",
+"INTPTLONG": "-88.104609"
+},
+{
+"USPS": "TN",
+"GEOID": "4711280",
+"ANSICODE": "02406226",
+"NAME": "Carthage town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7516957",
+"AWATER": "0",
+"ALAND_SQMI": "2.902",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.256557",
+"INTPTLONG": "-85.942885"
+},
+{
+"USPS": "TN",
+"GEOID": "4711360",
+"ANSICODE": "02406230",
+"NAME": "Caryville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13210305",
+"AWATER": "708064",
+"ALAND_SQMI": "5.101",
+"AWATER_SQMI": "0.273",
+"INTPTLAT": "36.325151",
+"INTPTLONG": "-84.218158"
+},
+{
+"USPS": "TN",
+"GEOID": "4711440",
+"ANSICODE": "02584574",
+"NAME": "Castalian Springs CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "15067208",
+"AWATER": "0",
+"ALAND_SQMI": "5.817",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.401198",
+"INTPTLONG": "-86.306778"
+},
+{
+"USPS": "TN",
+"GEOID": "4711980",
+"ANSICODE": "02404013",
+"NAME": "Cedar Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "1667976",
+"AWATER": "0",
+"ALAND_SQMI": "0.644",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.551197",
+"INTPTLONG": "-87.001049"
+},
+{
+"USPS": "TN",
+"GEOID": "4712100",
+"ANSICODE": "02404018",
+"NAME": "Celina city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4774244",
+"AWATER": "245",
+"ALAND_SQMI": "1.843",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.547611",
+"INTPTLONG": "-85.503754"
+},
+{
+"USPS": "TN",
+"GEOID": "4712380",
+"ANSICODE": "02406243",
+"NAME": "Centertown town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2394293",
+"AWATER": "0",
+"ALAND_SQMI": "0.924",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.725116",
+"INTPTLONG": "-85.919742"
+},
+{
+"USPS": "TN",
+"GEOID": "4712420",
+"ANSICODE": "02406244",
+"NAME": "Centerville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "27868535",
+"AWATER": "0",
+"ALAND_SQMI": "10.76",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.8262",
+"INTPTLONG": "-87.438292"
+},
+{
+"USPS": "TN",
+"GEOID": "4712460",
+"ANSICODE": "02402756",
+"NAME": "Central CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9122245",
+"AWATER": "55095",
+"ALAND_SQMI": "3.522",
+"AWATER_SQMI": "0.021",
+"INTPTLAT": "36.333803",
+"INTPTLONG": "-82.296864"
+},
+{
+"USPS": "TN",
+"GEOID": "4712880",
+"ANSICODE": "02406254",
+"NAME": "Chapel Hill town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9712051",
+"AWATER": "0",
+"ALAND_SQMI": "3.75",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.628318",
+"INTPTLONG": "-86.696896"
+},
+{
+"USPS": "TN",
+"GEOID": "4713020",
+"ANSICODE": "02404029",
+"NAME": "Charleston city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2687875",
+"AWATER": "89408",
+"ALAND_SQMI": "1.038",
+"AWATER_SQMI": "0.035",
+"INTPTLAT": "35.286511",
+"INTPTLONG": "-84.761672"
+},
+{
+"USPS": "TN",
+"GEOID": "4713080",
+"ANSICODE": "02406257",
+"NAME": "Charlotte town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10510774",
+"AWATER": "0",
+"ALAND_SQMI": "4.058",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.186136",
+"INTPTLONG": "-87.338884"
+},
+{
+"USPS": "TN",
+"GEOID": "4714000",
+"ANSICODE": "02404035",
+"NAME": "Chattanooga city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "368694994",
+"AWATER": "20014174",
+"ALAND_SQMI": "142.354",
+"AWATER_SQMI": "7.728",
+"INTPTLAT": "35.065958",
+"INTPTLONG": "-85.248386"
+},
+{
+"USPS": "TN",
+"GEOID": "4714220",
+"ANSICODE": "02586044",
+"NAME": "Chesterfield CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "19897193",
+"AWATER": "37110",
+"ALAND_SQMI": "7.682",
+"AWATER_SQMI": "0.014",
+"INTPTLAT": "35.652772",
+"INTPTLONG": "-88.266975"
+},
+{
+"USPS": "TN",
+"GEOID": "4714520",
+"ANSICODE": "02813101",
+"NAME": "Chewalla CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3474482",
+"AWATER": "0",
+"ALAND_SQMI": "1.342",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.020862",
+"INTPTLONG": "-88.642673"
+},
+{
+"USPS": "TN",
+"GEOID": "4714620",
+"ANSICODE": "02813089",
+"NAME": "Childers Hill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3123631",
+"AWATER": "0",
+"ALAND_SQMI": "1.206",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.081499",
+"INTPTLONG": "-88.326711"
+},
+{
+"USPS": "TN",
+"GEOID": "4714860",
+"ANSICODE": "02584575",
+"NAME": "Christiana CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "22937866",
+"AWATER": "0",
+"ALAND_SQMI": "8.856",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.719269",
+"INTPTLONG": "-86.412922"
+},
+{
+"USPS": "TN",
+"GEOID": "4714980",
+"ANSICODE": "02404050",
+"NAME": "Church Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "24435502",
+"AWATER": "1088748",
+"ALAND_SQMI": "9.435",
+"AWATER_SQMI": "0.42",
+"INTPTLAT": "36.519626",
+"INTPTLONG": "-82.714098"
+},
+{
+"USPS": "TN",
+"GEOID": "4715120",
+"ANSICODE": "02586045",
+"NAME": "Clarkrange CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "26303646",
+"AWATER": "0",
+"ALAND_SQMI": "10.156",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.18572",
+"INTPTLONG": "-85.009605"
+},
+{
+"USPS": "TN",
+"GEOID": "4715140",
+"ANSICODE": "02406271",
+"NAME": "Clarksburg town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6453947",
+"AWATER": "0",
+"ALAND_SQMI": "2.492",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.870486",
+"INTPTLONG": "-88.393723"
+},
+{
+"USPS": "TN",
+"GEOID": "4715160",
+"ANSICODE": "02404061",
+"NAME": "Clarksville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "257446809",
+"AWATER": "1812434",
+"ALAND_SQMI": "99.401",
+"AWATER_SQMI": "0.7",
+"INTPTLAT": "36.56643",
+"INTPTLONG": "-87.345216"
+},
+{
+"USPS": "TN",
+"GEOID": "4715400",
+"ANSICODE": "02404070",
+"NAME": "Cleveland city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "70170609",
+"AWATER": "19082",
+"ALAND_SQMI": "27.093",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "35.182417",
+"INTPTLONG": "-84.869733"
+},
+{
+"USPS": "TN",
+"GEOID": "4715480",
+"ANSICODE": "02404074",
+"NAME": "Clifton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "14406007",
+"AWATER": "1475529",
+"ALAND_SQMI": "5.562",
+"AWATER_SQMI": "0.57",
+"INTPTLAT": "35.377286",
+"INTPTLONG": "-87.991172"
+},
+{
+"USPS": "TN",
+"GEOID": "4715580",
+"ANSICODE": "02404078",
+"NAME": "Clinton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "30096460",
+"AWATER": "1612264",
+"ALAND_SQMI": "11.62",
+"AWATER_SQMI": "0.622",
+"INTPTLAT": "36.097338",
+"INTPTLONG": "-84.128945"
+},
+{
+"USPS": "TN",
+"GEOID": "4715880",
+"ANSICODE": "02586046",
+"NAME": "Coalfield CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "64056305",
+"AWATER": "933",
+"ALAND_SQMI": "24.732",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.022835",
+"INTPTLONG": "-84.442491"
+},
+{
+"USPS": "TN",
+"GEOID": "4715920",
+"ANSICODE": "02404086",
+"NAME": "Coalmont city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "15687580",
+"AWATER": "350607",
+"ALAND_SQMI": "6.057",
+"AWATER_SQMI": "0.135",
+"INTPTLAT": "35.344173",
+"INTPTLONG": "-85.713781"
+},
+{
+"USPS": "TN",
+"GEOID": "4716060",
+"ANSICODE": "02813107",
+"NAME": "Coker Creek CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4964400",
+"AWATER": "0",
+"ALAND_SQMI": "1.917",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.263214",
+"INTPTLONG": "-84.28821"
+},
+{
+"USPS": "TN",
+"GEOID": "4716300",
+"ANSICODE": "02404099",
+"NAME": "Collegedale city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "31159940",
+"AWATER": "0",
+"ALAND_SQMI": "12.031",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.052602",
+"INTPTLONG": "-85.048799"
+},
+{
+"USPS": "TN",
+"GEOID": "4716420",
+"ANSICODE": "02406295",
+"NAME": "Collierville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "94056755",
+"AWATER": "199087",
+"ALAND_SQMI": "36.316",
+"AWATER_SQMI": "0.077",
+"INTPTLAT": "35.048925",
+"INTPTLONG": "-89.697076"
+},
+{
+"USPS": "TN",
+"GEOID": "4716480",
+"ANSICODE": "02404102",
+"NAME": "Collinwood city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7202628",
+"AWATER": "0",
+"ALAND_SQMI": "2.781",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.17451",
+"INTPTLONG": "-87.744093"
+},
+{
+"USPS": "TN",
+"GEOID": "4716500",
+"ANSICODE": "02402789",
+"NAME": "Colonial Heights CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9898255",
+"AWATER": "698798",
+"ALAND_SQMI": "3.822",
+"AWATER_SQMI": "0.27",
+"INTPTLAT": "36.49445",
+"INTPTLONG": "-82.490623"
+},
+{
+"USPS": "TN",
+"GEOID": "4716540",
+"ANSICODE": "02404106",
+"NAME": "Columbia city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "85726836",
+"AWATER": "66872",
+"ALAND_SQMI": "33.099",
+"AWATER_SQMI": "0.026",
+"INTPTLAT": "35.622509",
+"INTPTLONG": "-87.049766"
+},
+{
+"USPS": "TN",
+"GEOID": "4716740",
+"ANSICODE": "02813108",
+"NAME": "Conasauga CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "980547",
+"AWATER": "0",
+"ALAND_SQMI": "0.379",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.005212",
+"INTPTLONG": "-84.727607"
+},
+{
+"USPS": "TN",
+"GEOID": "4716920",
+"ANSICODE": "02404122",
+"NAME": "Cookeville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "92644218",
+"AWATER": "457946",
+"ALAND_SQMI": "35.77",
+"AWATER_SQMI": "0.177",
+"INTPTLAT": "36.146926",
+"INTPTLONG": "-85.512653"
+},
+{
+"USPS": "TN",
+"GEOID": "4716980",
+"ANSICODE": "02406309",
+"NAME": "Coopertown town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "81842735",
+"AWATER": "0",
+"ALAND_SQMI": "31.6",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.414238",
+"INTPTLONG": "-86.965786"
+},
+{
+"USPS": "TN",
+"GEOID": "4717000",
+"ANSICODE": "02404125",
+"NAME": "Copperhill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4582444",
+"AWATER": "83920",
+"ALAND_SQMI": "1.769",
+"AWATER_SQMI": "0.032",
+"INTPTLAT": "34.998971",
+"INTPTLONG": "-84.391339"
+},
+{
+"USPS": "TN",
+"GEOID": "4717180",
+"ANSICODE": "02406315",
+"NAME": "Cornersville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "14380026",
+"AWATER": "0",
+"ALAND_SQMI": "5.552",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.363395",
+"INTPTLONG": "-86.858376"
+},
+{
+"USPS": "TN",
+"GEOID": "4717300",
+"ANSICODE": "02813075",
+"NAME": "Cosby CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "14331180",
+"AWATER": "0",
+"ALAND_SQMI": "5.533",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.795132",
+"INTPTLONG": "-83.245657"
+},
+{
+"USPS": "TN",
+"GEOID": "4717340",
+"ANSICODE": "02406316",
+"NAME": "Cottage Grove town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "443237",
+"AWATER": "0",
+"ALAND_SQMI": "0.171",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.378173",
+"INTPTLONG": "-88.478957"
+},
+{
+"USPS": "TN",
+"GEOID": "4717420",
+"ANSICODE": "02584576",
+"NAME": "Cottontown CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9090538",
+"AWATER": "0",
+"ALAND_SQMI": "3.51",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.448941",
+"INTPTLONG": "-86.533597"
+},
+{
+"USPS": "TN",
+"GEOID": "4717520",
+"ANSICODE": "02813088",
+"NAME": "Counce CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3920670",
+"AWATER": "0",
+"ALAND_SQMI": "1.514",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.040447",
+"INTPTLONG": "-88.2717"
+},
+{
+"USPS": "TN",
+"GEOID": "4717680",
+"ANSICODE": "02404139",
+"NAME": "Covington city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "29450879",
+"AWATER": "15337",
+"ALAND_SQMI": "11.371",
+"AWATER_SQMI": "0.006",
+"INTPTLAT": "35.565812",
+"INTPTLONG": "-89.648088"
+},
+{
+"USPS": "TN",
+"GEOID": "4717700",
+"ANSICODE": "02404142",
+"NAME": "Cowan city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5381784",
+"AWATER": "0",
+"ALAND_SQMI": "2.078",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.163028",
+"INTPTLONG": "-86.014118"
+},
+{
+"USPS": "TN",
+"GEOID": "4717840",
+"ANSICODE": "02404144",
+"NAME": "Crab Orchard city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "28321919",
+"AWATER": "0",
+"ALAND_SQMI": "10.935",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.906604",
+"INTPTLONG": "-84.884714"
+},
+{
+"USPS": "TN",
+"GEOID": "4718420",
+"ANSICODE": "02404158",
+"NAME": "Cross Plains city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "22505036",
+"AWATER": "0",
+"ALAND_SQMI": "8.689",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.541247",
+"INTPTLONG": "-86.676636"
+},
+{
+"USPS": "TN",
+"GEOID": "4718540",
+"ANSICODE": "02404161",
+"NAME": "Crossville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "52841605",
+"AWATER": "1077517",
+"ALAND_SQMI": "20.402",
+"AWATER_SQMI": "0.416",
+"INTPTLAT": "35.951539",
+"INTPTLONG": "-85.030587"
+},
+{
+"USPS": "TN",
+"GEOID": "4718620",
+"ANSICODE": "02404163",
+"NAME": "Crump city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32843091",
+"AWATER": "26059",
+"ALAND_SQMI": "12.681",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "35.230128",
+"INTPTLONG": "-88.346135"
+},
+{
+"USPS": "TN",
+"GEOID": "4718820",
+"ANSICODE": "02406346",
+"NAME": "Cumberland City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "12963407",
+"AWATER": "716148",
+"ALAND_SQMI": "5.005",
+"AWATER_SQMI": "0.277",
+"INTPTLAT": "36.379739",
+"INTPTLONG": "-87.639869"
+},
+{
+"USPS": "TN",
+"GEOID": "4718880",
+"ANSICODE": "02406347",
+"NAME": "Cumberland Gap town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "852075",
+"AWATER": "0",
+"ALAND_SQMI": "0.329",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.597415",
+"INTPTLONG": "-83.66579"
+},
+{
+"USPS": "TN",
+"GEOID": "4719360",
+"ANSICODE": "02813090",
+"NAME": "Dancyville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3749883",
+"AWATER": "0",
+"ALAND_SQMI": "1.448",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.4067",
+"INTPTLONG": "-89.297041"
+},
+{
+"USPS": "TN",
+"GEOID": "4719380",
+"ANSICODE": "02406353",
+"NAME": "Dandridge town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "15403020",
+"AWATER": "1371987",
+"ALAND_SQMI": "5.947",
+"AWATER_SQMI": "0.53",
+"INTPTLAT": "36.0286",
+"INTPTLONG": "-83.430421"
+},
+{
+"USPS": "TN",
+"GEOID": "4719500",
+"ANSICODE": "02586047",
+"NAME": "Darden CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "21733838",
+"AWATER": "0",
+"ALAND_SQMI": "8.391",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.638402",
+"INTPTLONG": "-88.226111"
+},
+{
+"USPS": "TN",
+"GEOID": "4719700",
+"ANSICODE": "02404196",
+"NAME": "Dayton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "20191770",
+"AWATER": "613490",
+"ALAND_SQMI": "7.796",
+"AWATER_SQMI": "0.237",
+"INTPTLAT": "35.491479",
+"INTPTLONG": "-85.012322"
+},
+{
+"USPS": "TN",
+"GEOID": "4719880",
+"ANSICODE": "02406365",
+"NAME": "Decatur town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9831107",
+"AWATER": "0",
+"ALAND_SQMI": "3.796",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.529137",
+"INTPTLONG": "-84.793319"
+},
+{
+"USPS": "TN",
+"GEOID": "4719900",
+"ANSICODE": "02406367",
+"NAME": "Decaturville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4279205",
+"AWATER": "0",
+"ALAND_SQMI": "1.652",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.581907",
+"INTPTLONG": "-88.11951"
+},
+{
+"USPS": "TN",
+"GEOID": "4719920",
+"ANSICODE": "02404209",
+"NAME": "Decherd city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "12419902",
+"AWATER": "15348",
+"ALAND_SQMI": "4.795",
+"AWATER_SQMI": "0.006",
+"INTPTLAT": "35.215851",
+"INTPTLONG": "-86.074705"
+},
+{
+"USPS": "TN",
+"GEOID": "4720080",
+"ANSICODE": "02813110",
+"NAME": "Delano CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9920806",
+"AWATER": "224329",
+"ALAND_SQMI": "3.83",
+"AWATER_SQMI": "0.087",
+"INTPTLAT": "35.25645",
+"INTPTLONG": "-84.561726"
+},
+{
+"USPS": "TN",
+"GEOID": "4720120",
+"ANSICODE": "02813100",
+"NAME": "Dellrose CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5863261",
+"AWATER": "0",
+"ALAND_SQMI": "2.264",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.11583",
+"INTPTLONG": "-86.80352"
+},
+{
+"USPS": "TN",
+"GEOID": "4720620",
+"ANSICODE": "02404227",
+"NAME": "Dickson city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "52368633",
+"AWATER": "209323",
+"ALAND_SQMI": "20.22",
+"AWATER_SQMI": "0.081",
+"INTPTLAT": "36.06332",
+"INTPTLONG": "-87.368842"
+},
+{
+"USPS": "TN",
+"GEOID": "4720930",
+"ANSICODE": "02586048",
+"NAME": "Dodson Branch CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "28767414",
+"AWATER": "0",
+"ALAND_SQMI": "11.107",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.314886",
+"INTPTLONG": "-85.532187"
+},
+{
+"USPS": "TN",
+"GEOID": "4721400",
+"ANSICODE": "02403506",
+"NAME": "Dover city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9909807",
+"AWATER": "272183",
+"ALAND_SQMI": "3.826",
+"AWATER_SQMI": "0.105",
+"INTPTLAT": "36.481588",
+"INTPTLONG": "-87.843775"
+},
+{
+"USPS": "TN",
+"GEOID": "4721420",
+"ANSICODE": "02406392",
+"NAME": "Dowelltown town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1948488",
+"AWATER": "0",
+"ALAND_SQMI": "0.752",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.012509",
+"INTPTLONG": "-85.942575"
+},
+{
+"USPS": "TN",
+"GEOID": "4721500",
+"ANSICODE": "02406393",
+"NAME": "Doyle town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3200836",
+"AWATER": "0",
+"ALAND_SQMI": "1.236",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.855273",
+"INTPTLONG": "-85.512084"
+},
+{
+"USPS": "TN",
+"GEOID": "4721540",
+"ANSICODE": "02406395",
+"NAME": "Dresden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "15387026",
+"AWATER": "40634",
+"ALAND_SQMI": "5.941",
+"AWATER_SQMI": "0.016",
+"INTPTLAT": "36.279924",
+"INTPTLONG": "-88.6991"
+},
+{
+"USPS": "TN",
+"GEOID": "4721740",
+"ANSICODE": "02403512",
+"NAME": "Ducktown city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "6841019",
+"AWATER": "0",
+"ALAND_SQMI": "2.641",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.036033",
+"INTPTLONG": "-84.384832"
+},
+{
+"USPS": "TN",
+"GEOID": "4721860",
+"ANSICODE": "02813113",
+"NAME": "Dukedom CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4831113",
+"AWATER": "7692",
+"ALAND_SQMI": "1.865",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "36.493955",
+"INTPTLONG": "-88.721924"
+},
+{
+"USPS": "TN",
+"GEOID": "4722000",
+"ANSICODE": "02403517",
+"NAME": "Dunlap city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "27979461",
+"AWATER": "0",
+"ALAND_SQMI": "10.803",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.36753",
+"INTPTLONG": "-85.389828"
+},
+{
+"USPS": "TN",
+"GEOID": "4722180",
+"ANSICODE": "02403524",
+"NAME": "Dyer city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5942370",
+"AWATER": "0",
+"ALAND_SQMI": "2.294",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.070987",
+"INTPTLONG": "-88.992059"
+},
+{
+"USPS": "TN",
+"GEOID": "4722200",
+"ANSICODE": "02403525",
+"NAME": "Dyersburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "44856552",
+"AWATER": "290597",
+"ALAND_SQMI": "17.319",
+"AWATER_SQMI": "0.112",
+"INTPTLAT": "36.046823",
+"INTPTLONG": "-89.37797"
+},
+{
+"USPS": "TN",
+"GEOID": "4722340",
+"ANSICODE": "02402420",
+"NAME": "Eagleton Village CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "7860790",
+"AWATER": "0",
+"ALAND_SQMI": "3.035",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.788178",
+"INTPTLONG": "-83.936225"
+},
+{
+"USPS": "TN",
+"GEOID": "4722360",
+"ANSICODE": "02403527",
+"NAME": "Eagleville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7287936",
+"AWATER": "0",
+"ALAND_SQMI": "2.814",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.739194",
+"INTPTLONG": "-86.652725"
+},
+{
+"USPS": "TN",
+"GEOID": "4722500",
+"ANSICODE": "02402424",
+"NAME": "East Cleveland CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3237811",
+"AWATER": "0",
+"ALAND_SQMI": "1.25",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.152463",
+"INTPTLONG": "-84.854121"
+},
+{
+"USPS": "TN",
+"GEOID": "4722720",
+"ANSICODE": "02403535",
+"NAME": "East Ridge city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21450132",
+"AWATER": "0",
+"ALAND_SQMI": "8.282",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "34.997302",
+"INTPTLONG": "-85.228507"
+},
+{
+"USPS": "TN",
+"GEOID": "4722920",
+"ANSICODE": "02406417",
+"NAME": "Eastview town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13256826",
+"AWATER": "0",
+"ALAND_SQMI": "5.118",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.087663",
+"INTPTLONG": "-88.551685"
+},
+{
+"USPS": "TN",
+"GEOID": "4723440",
+"ANSICODE": "02586051",
+"NAME": "Elgin CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5030202",
+"AWATER": "0",
+"ALAND_SQMI": "1.942",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.328397",
+"INTPTLONG": "-84.609059"
+},
+{
+"USPS": "TN",
+"GEOID": "4723500",
+"ANSICODE": "02403552",
+"NAME": "Elizabethton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "24735104",
+"AWATER": "376933",
+"ALAND_SQMI": "9.55",
+"AWATER_SQMI": "0.146",
+"INTPTLAT": "36.339572",
+"INTPTLONG": "-82.2378"
+},
+{
+"USPS": "TN",
+"GEOID": "4723660",
+"ANSICODE": "02403557",
+"NAME": "Elkton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5158325",
+"AWATER": "0",
+"ALAND_SQMI": "1.992",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.062844",
+"INTPTLONG": "-86.895811"
+},
+{
+"USPS": "TN",
+"GEOID": "4723880",
+"ANSICODE": "02804631",
+"NAME": "Embreeville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3480062",
+"AWATER": "218302",
+"ALAND_SQMI": "1.344",
+"AWATER_SQMI": "0.084",
+"INTPTLAT": "36.175869",
+"INTPTLONG": "-82.448926"
+},
+{
+"USPS": "TN",
+"GEOID": "4724040",
+"ANSICODE": "02406451",
+"NAME": "Englewood town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4947169",
+"AWATER": "0",
+"ALAND_SQMI": "1.91",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.422852",
+"INTPTLONG": "-84.488274"
+},
+{
+"USPS": "TN",
+"GEOID": "4724240",
+"ANSICODE": "02406455",
+"NAME": "Enville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3742521",
+"AWATER": "0",
+"ALAND_SQMI": "1.445",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.391056",
+"INTPTLONG": "-88.430313"
+},
+{
+"USPS": "TN",
+"GEOID": "4724320",
+"ANSICODE": "02403569",
+"NAME": "Erin city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "10091312",
+"AWATER": "5918",
+"ALAND_SQMI": "3.896",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.316278",
+"INTPTLONG": "-87.700837"
+},
+{
+"USPS": "TN",
+"GEOID": "4724360",
+"ANSICODE": "02406459",
+"NAME": "Erwin town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10686886",
+"AWATER": "12537",
+"ALAND_SQMI": "4.126",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "36.145833",
+"INTPTLONG": "-82.411994"
+},
+{
+"USPS": "TN",
+"GEOID": "4724400",
+"ANSICODE": "02813083",
+"NAME": "Essary Springs CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10694516",
+"AWATER": "0",
+"ALAND_SQMI": "4.129",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.011269",
+"INTPTLONG": "-88.802494"
+},
+{
+"USPS": "TN",
+"GEOID": "4724440",
+"ANSICODE": "02406462",
+"NAME": "Estill Springs town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "11725136",
+"AWATER": "822323",
+"ALAND_SQMI": "4.527",
+"AWATER_SQMI": "0.318",
+"INTPTLAT": "35.256889",
+"INTPTLONG": "-86.122042"
+},
+{
+"USPS": "TN",
+"GEOID": "4724460",
+"ANSICODE": "02406466",
+"NAME": "Ethridge town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2985991",
+"AWATER": "0",
+"ALAND_SQMI": "1.153",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.321751",
+"INTPTLONG": "-87.301322"
+},
+{
+"USPS": "TN",
+"GEOID": "4724480",
+"ANSICODE": "02403572",
+"NAME": "Etowah city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7319124",
+"AWATER": "0",
+"ALAND_SQMI": "2.826",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.338141",
+"INTPTLONG": "-84.5282"
+},
+{
+"USPS": "TN",
+"GEOID": "4724640",
+"ANSICODE": "02586052",
+"NAME": "Eva CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5154613",
+"AWATER": "103484",
+"ALAND_SQMI": "1.99",
+"AWATER_SQMI": "0.04",
+"INTPTLAT": "36.067853",
+"INTPTLONG": "-88.007075"
+},
+{
+"USPS": "TN",
+"GEOID": "4724960",
+"ANSICODE": "02584577",
+"NAME": "Fairfield CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2567853",
+"AWATER": "0",
+"ALAND_SQMI": "0.991",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.620881",
+"INTPTLONG": "-86.342491"
+},
+{
+"USPS": "TN",
+"GEOID": "4724980",
+"ANSICODE": "02402468",
+"NAME": "Fairfield Glade CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "59567514",
+"AWATER": "1237287",
+"ALAND_SQMI": "22.999",
+"AWATER_SQMI": "0.478",
+"INTPTLAT": "36.003783",
+"INTPTLONG": "-84.872738"
+},
+{
+"USPS": "TN",
+"GEOID": "4724990",
+"ANSICODE": "02584578",
+"NAME": "Fairgarden CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4483880",
+"AWATER": "0",
+"ALAND_SQMI": "1.731",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.898225",
+"INTPTLONG": "-83.411961"
+},
+{
+"USPS": "TN",
+"GEOID": "4725080",
+"ANSICODE": "02402470",
+"NAME": "Fairmount CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10849470",
+"AWATER": "0",
+"ALAND_SQMI": "4.189",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.186456",
+"INTPTLONG": "-85.330236"
+},
+{
+"USPS": "TN",
+"GEOID": "4725440",
+"ANSICODE": "02403594",
+"NAME": "Fairview city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "44900462",
+"AWATER": "77953",
+"ALAND_SQMI": "17.336",
+"AWATER_SQMI": "0.03",
+"INTPTLAT": "35.981704",
+"INTPTLONG": "-87.131415"
+},
+{
+"USPS": "TN",
+"GEOID": "4725540",
+"ANSICODE": "02402475",
+"NAME": "Fall Branch CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11699494",
+"AWATER": "0",
+"ALAND_SQMI": "4.517",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.41615",
+"INTPTLONG": "-82.624187"
+},
+{
+"USPS": "TN",
+"GEOID": "4725560",
+"ANSICODE": "02584579",
+"NAME": "Falling Water CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "12979103",
+"AWATER": "0",
+"ALAND_SQMI": "5.011",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.195925",
+"INTPTLONG": "-85.259423"
+},
+{
+"USPS": "TN",
+"GEOID": "4725740",
+"ANSICODE": "02813111",
+"NAME": "Farner CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3781601",
+"AWATER": "0",
+"ALAND_SQMI": "1.46",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.154361",
+"INTPTLONG": "-84.319024"
+},
+{
+"USPS": "TN",
+"GEOID": "4725760",
+"ANSICODE": "02406494",
+"NAME": "Farragut town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "41382769",
+"AWATER": "419733",
+"ALAND_SQMI": "15.978",
+"AWATER_SQMI": "0.162",
+"INTPTLAT": "35.87618",
+"INTPTLONG": "-84.180016"
+},
+{
+"USPS": "TN",
+"GEOID": "4725920",
+"ANSICODE": "02403602",
+"NAME": "Fayetteville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "24917336",
+"AWATER": "0",
+"ALAND_SQMI": "9.621",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.148964",
+"INTPTLONG": "-86.563478"
+},
+{
+"USPS": "TN",
+"GEOID": "4726120",
+"ANSICODE": "02586053",
+"NAME": "Fincastle CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9460981",
+"AWATER": "0",
+"ALAND_SQMI": "3.653",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.403811",
+"INTPTLONG": "-84.047922"
+},
+{
+"USPS": "TN",
+"GEOID": "4726160",
+"ANSICODE": "02403610",
+"NAME": "Finger city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4067161",
+"AWATER": "0",
+"ALAND_SQMI": "1.57",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.357019",
+"INTPTLONG": "-88.616995"
+},
+{
+"USPS": "TN",
+"GEOID": "4726180",
+"ANSICODE": "02804632",
+"NAME": "Finley CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3378343",
+"AWATER": "0",
+"ALAND_SQMI": "1.304",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.035723",
+"INTPTLONG": "-89.479891"
+},
+{
+"USPS": "TN",
+"GEOID": "4726490",
+"ANSICODE": "02584580",
+"NAME": "Flat Top Mountain CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "44868572",
+"AWATER": "0",
+"ALAND_SQMI": "17.324",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.331901",
+"INTPTLONG": "-85.200046"
+},
+{
+"USPS": "TN",
+"GEOID": "4726580",
+"ANSICODE": "02586054",
+"NAME": "Flintville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "13786305",
+"AWATER": "0",
+"ALAND_SQMI": "5.323",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.060165",
+"INTPTLONG": "-86.416468"
+},
+{
+"USPS": "TN",
+"GEOID": "4727020",
+"ANSICODE": "02403635",
+"NAME": "Forest Hills city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "23921030",
+"AWATER": "4486",
+"ALAND_SQMI": "9.236",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.069968",
+"INTPTLONG": "-86.83623"
+},
+{
+"USPS": "TN",
+"GEOID": "4727640",
+"ANSICODE": "02804633",
+"NAME": "Fowlkes CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5420102",
+"AWATER": "0",
+"ALAND_SQMI": "2.093",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.971969",
+"INTPTLONG": "-89.387933"
+},
+{
+"USPS": "TN",
+"GEOID": "4727700",
+"ANSICODE": "02813081",
+"NAME": "Frankewing CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2441696",
+"AWATER": "0",
+"ALAND_SQMI": "0.943",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.194433",
+"INTPTLONG": "-86.856838"
+},
+{
+"USPS": "TN",
+"GEOID": "4727740",
+"ANSICODE": "02403658",
+"NAME": "Franklin city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "110727013",
+"AWATER": "537503",
+"ALAND_SQMI": "42.752",
+"AWATER_SQMI": "0.208",
+"INTPTLAT": "35.921251",
+"INTPTLONG": "-86.852281"
+},
+{
+"USPS": "TN",
+"GEOID": "4727960",
+"ANSICODE": "02403665",
+"NAME": "Friendship city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3415298",
+"AWATER": "0",
+"ALAND_SQMI": "1.319",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.908436",
+"INTPTLONG": "-89.241445"
+},
+{
+"USPS": "TN",
+"GEOID": "4728060",
+"ANSICODE": "02403666",
+"NAME": "Friendsville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7351118",
+"AWATER": "0",
+"ALAND_SQMI": "2.838",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.756353",
+"INTPTLONG": "-84.131961"
+},
+{
+"USPS": "TN",
+"GEOID": "4728380",
+"ANSICODE": "02406535",
+"NAME": "Gadsden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2901494",
+"AWATER": "0",
+"ALAND_SQMI": "1.12",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.776782",
+"INTPTLONG": "-88.986126"
+},
+{
+"USPS": "TN",
+"GEOID": "4728420",
+"ANSICODE": "02406536",
+"NAME": "Gainesboro town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4031504",
+"AWATER": "578917",
+"ALAND_SQMI": "1.557",
+"AWATER_SQMI": "0.224",
+"INTPTLAT": "36.363219",
+"INTPTLONG": "-85.64868"
+},
+{
+"USPS": "TN",
+"GEOID": "4728540",
+"ANSICODE": "02403677",
+"NAME": "Gallatin city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "83327994",
+"AWATER": "1398363",
+"ALAND_SQMI": "32.173",
+"AWATER_SQMI": "0.54",
+"INTPTLAT": "36.378488",
+"INTPTLONG": "-86.46909"
+},
+{
+"USPS": "TN",
+"GEOID": "4728560",
+"ANSICODE": "02403678",
+"NAME": "Gallaway city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "13780739",
+"AWATER": "0",
+"ALAND_SQMI": "5.321",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.322247",
+"INTPTLONG": "-89.608146"
+},
+{
+"USPS": "TN",
+"GEOID": "4728680",
+"ANSICODE": "02406544",
+"NAME": "Garland town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1408338",
+"AWATER": "0",
+"ALAND_SQMI": "0.544",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.587779",
+"INTPTLONG": "-89.753096"
+},
+{
+"USPS": "TN",
+"GEOID": "4728740",
+"ANSICODE": "02406551",
+"NAME": "Gates town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1826011",
+"AWATER": "0",
+"ALAND_SQMI": "0.705",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.840544",
+"INTPTLONG": "-89.408085"
+},
+{
+"USPS": "TN",
+"GEOID": "4728800",
+"ANSICODE": "02403685",
+"NAME": "Gatlinburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "26973327",
+"AWATER": "0",
+"ALAND_SQMI": "10.414",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.724979",
+"INTPTLONG": "-83.493805"
+},
+{
+"USPS": "TN",
+"GEOID": "4728960",
+"ANSICODE": "02403693",
+"NAME": "Germantown city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "51763696",
+"AWATER": "64231",
+"ALAND_SQMI": "19.986",
+"AWATER_SQMI": "0.025",
+"INTPTLAT": "35.081957",
+"INTPTLONG": "-89.782584"
+},
+{
+"USPS": "TN",
+"GEOID": "4729020",
+"ANSICODE": "02406563",
+"NAME": "Gibson town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1582056",
+"AWATER": "0",
+"ALAND_SQMI": "0.611",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.874289",
+"INTPTLONG": "-88.843905"
+},
+{
+"USPS": "TN",
+"GEOID": "4729160",
+"ANSICODE": "02403699",
+"NAME": "Gilt Edge city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7013701",
+"AWATER": "101600",
+"ALAND_SQMI": "2.708",
+"AWATER_SQMI": "0.039",
+"INTPTLAT": "35.534074",
+"INTPTLONG": "-89.830734"
+},
+{
+"USPS": "TN",
+"GEOID": "4729260",
+"ANSICODE": "02805201",
+"NAME": "Gladeville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11728850",
+"AWATER": "0",
+"ALAND_SQMI": "4.529",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.115741",
+"INTPTLONG": "-86.431547"
+},
+{
+"USPS": "TN",
+"GEOID": "4729300",
+"ANSICODE": "02406572",
+"NAME": "Gleason town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5809699",
+"AWATER": "0",
+"ALAND_SQMI": "2.243",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.217382",
+"INTPTLONG": "-88.610668"
+},
+{
+"USPS": "TN",
+"GEOID": "4729920",
+"ANSICODE": "02403712",
+"NAME": "Goodlettsville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "37379180",
+"AWATER": "405440",
+"ALAND_SQMI": "14.432",
+"AWATER_SQMI": "0.157",
+"INTPTLAT": "36.33303",
+"INTPTLONG": "-86.704229"
+},
+{
+"USPS": "TN",
+"GEOID": "4730120",
+"ANSICODE": "02406592",
+"NAME": "Gordonsville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "18416362",
+"AWATER": "129038",
+"ALAND_SQMI": "7.111",
+"AWATER_SQMI": "0.05",
+"INTPTLAT": "36.186129",
+"INTPTLONG": "-85.93149"
+},
+{
+"USPS": "TN",
+"GEOID": "4730220",
+"ANSICODE": "02584581",
+"NAME": "Graball CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5196250",
+"AWATER": "0",
+"ALAND_SQMI": "2.006",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.4837",
+"INTPTLONG": "-86.43953"
+},
+{
+"USPS": "TN",
+"GEOID": "4730280",
+"ANSICODE": "02403724",
+"NAME": "Grand Junction city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3074381",
+"AWATER": "0",
+"ALAND_SQMI": "1.187",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.049955",
+"INTPTLONG": "-89.188862"
+},
+{
+"USPS": "TN",
+"GEOID": "4730700",
+"ANSICODE": "02402545",
+"NAME": "Gray CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3867315",
+"AWATER": "12913",
+"ALAND_SQMI": "1.493",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "36.421146",
+"INTPTLONG": "-82.476467"
+},
+{
+"USPS": "TN",
+"GEOID": "4730760",
+"ANSICODE": "02406607",
+"NAME": "Graysville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3050277",
+"AWATER": "0",
+"ALAND_SQMI": "1.178",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.449332",
+"INTPTLONG": "-85.076359"
+},
+{
+"USPS": "TN",
+"GEOID": "4730880",
+"ANSICODE": "02403739",
+"NAME": "Greenback city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21525017",
+"AWATER": "366993",
+"ALAND_SQMI": "8.311",
+"AWATER_SQMI": "0.142",
+"INTPTLAT": "35.64742",
+"INTPTLONG": "-84.168215"
+},
+{
+"USPS": "TN",
+"GEOID": "4730960",
+"ANSICODE": "02406611",
+"NAME": "Greenbrier town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "18824563",
+"AWATER": "96095",
+"ALAND_SQMI": "7.268",
+"AWATER_SQMI": "0.037",
+"INTPTLAT": "36.421563",
+"INTPTLONG": "-86.790152"
+},
+{
+"USPS": "TN",
+"GEOID": "4730980",
+"ANSICODE": "02406613",
+"NAME": "Greeneville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "44020796",
+"AWATER": "0",
+"ALAND_SQMI": "16.997",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.168016",
+"INTPTLONG": "-82.819669"
+},
+{
+"USPS": "TN",
+"GEOID": "4731000",
+"ANSICODE": "02403741",
+"NAME": "Greenfield city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9007214",
+"AWATER": "44933",
+"ALAND_SQMI": "3.478",
+"AWATER_SQMI": "0.017",
+"INTPTLAT": "36.165098",
+"INTPTLONG": "-88.807279"
+},
+{
+"USPS": "TN",
+"GEOID": "4731100",
+"ANSICODE": "02402550",
+"NAME": "Green Hill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "8996343",
+"AWATER": "1289121",
+"ALAND_SQMI": "3.474",
+"AWATER_SQMI": "0.498",
+"INTPTLAT": "36.234985",
+"INTPTLONG": "-86.572531"
+},
+{
+"USPS": "TN",
+"GEOID": "4731220",
+"ANSICODE": "02805202",
+"NAME": "Greenvale CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6279865",
+"AWATER": "0",
+"ALAND_SQMI": "2.425",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.005486",
+"INTPTLONG": "-86.201211"
+},
+{
+"USPS": "TN",
+"GEOID": "4731400",
+"ANSICODE": "02813105",
+"NAME": "Griffith Creek CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "8005179",
+"AWATER": "0",
+"ALAND_SQMI": "3.091",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.276049",
+"INTPTLONG": "-85.53603"
+},
+{
+"USPS": "TN",
+"GEOID": "4731420",
+"ANSICODE": "02586055",
+"NAME": "Grimsley CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "28195282",
+"AWATER": "0",
+"ALAND_SQMI": "10.886",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.276069",
+"INTPTLONG": "-84.996942"
+},
+{
+"USPS": "TN",
+"GEOID": "4731490",
+"ANSICODE": "02403767",
+"NAME": "Gruetli-Laager city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32831802",
+"AWATER": "0",
+"ALAND_SQMI": "12.676",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.372571",
+"INTPTLONG": "-85.637403"
+},
+{
+"USPS": "TN",
+"GEOID": "4731680",
+"ANSICODE": "02406634",
+"NAME": "Guys town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "29499257",
+"AWATER": "67798",
+"ALAND_SQMI": "11.39",
+"AWATER_SQMI": "0.026",
+"INTPTLAT": "35.01518",
+"INTPTLONG": "-88.534949"
+},
+{
+"USPS": "TN",
+"GEOID": "4731810",
+"ANSICODE": "02804634",
+"NAME": "Halls CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "22864688",
+"AWATER": "0",
+"ALAND_SQMI": "8.828",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.081676",
+"INTPTLONG": "-83.934383"
+},
+{
+"USPS": "TN",
+"GEOID": "4731820",
+"ANSICODE": "02406638",
+"NAME": "Halls town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9537245",
+"AWATER": "23513",
+"ALAND_SQMI": "3.682",
+"AWATER_SQMI": "0.009",
+"INTPTLAT": "35.881052",
+"INTPTLONG": "-89.408713"
+},
+{
+"USPS": "TN",
+"GEOID": "4732040",
+"ANSICODE": "02804635",
+"NAME": "Hampton CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11288379",
+"AWATER": "0",
+"ALAND_SQMI": "4.358",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.277252",
+"INTPTLONG": "-82.172789"
+},
+{
+"USPS": "TN",
+"GEOID": "4732520",
+"ANSICODE": "02403803",
+"NAME": "Harriman city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "27192342",
+"AWATER": "504714",
+"ALAND_SQMI": "10.499",
+"AWATER_SQMI": "0.195",
+"INTPTLAT": "35.930378",
+"INTPTLONG": "-84.562583"
+},
+{
+"USPS": "TN",
+"GEOID": "4732600",
+"ANSICODE": "02402569",
+"NAME": "Harrison CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "17462811",
+"AWATER": "4782219",
+"ALAND_SQMI": "6.742",
+"AWATER_SQMI": "1.846",
+"INTPTLAT": "35.125044",
+"INTPTLONG": "-85.147132"
+},
+{
+"USPS": "TN",
+"GEOID": "4732640",
+"ANSICODE": "02403807",
+"NAME": "Harrogate city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "18815740",
+"AWATER": "0",
+"ALAND_SQMI": "7.265",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.575228",
+"INTPTLONG": "-83.646164"
+},
+{
+"USPS": "TN",
+"GEOID": "4732742",
+"ANSICODE": "02405085",
+"NAME": "Hartsville/Trousdale County",
+"LSAD": "00",
+"FUNCSTAT": "A",
+"ALAND": "296143586",
+"AWATER": "5960709",
+"ALAND_SQMI": "114.342",
+"AWATER_SQMI": "2.301",
+"INTPTLAT": "36.39303",
+"INTPTLONG": "-86.156691"
+},
+{
+"USPS": "TN",
+"GEOID": "4733120",
+"ANSICODE": "02402576",
+"NAME": "Helenwood CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "8979312",
+"AWATER": "0",
+"ALAND_SQMI": "3.467",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.422655",
+"INTPTLONG": "-84.542872"
+},
+{
+"USPS": "TN",
+"GEOID": "4733260",
+"ANSICODE": "02404682",
+"NAME": "Henderson city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "20215600",
+"AWATER": "71263",
+"ALAND_SQMI": "7.805",
+"AWATER_SQMI": "0.028",
+"INTPTLAT": "35.443074",
+"INTPTLONG": "-88.656556"
+},
+{
+"USPS": "TN",
+"GEOID": "4733280",
+"ANSICODE": "02404684",
+"NAME": "Hendersonville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "81371524",
+"AWATER": "14329038",
+"ALAND_SQMI": "31.418",
+"AWATER_SQMI": "5.532",
+"INTPTLAT": "36.307294",
+"INTPTLONG": "-86.598891"
+},
+{
+"USPS": "TN",
+"GEOID": "4733360",
+"ANSICODE": "02405818",
+"NAME": "Henning town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6389656",
+"AWATER": "8291",
+"ALAND_SQMI": "2.467",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "35.68457",
+"INTPTLONG": "-89.574329"
+},
+{
+"USPS": "TN",
+"GEOID": "4733400",
+"ANSICODE": "02405819",
+"NAME": "Henry town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3327987",
+"AWATER": "0",
+"ALAND_SQMI": "1.285",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.201105",
+"INTPTLONG": "-88.411367"
+},
+{
+"USPS": "TN",
+"GEOID": "4733680",
+"ANSICODE": "02804636",
+"NAME": "Hickman CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3943313",
+"AWATER": "0",
+"ALAND_SQMI": "1.523",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.14518",
+"INTPTLONG": "-85.941235"
+},
+{
+"USPS": "TN",
+"GEOID": "4733920",
+"ANSICODE": "02405825",
+"NAME": "Hickory Valley town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "820512",
+"AWATER": "0",
+"ALAND_SQMI": "0.317",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.154904",
+"INTPTLONG": "-89.125983"
+},
+{
+"USPS": "TN",
+"GEOID": "4734580",
+"ANSICODE": "02804637",
+"NAME": "Hilham CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9145596",
+"AWATER": "0",
+"ALAND_SQMI": "3.531",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.410002",
+"INTPTLONG": "-85.442069"
+},
+{
+"USPS": "TN",
+"GEOID": "4734700",
+"ANSICODE": "02586062",
+"NAME": "Hillsboro CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10666127",
+"AWATER": "5654",
+"ALAND_SQMI": "4.118",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "35.404432",
+"INTPTLONG": "-85.954094"
+},
+{
+"USPS": "TN",
+"GEOID": "4735160",
+"ANSICODE": "02404709",
+"NAME": "Hohenwald city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "13643571",
+"AWATER": "0",
+"ALAND_SQMI": "5.268",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.551503",
+"INTPTLONG": "-87.553916"
+},
+{
+"USPS": "TN",
+"GEOID": "4735220",
+"ANSICODE": "02813070",
+"NAME": "Holladay CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3828040",
+"AWATER": "0",
+"ALAND_SQMI": "1.478",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.87195",
+"INTPTLONG": "-88.144936"
+},
+{
+"USPS": "TN",
+"GEOID": "4735280",
+"ANSICODE": "02405850",
+"NAME": "Hollow Rock town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4380148",
+"AWATER": "26611",
+"ALAND_SQMI": "1.691",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "36.035346",
+"INTPTLONG": "-88.269207"
+},
+{
+"USPS": "TN",
+"GEOID": "4735880",
+"ANSICODE": "02402600",
+"NAME": "Hopewell CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "18437993",
+"AWATER": "0",
+"ALAND_SQMI": "7.119",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.238807",
+"INTPTLONG": "-84.913872"
+},
+{
+"USPS": "TN",
+"GEOID": "4736000",
+"ANSICODE": "02405863",
+"NAME": "Hornbeak town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2721788",
+"AWATER": "0",
+"ALAND_SQMI": "1.051",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.335148",
+"INTPTLONG": "-89.298254"
+},
+{
+"USPS": "TN",
+"GEOID": "4736080",
+"ANSICODE": "02405865",
+"NAME": "Hornsby town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2723742",
+"AWATER": "0",
+"ALAND_SQMI": "1.052",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.22871",
+"INTPTLONG": "-88.829619"
+},
+{
+"USPS": "TN",
+"GEOID": "4736460",
+"ANSICODE": "02404741",
+"NAME": "Humboldt city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "26872905",
+"AWATER": "26674",
+"ALAND_SQMI": "10.376",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "35.827395",
+"INTPTLONG": "-88.904477"
+},
+{
+"USPS": "TN",
+"GEOID": "4736500",
+"ANSICODE": "02402604",
+"NAME": "Hunter CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "16567368",
+"AWATER": "68356",
+"ALAND_SQMI": "6.397",
+"AWATER_SQMI": "0.026",
+"INTPTLAT": "36.401915",
+"INTPTLONG": "-82.150553"
+},
+{
+"USPS": "TN",
+"GEOID": "4736580",
+"ANSICODE": "02405874",
+"NAME": "Huntingdon town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "30662934",
+"AWATER": "131079",
+"ALAND_SQMI": "11.839",
+"AWATER_SQMI": "0.051",
+"INTPTLAT": "36.006102",
+"INTPTLONG": "-88.41725"
+},
+{
+"USPS": "TN",
+"GEOID": "4736600",
+"ANSICODE": "02405875",
+"NAME": "Huntland town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3947745",
+"AWATER": "0",
+"ALAND_SQMI": "1.524",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.057884",
+"INTPTLONG": "-86.268927"
+},
+{
+"USPS": "TN",
+"GEOID": "4736640",
+"ANSICODE": "02405876",
+"NAME": "Huntsville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10493107",
+"AWATER": "0",
+"ALAND_SQMI": "4.051",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.411221",
+"INTPTLONG": "-84.505593"
+},
+{
+"USPS": "TN",
+"GEOID": "4736700",
+"ANSICODE": "02813091",
+"NAME": "Huron CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2571309",
+"AWATER": "0",
+"ALAND_SQMI": "0.993",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.593505",
+"INTPTLONG": "-88.536041"
+},
+{
+"USPS": "TN",
+"GEOID": "4737360",
+"ANSICODE": "02675244",
+"NAME": "Iron City CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1789253",
+"AWATER": "0",
+"ALAND_SQMI": "0.691",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.022616",
+"INTPTLONG": "-87.585468"
+},
+{
+"USPS": "TN",
+"GEOID": "4737600",
+"ANSICODE": "02405897",
+"NAME": "Jacksboro town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6684764",
+"AWATER": "0",
+"ALAND_SQMI": "2.581",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.335164",
+"INTPTLONG": "-84.192679"
+},
+{
+"USPS": "TN",
+"GEOID": "4737620",
+"ANSICODE": "02813074",
+"NAME": "Jacks Creek CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2563027",
+"AWATER": "0",
+"ALAND_SQMI": "0.99",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.469125",
+"INTPTLONG": "-88.514578"
+},
+{
+"USPS": "TN",
+"GEOID": "4737640",
+"ANSICODE": "02404777",
+"NAME": "Jackson city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "151363248",
+"AWATER": "29674",
+"ALAND_SQMI": "58.442",
+"AWATER_SQMI": "0.011",
+"INTPTLAT": "35.65417",
+"INTPTLONG": "-88.835335"
+},
+{
+"USPS": "TN",
+"GEOID": "4737780",
+"ANSICODE": "02404789",
+"NAME": "Jamestown city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7601891",
+"AWATER": "3295",
+"ALAND_SQMI": "2.935",
+"AWATER_SQMI": "0.001",
+"INTPTLAT": "36.430786",
+"INTPTLONG": "-84.935589"
+},
+{
+"USPS": "TN",
+"GEOID": "4737820",
+"ANSICODE": "02405906",
+"NAME": "Jasper town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "25501221",
+"AWATER": "281243",
+"ALAND_SQMI": "9.846",
+"AWATER_SQMI": "0.109",
+"INTPTLAT": "35.068255",
+"INTPTLONG": "-85.621162"
+},
+{
+"USPS": "TN",
+"GEOID": "4737960",
+"ANSICODE": "02404796",
+"NAME": "Jefferson City city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "17393872",
+"AWATER": "113433",
+"ALAND_SQMI": "6.716",
+"AWATER_SQMI": "0.044",
+"INTPTLAT": "36.120125",
+"INTPTLONG": "-83.48347"
+},
+{
+"USPS": "TN",
+"GEOID": "4738020",
+"ANSICODE": "02404800",
+"NAME": "Jellico city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "16106104",
+"AWATER": "188573",
+"ALAND_SQMI": "6.219",
+"AWATER_SQMI": "0.073",
+"INTPTLAT": "36.571562",
+"INTPTLONG": "-84.116199"
+},
+{
+"USPS": "TN",
+"GEOID": "4738300",
+"ANSICODE": "02804638",
+"NAME": "John Sevier CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1970100",
+"AWATER": "0",
+"ALAND_SQMI": "0.761",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.037947",
+"INTPTLONG": "-83.825769"
+},
+{
+"USPS": "TN",
+"GEOID": "4738320",
+"ANSICODE": "02404808",
+"NAME": "Johnson City city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "112117784",
+"AWATER": "827658",
+"ALAND_SQMI": "43.289",
+"AWATER_SQMI": "0.32",
+"INTPTLAT": "36.342325",
+"INTPTLONG": "-82.380915"
+},
+{
+"USPS": "TN",
+"GEOID": "4738540",
+"ANSICODE": "02405919",
+"NAME": "Jonesborough town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13336910",
+"AWATER": "0",
+"ALAND_SQMI": "5.149",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.295861",
+"INTPTLONG": "-82.476557"
+},
+{
+"USPS": "TN",
+"GEOID": "4738765",
+"ANSICODE": "02805203",
+"NAME": "Kahite CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3366019",
+"AWATER": "633734",
+"ALAND_SQMI": "1.3",
+"AWATER_SQMI": "0.245",
+"INTPTLAT": "35.568689",
+"INTPTLONG": "-84.236464"
+},
+{
+"USPS": "TN",
+"GEOID": "4738800",
+"ANSICODE": "02804639",
+"NAME": "Karns CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "7731453",
+"AWATER": "0",
+"ALAND_SQMI": "2.985",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.977788",
+"INTPTLONG": "-84.109135"
+},
+{
+"USPS": "TN",
+"GEOID": "4739140",
+"ANSICODE": "02405938",
+"NAME": "Kenton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5061923",
+"AWATER": "36819",
+"ALAND_SQMI": "1.954",
+"AWATER_SQMI": "0.014",
+"INTPTLAT": "36.202075",
+"INTPTLONG": "-89.015271"
+},
+{
+"USPS": "TN",
+"GEOID": "4739400",
+"ANSICODE": "02405947",
+"NAME": "Kimball town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13755376",
+"AWATER": "0",
+"ALAND_SQMI": "5.311",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.0469",
+"INTPTLONG": "-85.674015"
+},
+{
+"USPS": "TN",
+"GEOID": "4739560",
+"ANSICODE": "02404835",
+"NAME": "Kingsport city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "136230633",
+"AWATER": "2384319",
+"ALAND_SQMI": "52.599",
+"AWATER_SQMI": "0.921",
+"INTPTLAT": "36.519894",
+"INTPTLONG": "-82.54464"
+},
+{
+"USPS": "TN",
+"GEOID": "4739620",
+"ANSICODE": "02404836",
+"NAME": "Kingston city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "18335894",
+"AWATER": "2295077",
+"ALAND_SQMI": "7.08",
+"AWATER_SQMI": "0.886",
+"INTPTLAT": "35.872669",
+"INTPTLONG": "-84.504486"
+},
+{
+"USPS": "TN",
+"GEOID": "4739660",
+"ANSICODE": "02405950",
+"NAME": "Kingston Springs town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "26037988",
+"AWATER": "6433",
+"ALAND_SQMI": "10.053",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.081868",
+"INTPTLONG": "-87.108965"
+},
+{
+"USPS": "TN",
+"GEOID": "4740000",
+"ANSICODE": "02404842",
+"NAME": "Knoxville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "255688158",
+"AWATER": "14322125",
+"ALAND_SQMI": "98.722",
+"AWATER_SQMI": "5.53",
+"INTPTLAT": "35.97068",
+"INTPTLONG": "-83.94927"
+},
+{
+"USPS": "TN",
+"GEOID": "4740160",
+"ANSICODE": "02404852",
+"NAME": "Lafayette city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "13705297",
+"AWATER": "0",
+"ALAND_SQMI": "5.292",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.524044",
+"INTPTLONG": "-86.030586"
+},
+{
+"USPS": "TN",
+"GEOID": "4740180",
+"ANSICODE": "02404847",
+"NAME": "La Follette city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "12728163",
+"AWATER": "0",
+"ALAND_SQMI": "4.914",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.371716",
+"INTPTLONG": "-84.125649"
+},
+{
+"USPS": "TN",
+"GEOID": "4740200",
+"ANSICODE": "02405963",
+"NAME": "La Grange town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5199139",
+"AWATER": "0",
+"ALAND_SQMI": "2.007",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.04765",
+"INTPTLONG": "-89.24087"
+},
+{
+"USPS": "TN",
+"GEOID": "4740350",
+"ANSICODE": "02404871",
+"NAME": "Lakeland city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "60824768",
+"AWATER": "1077933",
+"ALAND_SQMI": "23.485",
+"AWATER_SQMI": "0.416",
+"INTPTLAT": "35.25622",
+"INTPTLONG": "-89.72667"
+},
+{
+"USPS": "TN",
+"GEOID": "4740540",
+"ANSICODE": "02404875",
+"NAME": "Lakesite city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4506907",
+"AWATER": "0",
+"ALAND_SQMI": "1.74",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.202719",
+"INTPTLONG": "-85.141238"
+},
+{
+"USPS": "TN",
+"GEOID": "4740560",
+"ANSICODE": "02403206",
+"NAME": "Lake Tansi CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "22853218",
+"AWATER": "1954373",
+"ALAND_SQMI": "8.824",
+"AWATER_SQMI": "0.755",
+"INTPTLAT": "35.870276",
+"INTPTLONG": "-85.060577"
+},
+{
+"USPS": "TN",
+"GEOID": "4740732",
+"ANSICODE": "02584583",
+"NAME": "Lakewood Park CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "14869980",
+"AWATER": "292627",
+"ALAND_SQMI": "5.741",
+"AWATER_SQMI": "0.113",
+"INTPTLAT": "35.648635",
+"INTPTLONG": "-86.135366"
+},
+{
+"USPS": "TN",
+"GEOID": "4741200",
+"ANSICODE": "02404849",
+"NAME": "La Vergne city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "64010903",
+"AWATER": "621811",
+"ALAND_SQMI": "24.715",
+"AWATER_SQMI": "0.24",
+"INTPTLAT": "36.022237",
+"INTPTLONG": "-86.559384"
+},
+{
+"USPS": "TN",
+"GEOID": "4741240",
+"ANSICODE": "02813072",
+"NAME": "Lavinia CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3642146",
+"AWATER": "0",
+"ALAND_SQMI": "1.406",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.850834",
+"INTPTLONG": "-88.652683"
+},
+{
+"USPS": "TN",
+"GEOID": "4741340",
+"ANSICODE": "02404896",
+"NAME": "Lawrenceburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32802347",
+"AWATER": "0",
+"ALAND_SQMI": "12.665",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.249713",
+"INTPTLONG": "-87.332502"
+},
+{
+"USPS": "TN",
+"GEOID": "4741520",
+"ANSICODE": "02404903",
+"NAME": "Lebanon city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "102703084",
+"AWATER": "10591",
+"ALAND_SQMI": "39.654",
+"AWATER_SQMI": "0.004",
+"INTPTLAT": "36.20534",
+"INTPTLONG": "-86.349174"
+},
+{
+"USPS": "TN",
+"GEOID": "4741760",
+"ANSICODE": "02404912",
+"NAME": "Lenoir City city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21744586",
+"AWATER": "873",
+"ALAND_SQMI": "8.396",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.810732",
+"INTPTLONG": "-84.279574"
+},
+{
+"USPS": "TN",
+"GEOID": "4741780",
+"ANSICODE": "02813076",
+"NAME": "Lenox CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6527502",
+"AWATER": "0",
+"ALAND_SQMI": "2.52",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.087644",
+"INTPTLONG": "-89.497252"
+},
+{
+"USPS": "TN",
+"GEOID": "4741800",
+"ANSICODE": "02813097",
+"NAME": "Leoma CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4913510",
+"AWATER": "0",
+"ALAND_SQMI": "1.897",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.158146",
+"INTPTLONG": "-87.346502"
+},
+{
+"USPS": "TN",
+"GEOID": "4741860",
+"ANSICODE": "02404917",
+"NAME": "Lewisburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "35953957",
+"AWATER": "14335",
+"ALAND_SQMI": "13.882",
+"AWATER_SQMI": "0.006",
+"INTPTLAT": "35.450554",
+"INTPTLONG": "-86.789517"
+},
+{
+"USPS": "TN",
+"GEOID": "4741980",
+"ANSICODE": "02404920",
+"NAME": "Lexington city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "30301607",
+"AWATER": "456947",
+"ALAND_SQMI": "11.7",
+"AWATER_SQMI": "0.176",
+"INTPTLAT": "35.642128",
+"INTPTLONG": "-88.375313"
+},
+{
+"USPS": "TN",
+"GEOID": "4742040",
+"ANSICODE": "02406015",
+"NAME": "Liberty town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2990374",
+"AWATER": "0",
+"ALAND_SQMI": "1.155",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.004547",
+"INTPTLONG": "-85.977845"
+},
+{
+"USPS": "TN",
+"GEOID": "4742720",
+"ANSICODE": "02406022",
+"NAME": "Linden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2601896",
+"AWATER": "0",
+"ALAND_SQMI": "1.005",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.612269",
+"INTPTLONG": "-87.843017"
+},
+{
+"USPS": "TN",
+"GEOID": "4743140",
+"ANSICODE": "02406028",
+"NAME": "Livingston town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "16856929",
+"AWATER": "55644",
+"ALAND_SQMI": "6.508",
+"AWATER_SQMI": "0.021",
+"INTPTLAT": "36.386637",
+"INTPTLONG": "-85.326101"
+},
+{
+"USPS": "TN",
+"GEOID": "4743160",
+"ANSICODE": "02404944",
+"NAME": "Lobelville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9716654",
+"AWATER": "6346",
+"ALAND_SQMI": "3.752",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "35.751653",
+"INTPTLONG": "-87.797505"
+},
+{
+"USPS": "TN",
+"GEOID": "4743420",
+"ANSICODE": "02586066",
+"NAME": "Lone Oak CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "16761191",
+"AWATER": "0",
+"ALAND_SQMI": "6.472",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.200757",
+"INTPTLONG": "-85.368479"
+},
+{
+"USPS": "TN",
+"GEOID": "4743640",
+"ANSICODE": "02406043",
+"NAME": "Lookout Mountain town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3478351",
+"AWATER": "0",
+"ALAND_SQMI": "1.343",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "34.994485",
+"INTPTLONG": "-85.351577"
+},
+{
+"USPS": "TN",
+"GEOID": "4743700",
+"ANSICODE": "02404957",
+"NAME": "Loretto city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9796614",
+"AWATER": "16102",
+"ALAND_SQMI": "3.782",
+"AWATER_SQMI": "0.006",
+"INTPTLAT": "35.080967",
+"INTPTLONG": "-87.439456"
+},
+{
+"USPS": "TN",
+"GEOID": "4743780",
+"ANSICODE": "02406045",
+"NAME": "Loudon city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32752115",
+"AWATER": "1043808",
+"ALAND_SQMI": "12.646",
+"AWATER_SQMI": "0.403",
+"INTPTLAT": "35.737244",
+"INTPTLONG": "-84.362102"
+},
+{
+"USPS": "TN",
+"GEOID": "4743820",
+"ANSICODE": "02404960",
+"NAME": "Louisville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "38644704",
+"AWATER": "5526316",
+"ALAND_SQMI": "14.921",
+"AWATER_SQMI": "2.134",
+"INTPTLAT": "35.82269",
+"INTPTLONG": "-84.052653"
+},
+{
+"USPS": "TN",
+"GEOID": "4744200",
+"ANSICODE": "02813092",
+"NAME": "Luray CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "8474072",
+"AWATER": "0",
+"ALAND_SQMI": "3.272",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.601704",
+"INTPTLONG": "-88.570246"
+},
+{
+"USPS": "TN",
+"GEOID": "4744300",
+"ANSICODE": "02406061",
+"NAME": "Luttrell town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10181675",
+"AWATER": "0",
+"ALAND_SQMI": "3.931",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.209619",
+"INTPTLONG": "-83.748494"
+},
+{
+"USPS": "TN",
+"GEOID": "4744360",
+"ANSICODE": "02584585",
+"NAME": "Lyles CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6783752",
+"AWATER": "0",
+"ALAND_SQMI": "2.619",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.919496",
+"INTPTLONG": "-87.344979"
+},
+{
+"USPS": "TN",
+"GEOID": "4744382",
+"ANSICODE": "02405090",
+"NAME": "Lynchburg, Moore County metropolitan government",
+"LSAD": "MG",
+"FUNCSTAT": "A",
+"ALAND": "334684850",
+"AWATER": "3093435",
+"ALAND_SQMI": "129.223",
+"AWATER_SQMI": "1.194",
+"INTPTLAT": "35.288888",
+"INTPTLONG": "-86.358684"
+},
+{
+"USPS": "TN",
+"GEOID": "4744420",
+"ANSICODE": "02406067",
+"NAME": "Lynnville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "877779",
+"AWATER": "0",
+"ALAND_SQMI": "0.339",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.378104",
+"INTPTLONG": "-87.005437"
+},
+{
+"USPS": "TN",
+"GEOID": "4744700",
+"ANSICODE": "02813071",
+"NAME": "McDonald CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3792052",
+"AWATER": "0",
+"ALAND_SQMI": "1.464",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.108782",
+"INTPTLONG": "-84.985289"
+},
+{
+"USPS": "TN",
+"GEOID": "4744840",
+"ANSICODE": "02405048",
+"NAME": "McEwen city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4772694",
+"AWATER": "1408",
+"ALAND_SQMI": "1.843",
+"AWATER_SQMI": "0.001",
+"INTPTLAT": "36.109837",
+"INTPTLONG": "-87.635517"
+},
+{
+"USPS": "TN",
+"GEOID": "4744940",
+"ANSICODE": "02405052",
+"NAME": "McKenzie city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "16492743",
+"AWATER": "3385",
+"ALAND_SQMI": "6.368",
+"AWATER_SQMI": "0.001",
+"INTPTLAT": "36.136643",
+"INTPTLONG": "-88.507107"
+},
+{
+"USPS": "TN",
+"GEOID": "4745000",
+"ANSICODE": "02406136",
+"NAME": "McLemoresville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5712583",
+"AWATER": "0",
+"ALAND_SQMI": "2.206",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.98625",
+"INTPTLONG": "-88.580123"
+},
+{
+"USPS": "TN",
+"GEOID": "4745100",
+"ANSICODE": "02405053",
+"NAME": "McMinnville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "28648348",
+"AWATER": "0",
+"ALAND_SQMI": "11.061",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.686302",
+"INTPTLONG": "-85.781219"
+},
+{
+"USPS": "TN",
+"GEOID": "4745320",
+"ANSICODE": "02404995",
+"NAME": "Madisonville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "15552201",
+"AWATER": "12165",
+"ALAND_SQMI": "6.005",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "35.523204",
+"INTPTLONG": "-84.362972"
+},
+{
+"USPS": "TN",
+"GEOID": "4745500",
+"ANSICODE": "02405005",
+"NAME": "Manchester city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "36941839",
+"AWATER": "60141",
+"ALAND_SQMI": "14.263",
+"AWATER_SQMI": "0.023",
+"INTPTLAT": "35.461852",
+"INTPTLONG": "-86.083236"
+},
+{
+"USPS": "TN",
+"GEOID": "4746240",
+"ANSICODE": "02405032",
+"NAME": "Martin city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32129114",
+"AWATER": "107985",
+"ALAND_SQMI": "12.405",
+"AWATER_SQMI": "0.042",
+"INTPTLAT": "36.337885",
+"INTPTLONG": "-88.851365"
+},
+{
+"USPS": "TN",
+"GEOID": "4746380",
+"ANSICODE": "02405036",
+"NAME": "Maryville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "44681079",
+"AWATER": "0",
+"ALAND_SQMI": "17.251",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.746814",
+"INTPTLONG": "-83.978801"
+},
+{
+"USPS": "TN",
+"GEOID": "4746400",
+"ANSICODE": "02403259",
+"NAME": "Mascot CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "18038569",
+"AWATER": "574856",
+"ALAND_SQMI": "6.965",
+"AWATER_SQMI": "0.222",
+"INTPTLAT": "36.068731",
+"INTPTLONG": "-83.763913"
+},
+{
+"USPS": "TN",
+"GEOID": "4746420",
+"ANSICODE": "02406106",
+"NAME": "Mason town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5131328",
+"AWATER": "0",
+"ALAND_SQMI": "1.981",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.412826",
+"INTPTLONG": "-89.541212"
+},
+{
+"USPS": "TN",
+"GEOID": "4746540",
+"ANSICODE": "02406109",
+"NAME": "Maury City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2916707",
+"AWATER": "0",
+"ALAND_SQMI": "1.126",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.814475",
+"INTPTLONG": "-89.223868"
+},
+{
+"USPS": "TN",
+"GEOID": "4746680",
+"ANSICODE": "02586069",
+"NAME": "Mayland CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4189367",
+"AWATER": "0",
+"ALAND_SQMI": "1.618",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.045896",
+"INTPTLONG": "-85.20694"
+},
+{
+"USPS": "TN",
+"GEOID": "4746700",
+"ANSICODE": "02405042",
+"NAME": "Maynardville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "13970317",
+"AWATER": "0",
+"ALAND_SQMI": "5.394",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.246953",
+"INTPTLONG": "-83.805677"
+},
+{
+"USPS": "TN",
+"GEOID": "4747000",
+"ANSICODE": "02405062",
+"NAME": "Medina city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "10386912",
+"AWATER": "57611",
+"ALAND_SQMI": "4.01",
+"AWATER_SQMI": "0.022",
+"INTPTLAT": "35.817047",
+"INTPTLONG": "-88.790458"
+},
+{
+"USPS": "TN",
+"GEOID": "4747020",
+"ANSICODE": "02405063",
+"NAME": "Medon city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2571826",
+"AWATER": "11529",
+"ALAND_SQMI": "0.993",
+"AWATER_SQMI": "0.004",
+"INTPTLAT": "35.452075",
+"INTPTLONG": "-88.862651"
+},
+{
+"USPS": "TN",
+"GEOID": "4748000",
+"ANSICODE": "02405068",
+"NAME": "Memphis city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "769181598",
+"AWATER": "19787160",
+"ALAND_SQMI": "296.983",
+"AWATER_SQMI": "7.64",
+"INTPTLAT": "35.109018",
+"INTPTLONG": "-89.966565"
+},
+{
+"USPS": "TN",
+"GEOID": "4748120",
+"ANSICODE": "02813102",
+"NAME": "Mercer CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4510214",
+"AWATER": "0",
+"ALAND_SQMI": "1.741",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.474523",
+"INTPTLONG": "-89.039372"
+},
+{
+"USPS": "TN",
+"GEOID": "4748180",
+"ANSICODE": "02406154",
+"NAME": "Michie town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "14561625",
+"AWATER": "0",
+"ALAND_SQMI": "5.622",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.060432",
+"INTPTLONG": "-88.425713"
+},
+{
+"USPS": "TN",
+"GEOID": "4748340",
+"ANSICODE": "02404252",
+"NAME": "Middleton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5413852",
+"AWATER": "17980",
+"ALAND_SQMI": "2.09",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "35.06932",
+"INTPTLONG": "-88.89418"
+},
+{
+"USPS": "TN",
+"GEOID": "4748360",
+"ANSICODE": "02403284",
+"NAME": "Middle Valley CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "25286302",
+"AWATER": "196530",
+"ALAND_SQMI": "9.763",
+"AWATER_SQMI": "0.076",
+"INTPTLAT": "35.190745",
+"INTPTLONG": "-85.197462"
+},
+{
+"USPS": "TN",
+"GEOID": "4748460",
+"ANSICODE": "02403286",
+"NAME": "Midtown CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11626031",
+"AWATER": "9439",
+"ALAND_SQMI": "4.489",
+"AWATER_SQMI": "0.004",
+"INTPTLAT": "35.88033",
+"INTPTLONG": "-84.574772"
+},
+{
+"USPS": "TN",
+"GEOID": "4748660",
+"ANSICODE": "02404259",
+"NAME": "Milan city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "23128755",
+"AWATER": "7879",
+"ALAND_SQMI": "8.93",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "35.91203",
+"INTPTLONG": "-88.753963"
+},
+{
+"USPS": "TN",
+"GEOID": "4748920",
+"ANSICODE": "02406163",
+"NAME": "Milledgeville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4162578",
+"AWATER": "0",
+"ALAND_SQMI": "1.607",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.377598",
+"INTPTLONG": "-88.366061"
+},
+{
+"USPS": "TN",
+"GEOID": "4748980",
+"ANSICODE": "02404265",
+"NAME": "Millersville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "35841512",
+"AWATER": "0",
+"ALAND_SQMI": "13.838",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.396849",
+"INTPTLONG": "-86.711145"
+},
+{
+"USPS": "TN",
+"GEOID": "4749060",
+"ANSICODE": "02404266",
+"NAME": "Millington city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "58027580",
+"AWATER": "40648",
+"ALAND_SQMI": "22.405",
+"AWATER_SQMI": "0.016",
+"INTPTLAT": "35.333714",
+"INTPTLONG": "-89.899539"
+},
+{
+"USPS": "TN",
+"GEOID": "4749360",
+"ANSICODE": "02404274",
+"NAME": "Minor Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4819563",
+"AWATER": "0",
+"ALAND_SQMI": "1.861",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.056619",
+"INTPTLONG": "-87.160722"
+},
+{
+"USPS": "TN",
+"GEOID": "4749420",
+"ANSICODE": "02813078",
+"NAME": "Miston CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3591411",
+"AWATER": "0",
+"ALAND_SQMI": "1.387",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.160409",
+"INTPTLONG": "-89.494007"
+},
+{
+"USPS": "TN",
+"GEOID": "4749460",
+"ANSICODE": "02404277",
+"NAME": "Mitchellville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "1390529",
+"AWATER": "0",
+"ALAND_SQMI": "0.537",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.634345",
+"INTPTLONG": "-86.539957"
+},
+{
+"USPS": "TN",
+"GEOID": "4749740",
+"ANSICODE": "02406178",
+"NAME": "Monteagle town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "24350748",
+"AWATER": "285761",
+"ALAND_SQMI": "9.402",
+"AWATER_SQMI": "0.11",
+"INTPTLAT": "35.233728",
+"INTPTLONG": "-85.853618"
+},
+{
+"USPS": "TN",
+"GEOID": "4749760",
+"ANSICODE": "02406179",
+"NAME": "Monterey town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7841696",
+"AWATER": "7123",
+"ALAND_SQMI": "3.028",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "36.144623",
+"INTPTLONG": "-85.264271"
+},
+{
+"USPS": "TN",
+"GEOID": "4749940",
+"ANSICODE": "02586072",
+"NAME": "Mooresburg CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9805100",
+"AWATER": "1147619",
+"ALAND_SQMI": "3.786",
+"AWATER_SQMI": "0.443",
+"INTPTLAT": "36.350737",
+"INTPTLONG": "-83.235197"
+},
+{
+"USPS": "TN",
+"GEOID": "4750200",
+"ANSICODE": "02813087",
+"NAME": "Morris Chapel CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6795023",
+"AWATER": "0",
+"ALAND_SQMI": "2.624",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.313929",
+"INTPTLONG": "-88.355796"
+},
+{
+"USPS": "TN",
+"GEOID": "4750220",
+"ANSICODE": "02406196",
+"NAME": "Morrison town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6961137",
+"AWATER": "0",
+"ALAND_SQMI": "2.688",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.604818",
+"INTPTLONG": "-85.911677"
+},
+{
+"USPS": "TN",
+"GEOID": "4750280",
+"ANSICODE": "02404307",
+"NAME": "Morristown city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "71543383",
+"AWATER": "113426",
+"ALAND_SQMI": "27.623",
+"AWATER_SQMI": "0.044",
+"INTPTLAT": "36.204351",
+"INTPTLONG": "-83.300032"
+},
+{
+"USPS": "TN",
+"GEOID": "4750300",
+"ANSICODE": "02404312",
+"NAME": "Moscow city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3305305",
+"AWATER": "23567",
+"ALAND_SQMI": "1.276",
+"AWATER_SQMI": "0.009",
+"INTPTLAT": "35.062418",
+"INTPTLONG": "-89.382277"
+},
+{
+"USPS": "TN",
+"GEOID": "4750320",
+"ANSICODE": "02406200",
+"NAME": "Mosheim town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "16227085",
+"AWATER": "0",
+"ALAND_SQMI": "6.265",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.195636",
+"INTPTLONG": "-82.965808"
+},
+{
+"USPS": "TN",
+"GEOID": "4750400",
+"ANSICODE": "02406215",
+"NAME": "Mountain City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "8729044",
+"AWATER": "0",
+"ALAND_SQMI": "3.37",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.469565",
+"INTPTLONG": "-81.804891"
+},
+{
+"USPS": "TN",
+"GEOID": "4750580",
+"ANSICODE": "02406204",
+"NAME": "Mount Carmel town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "17205102",
+"AWATER": "18433",
+"ALAND_SQMI": "6.643",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "36.564875",
+"INTPTLONG": "-82.66777"
+},
+{
+"USPS": "TN",
+"GEOID": "4750780",
+"ANSICODE": "02404321",
+"NAME": "Mount Juliet city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "64916461",
+"AWATER": "831521",
+"ALAND_SQMI": "25.064",
+"AWATER_SQMI": "0.321",
+"INTPTLAT": "36.1992",
+"INTPTLONG": "-86.509489"
+},
+{
+"USPS": "TN",
+"GEOID": "4751080",
+"ANSICODE": "02404323",
+"NAME": "Mount Pleasant city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32574067",
+"AWATER": "68785",
+"ALAND_SQMI": "12.577",
+"AWATER_SQMI": "0.027",
+"INTPTLAT": "35.54815",
+"INTPTLONG": "-87.186928"
+},
+{
+"USPS": "TN",
+"GEOID": "4751402",
+"ANSICODE": "02584586",
+"NAME": "Mowbray Mountain CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "52368469",
+"AWATER": "0",
+"ALAND_SQMI": "20.22",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.275117",
+"INTPTLONG": "-85.222552"
+},
+{
+"USPS": "TN",
+"GEOID": "4751540",
+"ANSICODE": "02404339",
+"NAME": "Munford city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "23560520",
+"AWATER": "35404",
+"ALAND_SQMI": "9.097",
+"AWATER_SQMI": "0.014",
+"INTPTLAT": "35.443914",
+"INTPTLONG": "-89.815578"
+},
+{
+"USPS": "TN",
+"GEOID": "4751560",
+"ANSICODE": "02404342",
+"NAME": "Murfreesboro city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "162879966",
+"AWATER": "353385",
+"ALAND_SQMI": "62.888",
+"AWATER_SQMI": "0.136",
+"INTPTLAT": "35.853915",
+"INTPTLONG": "-86.421224"
+},
+{
+"USPS": "TN",
+"GEOID": "4752006",
+"ANSICODE": "02405092",
+"NAME": "Nashville-Davidson metropolitan government (balance)",
+"LSAD": "00",
+"FUNCSTAT": "F",
+"ALAND": "1232275559",
+"AWATER": "56162658",
+"ALAND_SQMI": "475.784",
+"AWATER_SQMI": "21.685",
+"INTPTLAT": "36.1718",
+"INTPTLONG": "-86.785002"
+},
+{
+"USPS": "TN",
+"GEOID": "4752400",
+"ANSICODE": "02406983",
+"NAME": "Newbern town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "11743549",
+"AWATER": "0",
+"ALAND_SQMI": "4.534",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.116881",
+"INTPTLONG": "-89.271363"
+},
+{
+"USPS": "TN",
+"GEOID": "4752520",
+"ANSICODE": "02584587",
+"NAME": "New Deal CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4905720",
+"AWATER": "0",
+"ALAND_SQMI": "1.894",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.513864",
+"INTPTLONG": "-86.562867"
+},
+{
+"USPS": "TN",
+"GEOID": "4752780",
+"ANSICODE": "02404362",
+"NAME": "New Hope city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "26770554",
+"AWATER": "112978",
+"ALAND_SQMI": "10.336",
+"AWATER_SQMI": "0.044",
+"INTPTLAT": "34.999428",
+"INTPTLONG": "-85.668442"
+},
+{
+"USPS": "TN",
+"GEOID": "4752820",
+"ANSICODE": "02404364",
+"NAME": "New Johnsonville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "13325817",
+"AWATER": "4500359",
+"ALAND_SQMI": "5.145",
+"AWATER_SQMI": "1.738",
+"INTPTLAT": "36.016466",
+"INTPTLONG": "-87.969457"
+},
+{
+"USPS": "TN",
+"GEOID": "4752940",
+"ANSICODE": "02406979",
+"NAME": "New Market town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10963469",
+"AWATER": "0",
+"ALAND_SQMI": "4.233",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.095522",
+"INTPTLONG": "-83.557037"
+},
+{
+"USPS": "TN",
+"GEOID": "4753000",
+"ANSICODE": "02404374",
+"NAME": "Newport city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "14320945",
+"AWATER": "0",
+"ALAND_SQMI": "5.529",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.961616",
+"INTPTLONG": "-83.197595"
+},
+{
+"USPS": "TN",
+"GEOID": "4753140",
+"ANSICODE": "02406981",
+"NAME": "New Tazewell town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13122695",
+"AWATER": "0",
+"ALAND_SQMI": "5.067",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.438127",
+"INTPTLONG": "-83.60521"
+},
+{
+"USPS": "TN",
+"GEOID": "4753240",
+"ANSICODE": "02586073",
+"NAME": "New Union CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9945920",
+"AWATER": "0",
+"ALAND_SQMI": "3.84",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.533951",
+"INTPTLONG": "-86.083241"
+},
+{
+"USPS": "TN",
+"GEOID": "4753380",
+"ANSICODE": "02404382",
+"NAME": "Niota city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5952569",
+"AWATER": "0",
+"ALAND_SQMI": "2.298",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.517166",
+"INTPTLONG": "-84.549854"
+},
+{
+"USPS": "TN",
+"GEOID": "4753400",
+"ANSICODE": "02813085",
+"NAME": "Nixon CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4571048",
+"AWATER": "0",
+"ALAND_SQMI": "1.765",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.11479",
+"INTPTLONG": "-88.258227"
+},
+{
+"USPS": "TN",
+"GEOID": "4753460",
+"ANSICODE": "02406995",
+"NAME": "Nolensville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "27049103",
+"AWATER": "0",
+"ALAND_SQMI": "10.444",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.957114",
+"INTPTLONG": "-86.671921"
+},
+{
+"USPS": "TN",
+"GEOID": "4753520",
+"ANSICODE": "02805205",
+"NAME": "Norene CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4428593",
+"AWATER": "0",
+"ALAND_SQMI": "1.71",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.054061",
+"INTPTLONG": "-86.238175"
+},
+{
+"USPS": "TN",
+"GEOID": "4753580",
+"ANSICODE": "02407000",
+"NAME": "Normandy town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "633850",
+"AWATER": "0",
+"ALAND_SQMI": "0.245",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.452249",
+"INTPTLONG": "-86.258217"
+},
+{
+"USPS": "TN",
+"GEOID": "4753600",
+"ANSICODE": "02404388",
+"NAME": "Norris city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21582342",
+"AWATER": "0",
+"ALAND_SQMI": "8.333",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.213706",
+"INTPTLONG": "-84.062921"
+},
+{
+"USPS": "TN",
+"GEOID": "4754280",
+"ANSICODE": "02407024",
+"NAME": "Oakdale town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2262754",
+"AWATER": "58837",
+"ALAND_SQMI": "0.874",
+"AWATER_SQMI": "0.023",
+"INTPTLAT": "35.992746",
+"INTPTLONG": "-84.556683"
+},
+{
+"USPS": "TN",
+"GEOID": "4754640",
+"ANSICODE": "02584588",
+"NAME": "Oak Grove CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3322072",
+"AWATER": "0",
+"ALAND_SQMI": "1.283",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.572167",
+"INTPTLONG": "-86.37809"
+},
+{
+"USPS": "TN",
+"GEOID": "4754700",
+"ANSICODE": "02403360",
+"NAME": "Oak Grove CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11609575",
+"AWATER": "2023025",
+"ALAND_SQMI": "4.482",
+"AWATER_SQMI": "0.781",
+"INTPTLAT": "36.425062",
+"INTPTLONG": "-82.434054"
+},
+{
+"USPS": "TN",
+"GEOID": "4754780",
+"ANSICODE": "02404407",
+"NAME": "Oak Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "20317732",
+"AWATER": "292824",
+"ALAND_SQMI": "7.845",
+"AWATER_SQMI": "0.113",
+"INTPTLAT": "36.068447",
+"INTPTLONG": "-86.793127"
+},
+{
+"USPS": "TN",
+"GEOID": "4754920",
+"ANSICODE": "02407026",
+"NAME": "Oakland town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "26190524",
+"AWATER": "86400",
+"ALAND_SQMI": "10.112",
+"AWATER_SQMI": "0.033",
+"INTPTLAT": "35.226102",
+"INTPTLONG": "-89.538172"
+},
+{
+"USPS": "TN",
+"GEOID": "4755120",
+"ANSICODE": "02404409",
+"NAME": "Oak Ridge city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "220795500",
+"AWATER": "12181927",
+"ALAND_SQMI": "85.25",
+"AWATER_SQMI": "4.703",
+"INTPTLAT": "35.966483",
+"INTPTLONG": "-84.290549"
+},
+{
+"USPS": "TN",
+"GEOID": "4755240",
+"ANSICODE": "02407030",
+"NAME": "Obion town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3340326",
+"AWATER": "0",
+"ALAND_SQMI": "1.29",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.25577",
+"INTPTLONG": "-89.182588"
+},
+{
+"USPS": "TN",
+"GEOID": "4755280",
+"ANSICODE": "02813109",
+"NAME": "Ocoee CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2415490",
+"AWATER": "0",
+"ALAND_SQMI": "0.933",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.123508",
+"INTPTLONG": "-84.716729"
+},
+{
+"USPS": "TN",
+"GEOID": "4755800",
+"ANSICODE": "02407045",
+"NAME": "Oliver Springs town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "14955893",
+"AWATER": "0",
+"ALAND_SQMI": "5.775",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.039859",
+"INTPTLONG": "-84.328487"
+},
+{
+"USPS": "TN",
+"GEOID": "4755820",
+"ANSICODE": "02586075",
+"NAME": "Olivet CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "15449264",
+"AWATER": "0",
+"ALAND_SQMI": "5.965",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.204752",
+"INTPTLONG": "-88.193899"
+},
+{
+"USPS": "TN",
+"GEOID": "4755860",
+"ANSICODE": "02407048",
+"NAME": "Oneida town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "24308045",
+"AWATER": "381824",
+"ALAND_SQMI": "9.385",
+"AWATER_SQMI": "0.147",
+"INTPTLAT": "36.515667",
+"INTPTLONG": "-84.510819"
+},
+{
+"USPS": "TN",
+"GEOID": "4755900",
+"ANSICODE": "02403377",
+"NAME": "Ooltewah CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1601099",
+"AWATER": "0",
+"ALAND_SQMI": "0.618",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.072335",
+"INTPTLONG": "-85.054466"
+},
+{
+"USPS": "TN",
+"GEOID": "4755980",
+"ANSICODE": "02804640",
+"NAME": "Orebank CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2281262",
+"AWATER": "0",
+"ALAND_SQMI": "0.881",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.555955",
+"INTPTLONG": "-82.464071"
+},
+{
+"USPS": "TN",
+"GEOID": "4756020",
+"ANSICODE": "02404444",
+"NAME": "Orlinda city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "17064666",
+"AWATER": "0",
+"ALAND_SQMI": "6.589",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.593839",
+"INTPTLONG": "-86.701561"
+},
+{
+"USPS": "TN",
+"GEOID": "4756040",
+"ANSICODE": "02407054",
+"NAME": "Orme town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10697018",
+"AWATER": "0",
+"ALAND_SQMI": "4.13",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.0147",
+"INTPTLONG": "-85.80481"
+},
+{
+"USPS": "TN",
+"GEOID": "4756560",
+"ANSICODE": "02407070",
+"NAME": "Palmer town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "12770064",
+"AWATER": "0",
+"ALAND_SQMI": "4.931",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.357562",
+"INTPTLONG": "-85.565599"
+},
+{
+"USPS": "TN",
+"GEOID": "4756580",
+"ANSICODE": "02813114",
+"NAME": "Palmersville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "7450021",
+"AWATER": "0",
+"ALAND_SQMI": "2.876",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.408409",
+"INTPTLONG": "-88.584223"
+},
+{
+"USPS": "TN",
+"GEOID": "4756720",
+"ANSICODE": "02404474",
+"NAME": "Paris city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "33433189",
+"AWATER": "121805",
+"ALAND_SQMI": "12.909",
+"AWATER_SQMI": "0.047",
+"INTPTLAT": "36.292739",
+"INTPTLONG": "-88.308057"
+},
+{
+"USPS": "TN",
+"GEOID": "4756800",
+"ANSICODE": "02584589",
+"NAME": "Park City CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "14151859",
+"AWATER": "49893",
+"ALAND_SQMI": "5.464",
+"AWATER_SQMI": "0.019",
+"INTPTLAT": "35.077877",
+"INTPTLONG": "-86.584122"
+},
+{
+"USPS": "TN",
+"GEOID": "4756870",
+"ANSICODE": "02404480",
+"NAME": "Parker's Crossroads city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9805474",
+"AWATER": "0",
+"ALAND_SQMI": "3.786",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.789383",
+"INTPTLONG": "-88.39055"
+},
+{
+"USPS": "TN",
+"GEOID": "4757040",
+"ANSICODE": "02407078",
+"NAME": "Parrottsville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1918852",
+"AWATER": "0",
+"ALAND_SQMI": "0.741",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.00823",
+"INTPTLONG": "-83.091548"
+},
+{
+"USPS": "TN",
+"GEOID": "4757080",
+"ANSICODE": "02404484",
+"NAME": "Parsons city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "10480436",
+"AWATER": "0",
+"ALAND_SQMI": "4.047",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.651216",
+"INTPTLONG": "-88.123058"
+},
+{
+"USPS": "TN",
+"GEOID": "4757480",
+"ANSICODE": "02407088",
+"NAME": "Pegram town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "18771285",
+"AWATER": "0",
+"ALAND_SQMI": "7.248",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.103664",
+"INTPTLONG": "-87.056529"
+},
+{
+"USPS": "TN",
+"GEOID": "4757500",
+"ANSICODE": "02586076",
+"NAME": "Pelham CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "43097865",
+"AWATER": "0",
+"ALAND_SQMI": "16.64",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.334137",
+"INTPTLONG": "-85.87029"
+},
+{
+"USPS": "TN",
+"GEOID": "4757740",
+"ANSICODE": "02407103",
+"NAME": "Petersburg town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2611468",
+"AWATER": "0",
+"ALAND_SQMI": "1.008",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.317347",
+"INTPTLONG": "-86.64058"
+},
+{
+"USPS": "TN",
+"GEOID": "4757780",
+"ANSICODE": "02586077",
+"NAME": "Petros CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10204247",
+"AWATER": "0",
+"ALAND_SQMI": "3.94",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.102773",
+"INTPTLONG": "-84.450322"
+},
+{
+"USPS": "TN",
+"GEOID": "4757900",
+"ANSICODE": "02404511",
+"NAME": "Philadelphia city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4027632",
+"AWATER": "0",
+"ALAND_SQMI": "1.555",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.67905",
+"INTPTLONG": "-84.399914"
+},
+{
+"USPS": "TN",
+"GEOID": "4758080",
+"ANSICODE": "02404516",
+"NAME": "Pigeon Forge city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "34562449",
+"AWATER": "0",
+"ALAND_SQMI": "13.345",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.797722",
+"INTPTLONG": "-83.562372"
+},
+{
+"USPS": "TN",
+"GEOID": "4758120",
+"ANSICODE": "02404519",
+"NAME": "Pikeville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "6326321",
+"AWATER": "0",
+"ALAND_SQMI": "2.443",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.615358",
+"INTPTLONG": "-85.193362"
+},
+{
+"USPS": "TN",
+"GEOID": "4758240",
+"ANSICODE": "02403410",
+"NAME": "Pine Crest CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4996161",
+"AWATER": "0",
+"ALAND_SQMI": "1.929",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.293202",
+"INTPTLONG": "-82.308919"
+},
+{
+"USPS": "TN",
+"GEOID": "4758780",
+"ANSICODE": "02813103",
+"NAME": "Pinson CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10519868",
+"AWATER": "39845",
+"ALAND_SQMI": "4.062",
+"AWATER_SQMI": "0.015",
+"INTPTLAT": "35.479",
+"INTPTLONG": "-88.741273"
+},
+{
+"USPS": "TN",
+"GEOID": "4758840",
+"ANSICODE": "02404527",
+"NAME": "Piperton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "70451419",
+"AWATER": "333502",
+"ALAND_SQMI": "27.201",
+"AWATER_SQMI": "0.129",
+"INTPTLAT": "35.052754",
+"INTPTLONG": "-89.609631"
+},
+{
+"USPS": "TN",
+"GEOID": "4758940",
+"ANSICODE": "02407129",
+"NAME": "Pittman Center town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "15563826",
+"AWATER": "0",
+"ALAND_SQMI": "6.009",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.759506",
+"INTPTLONG": "-83.388492"
+},
+{
+"USPS": "TN",
+"GEOID": "4759020",
+"ANSICODE": "02404532",
+"NAME": "Plainview city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "16494288",
+"AWATER": "0",
+"ALAND_SQMI": "6.368",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.180707",
+"INTPTLONG": "-83.793326"
+},
+{
+"USPS": "TN",
+"GEOID": "4759240",
+"ANSICODE": "02407135",
+"NAME": "Pleasant Hill town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "4221816",
+"AWATER": "26956",
+"ALAND_SQMI": "1.63",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "35.97389",
+"INTPTLONG": "-85.201987"
+},
+{
+"USPS": "TN",
+"GEOID": "4759560",
+"ANSICODE": "02404539",
+"NAME": "Pleasant View city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "32430812",
+"AWATER": "0",
+"ALAND_SQMI": "12.522",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.389288",
+"INTPTLONG": "-87.045493"
+},
+{
+"USPS": "TN",
+"GEOID": "4759640",
+"ANSICODE": "02813084",
+"NAME": "Pocahontas CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5314221",
+"AWATER": "0",
+"ALAND_SQMI": "2.052",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.054731",
+"INTPTLONG": "-88.801903"
+},
+{
+"USPS": "TN",
+"GEOID": "4760280",
+"ANSICODE": "02404562",
+"NAME": "Portland city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "37560325",
+"AWATER": "47211",
+"ALAND_SQMI": "14.502",
+"AWATER_SQMI": "0.018",
+"INTPTLAT": "36.597486",
+"INTPTLONG": "-86.526621"
+},
+{
+"USPS": "TN",
+"GEOID": "4760480",
+"ANSICODE": "02804641",
+"NAME": "Powell CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "22120744",
+"AWATER": "0",
+"ALAND_SQMI": "8.541",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.035851",
+"INTPTLONG": "-84.029652"
+},
+{
+"USPS": "TN",
+"GEOID": "4760500",
+"ANSICODE": "02407154",
+"NAME": "Powells Crossroads town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "12682982",
+"AWATER": "0",
+"ALAND_SQMI": "4.897",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.184817",
+"INTPTLONG": "-85.484776"
+},
+{
+"USPS": "TN",
+"GEOID": "4760800",
+"ANSICODE": "02813082",
+"NAME": "Prospect CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3611768",
+"AWATER": "0",
+"ALAND_SQMI": "1.395",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.02189",
+"INTPTLONG": "-86.998944"
+},
+{
+"USPS": "TN",
+"GEOID": "4761040",
+"ANSICODE": "02404577",
+"NAME": "Pulaski city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "19441091",
+"AWATER": "0",
+"ALAND_SQMI": "7.506",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.193264",
+"INTPTLONG": "-87.034934"
+},
+{
+"USPS": "TN",
+"GEOID": "4761160",
+"ANSICODE": "02404580",
+"NAME": "Puryear city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2452598",
+"AWATER": "0",
+"ALAND_SQMI": "0.947",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.441368",
+"INTPTLONG": "-88.332423"
+},
+{
+"USPS": "TN",
+"GEOID": "4761520",
+"ANSICODE": "02404591",
+"NAME": "Ramer city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4638402",
+"AWATER": "0",
+"ALAND_SQMI": "1.791",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.071873",
+"INTPTLONG": "-88.614889"
+},
+{
+"USPS": "TN",
+"GEOID": "4761560",
+"ANSICODE": "02813112",
+"NAME": "Randolph CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3746724",
+"AWATER": "19534",
+"ALAND_SQMI": "1.447",
+"AWATER_SQMI": "0.008",
+"INTPTLAT": "35.518863",
+"INTPTLONG": "-89.884601"
+},
+{
+"USPS": "TN",
+"GEOID": "4761635",
+"ANSICODE": "02805206",
+"NAME": "Rarity Bay CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4722742",
+"AWATER": "2024592",
+"ALAND_SQMI": "1.823",
+"AWATER_SQMI": "0.782",
+"INTPTLAT": "35.634812",
+"INTPTLONG": "-84.253738"
+},
+{
+"USPS": "TN",
+"GEOID": "4761960",
+"ANSICODE": "02404600",
+"NAME": "Red Bank city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "16981104",
+"AWATER": "0",
+"ALAND_SQMI": "6.556",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.111702",
+"INTPTLONG": "-85.296161"
+},
+{
+"USPS": "TN",
+"GEOID": "4762000",
+"ANSICODE": "02404602",
+"NAME": "Red Boiling Springs city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4532062",
+"AWATER": "0",
+"ALAND_SQMI": "1.75",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.530175",
+"INTPTLONG": "-85.848174"
+},
+{
+"USPS": "TN",
+"GEOID": "4762580",
+"ANSICODE": "02586078",
+"NAME": "Riceville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5638891",
+"AWATER": "0",
+"ALAND_SQMI": "2.177",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.389475",
+"INTPTLONG": "-84.698855"
+},
+{
+"USPS": "TN",
+"GEOID": "4763060",
+"ANSICODE": "02407215",
+"NAME": "Ridgely town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5137709",
+"AWATER": "0",
+"ALAND_SQMI": "1.984",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.263214",
+"INTPTLONG": "-89.48062"
+},
+{
+"USPS": "TN",
+"GEOID": "4763080",
+"ANSICODE": "02404617",
+"NAME": "Ridgeside city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "438855",
+"AWATER": "0",
+"ALAND_SQMI": "0.169",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.034917",
+"INTPTLONG": "-85.247008"
+},
+{
+"USPS": "TN",
+"GEOID": "4763140",
+"ANSICODE": "02404618",
+"NAME": "Ridgetop city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "7840691",
+"AWATER": "30604",
+"ALAND_SQMI": "3.027",
+"AWATER_SQMI": "0.012",
+"INTPTLAT": "36.403749",
+"INTPTLONG": "-86.767724"
+},
+{
+"USPS": "TN",
+"GEOID": "4763340",
+"ANSICODE": "02404620",
+"NAME": "Ripley city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "33334985",
+"AWATER": "95667",
+"ALAND_SQMI": "12.871",
+"AWATER_SQMI": "0.037",
+"INTPTLAT": "35.746081",
+"INTPTLONG": "-89.534107"
+},
+{
+"USPS": "TN",
+"GEOID": "4763800",
+"ANSICODE": "02407227",
+"NAME": "Rives town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "894173",
+"AWATER": "0",
+"ALAND_SQMI": "0.345",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.356161",
+"INTPTLONG": "-89.049605"
+},
+{
+"USPS": "TN",
+"GEOID": "4763840",
+"ANSICODE": "02403483",
+"NAME": "Roan Mountain CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "17161475",
+"AWATER": "0",
+"ALAND_SQMI": "6.626",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.186662",
+"INTPTLONG": "-82.070538"
+},
+{
+"USPS": "TN",
+"GEOID": "4763920",
+"ANSICODE": "02586079",
+"NAME": "Robbins CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4524083",
+"AWATER": "0",
+"ALAND_SQMI": "1.747",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.353659",
+"INTPTLONG": "-84.583878"
+},
+{
+"USPS": "TN",
+"GEOID": "4764160",
+"ANSICODE": "02404636",
+"NAME": "Rockford city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "8244818",
+"AWATER": "49925",
+"ALAND_SQMI": "3.183",
+"AWATER_SQMI": "0.019",
+"INTPTLAT": "35.839687",
+"INTPTLONG": "-83.935287"
+},
+{
+"USPS": "TN",
+"GEOID": "4764400",
+"ANSICODE": "02584591",
+"NAME": "Rockvale CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "11314967",
+"AWATER": "0",
+"ALAND_SQMI": "4.369",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.766879",
+"INTPTLONG": "-86.520983"
+},
+{
+"USPS": "TN",
+"GEOID": "4764440",
+"ANSICODE": "02404642",
+"NAME": "Rockwood city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "20758789",
+"AWATER": "75388",
+"ALAND_SQMI": "8.015",
+"AWATER_SQMI": "0.029",
+"INTPTLAT": "35.870081",
+"INTPTLONG": "-84.674943"
+},
+{
+"USPS": "TN",
+"GEOID": "4764668",
+"ANSICODE": "02405970",
+"NAME": "Rocky Top city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4193549",
+"AWATER": "0",
+"ALAND_SQMI": "1.619",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.22493",
+"INTPTLONG": "-84.154789"
+},
+{
+"USPS": "TN",
+"GEOID": "4764820",
+"ANSICODE": "02407236",
+"NAME": "Rogersville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9734786",
+"AWATER": "0",
+"ALAND_SQMI": "3.759",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.40826",
+"INTPTLONG": "-83.004184"
+},
+{
+"USPS": "TN",
+"GEOID": "4765240",
+"ANSICODE": "02407250",
+"NAME": "Rossville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "13427155",
+"AWATER": "151835",
+"ALAND_SQMI": "5.184",
+"AWATER_SQMI": "0.059",
+"INTPTLAT": "35.025839",
+"INTPTLONG": "-89.571657"
+},
+{
+"USPS": "TN",
+"GEOID": "4765642",
+"ANSICODE": "02403498",
+"NAME": "Rural Hill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9952011",
+"AWATER": "39433",
+"ALAND_SQMI": "3.842",
+"AWATER_SQMI": "0.015",
+"INTPTLAT": "36.118287",
+"INTPTLONG": "-86.51471"
+},
+{
+"USPS": "TN",
+"GEOID": "4765740",
+"ANSICODE": "02804642",
+"NAME": "Russellville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2690709",
+"AWATER": "18358",
+"ALAND_SQMI": "1.039",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "36.258013",
+"INTPTLONG": "-83.196774"
+},
+{
+"USPS": "TN",
+"GEOID": "4765760",
+"ANSICODE": "02407260",
+"NAME": "Rutherford town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5965051",
+"AWATER": "39135",
+"ALAND_SQMI": "2.303",
+"AWATER_SQMI": "0.015",
+"INTPTLAT": "36.122081",
+"INTPTLONG": "-88.992851"
+},
+{
+"USPS": "TN",
+"GEOID": "4765820",
+"ANSICODE": "02407264",
+"NAME": "Rutledge town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "14325528",
+"AWATER": "14222",
+"ALAND_SQMI": "5.531",
+"AWATER_SQMI": "0.005",
+"INTPTLAT": "36.274373",
+"INTPTLONG": "-83.532716"
+},
+{
+"USPS": "TN",
+"GEOID": "4766160",
+"ANSICODE": "02405395",
+"NAME": "St. Joseph city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9754761",
+"AWATER": "0",
+"ALAND_SQMI": "3.766",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.032979",
+"INTPTLONG": "-87.500778"
+},
+{
+"USPS": "TN",
+"GEOID": "4766220",
+"ANSICODE": "02584592",
+"NAME": "Sale Creek CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "78062354",
+"AWATER": "6678656",
+"ALAND_SQMI": "30.14",
+"AWATER_SQMI": "2.579",
+"INTPTLAT": "35.386419",
+"INTPTLONG": "-85.082389"
+},
+{
+"USPS": "TN",
+"GEOID": "4766340",
+"ANSICODE": "02407279",
+"NAME": "Saltillo town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7559642",
+"AWATER": "0",
+"ALAND_SQMI": "2.919",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.382186",
+"INTPTLONG": "-88.239597"
+},
+{
+"USPS": "TN",
+"GEOID": "4766360",
+"ANSICODE": "02407281",
+"NAME": "Samburg town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1225222",
+"AWATER": "576089",
+"ALAND_SQMI": "0.473",
+"AWATER_SQMI": "0.222",
+"INTPTLAT": "36.381703",
+"INTPTLONG": "-89.352448"
+},
+{
+"USPS": "TN",
+"GEOID": "4766660",
+"ANSICODE": "02407289",
+"NAME": "Sardis town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6474835",
+"AWATER": "0",
+"ALAND_SQMI": "2.5",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.442436",
+"INTPTLONG": "-88.291187"
+},
+{
+"USPS": "TN",
+"GEOID": "4766680",
+"ANSICODE": "02407294",
+"NAME": "Saulsbury town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1567694",
+"AWATER": "0",
+"ALAND_SQMI": "0.605",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.048786",
+"INTPTLONG": "-89.088333"
+},
+{
+"USPS": "TN",
+"GEOID": "4766720",
+"ANSICODE": "02405428",
+"NAME": "Savannah city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "17227099",
+"AWATER": "340",
+"ALAND_SQMI": "6.651",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.220926",
+"INTPTLONG": "-88.235062"
+},
+{
+"USPS": "TN",
+"GEOID": "4766880",
+"ANSICODE": "02407300",
+"NAME": "Scotts Hill town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9727832",
+"AWATER": "0",
+"ALAND_SQMI": "3.756",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.51881",
+"INTPTLONG": "-88.252689"
+},
+{
+"USPS": "TN",
+"GEOID": "4766940",
+"ANSICODE": "02407311",
+"NAME": "Selmer town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "24733216",
+"AWATER": "54246",
+"ALAND_SQMI": "9.55",
+"AWATER_SQMI": "0.021",
+"INTPTLAT": "35.170593",
+"INTPTLONG": "-88.595102"
+},
+{
+"USPS": "TN",
+"GEOID": "4766960",
+"ANSICODE": "02813106",
+"NAME": "Sequatchie CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2680362",
+"AWATER": "0",
+"ALAND_SQMI": "1.035",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.111487",
+"INTPTLONG": "-85.596569"
+},
+{
+"USPS": "TN",
+"GEOID": "4767120",
+"ANSICODE": "02405447",
+"NAME": "Sevierville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "62353184",
+"AWATER": "332914",
+"ALAND_SQMI": "24.075",
+"AWATER_SQMI": "0.129",
+"INTPTLAT": "35.889691",
+"INTPTLONG": "-83.579861"
+},
+{
+"USPS": "TN",
+"GEOID": "4767140",
+"ANSICODE": "02402841",
+"NAME": "Sewanee CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10065444",
+"AWATER": "48189",
+"ALAND_SQMI": "3.886",
+"AWATER_SQMI": "0.019",
+"INTPTLAT": "35.19788",
+"INTPTLONG": "-85.921476"
+},
+{
+"USPS": "TN",
+"GEOID": "4767200",
+"ANSICODE": "02402842",
+"NAME": "Seymour CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "41489978",
+"AWATER": "23665",
+"ALAND_SQMI": "16.019",
+"AWATER_SQMI": "0.009",
+"INTPTLAT": "35.882655",
+"INTPTLONG": "-83.761629"
+},
+{
+"USPS": "TN",
+"GEOID": "4767230",
+"ANSICODE": "02584593",
+"NAME": "Shackle Island CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "14355716",
+"AWATER": "0",
+"ALAND_SQMI": "5.543",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.37754",
+"INTPTLONG": "-86.616813"
+},
+{
+"USPS": "TN",
+"GEOID": "4767540",
+"ANSICODE": "02407321",
+"NAME": "Sharon town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3289309",
+"AWATER": "2631",
+"ALAND_SQMI": "1.27",
+"AWATER_SQMI": "0.001",
+"INTPTLAT": "36.235102",
+"INTPTLONG": "-88.825146"
+},
+{
+"USPS": "TN",
+"GEOID": "4767760",
+"ANSICODE": "02405456",
+"NAME": "Shelbyville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "47756795",
+"AWATER": "0",
+"ALAND_SQMI": "18.439",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.49866",
+"INTPTLONG": "-86.451674"
+},
+{
+"USPS": "TN",
+"GEOID": "4767920",
+"ANSICODE": "02813079",
+"NAME": "Sherwood CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2348538",
+"AWATER": "0",
+"ALAND_SQMI": "0.907",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.074888",
+"INTPTLONG": "-85.92591"
+},
+{
+"USPS": "TN",
+"GEOID": "4768040",
+"ANSICODE": "02813086",
+"NAME": "Shiloh CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3875713",
+"AWATER": "11329",
+"ALAND_SQMI": "1.496",
+"AWATER_SQMI": "0.004",
+"INTPTLAT": "35.109845",
+"INTPTLONG": "-88.364533"
+},
+{
+"USPS": "TN",
+"GEOID": "4768540",
+"ANSICODE": "02407335",
+"NAME": "Signal Mountain town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "21677104",
+"AWATER": "8124",
+"ALAND_SQMI": "8.37",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "35.143893",
+"INTPTLONG": "-85.341469"
+},
+{
+"USPS": "TN",
+"GEOID": "4768560",
+"ANSICODE": "02407338",
+"NAME": "Silerton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1729415",
+"AWATER": "0",
+"ALAND_SQMI": "0.668",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.34235",
+"INTPTLONG": "-88.809941"
+},
+{
+"USPS": "TN",
+"GEOID": "4769080",
+"ANSICODE": "02407350",
+"NAME": "Slayden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3969944",
+"AWATER": "0",
+"ALAND_SQMI": "1.533",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.291314",
+"INTPTLONG": "-87.465614"
+},
+{
+"USPS": "TN",
+"GEOID": "4769320",
+"ANSICODE": "02405477",
+"NAME": "Smithville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "15161277",
+"AWATER": "0",
+"ALAND_SQMI": "5.854",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.958362",
+"INTPTLONG": "-85.821117"
+},
+{
+"USPS": "TN",
+"GEOID": "4769420",
+"ANSICODE": "02407356",
+"NAME": "Smyrna town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "85540563",
+"AWATER": "263598",
+"ALAND_SQMI": "33.027",
+"AWATER_SQMI": "0.102",
+"INTPTLAT": "35.967533",
+"INTPTLONG": "-86.525348"
+},
+{
+"USPS": "TN",
+"GEOID": "4769460",
+"ANSICODE": "02407360",
+"NAME": "Sneedville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5948859",
+"AWATER": "816",
+"ALAND_SQMI": "2.297",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.535672",
+"INTPTLONG": "-83.210028"
+},
+{
+"USPS": "TN",
+"GEOID": "4769560",
+"ANSICODE": "02405482",
+"NAME": "Soddy-Daisy city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "60023150",
+"AWATER": "2236312",
+"ALAND_SQMI": "23.175",
+"AWATER_SQMI": "0.863",
+"INTPTLAT": "35.261575",
+"INTPTLONG": "-85.172121"
+},
+{
+"USPS": "TN",
+"GEOID": "4769620",
+"ANSICODE": "02407366",
+"NAME": "Somerville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "35137692",
+"AWATER": "355524",
+"ALAND_SQMI": "13.567",
+"AWATER_SQMI": "0.137",
+"INTPTLAT": "35.232205",
+"INTPTLONG": "-89.375355"
+},
+{
+"USPS": "TN",
+"GEOID": "4769680",
+"ANSICODE": "02407369",
+"NAME": "South Carthage town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6638580",
+"AWATER": "204126",
+"ALAND_SQMI": "2.563",
+"AWATER_SQMI": "0.079",
+"INTPTLAT": "36.239702",
+"INTPTLONG": "-85.957462"
+},
+{
+"USPS": "TN",
+"GEOID": "4769740",
+"ANSICODE": "02402870",
+"NAME": "South Cleveland CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "36965774",
+"AWATER": "0",
+"ALAND_SQMI": "14.273",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.109678",
+"INTPTLONG": "-84.909661"
+},
+{
+"USPS": "TN",
+"GEOID": "4769900",
+"ANSICODE": "02405490",
+"NAME": "South Fulton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "8760950",
+"AWATER": "910",
+"ALAND_SQMI": "3.383",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.49334",
+"INTPTLONG": "-88.883654"
+},
+{
+"USPS": "TN",
+"GEOID": "4770060",
+"ANSICODE": "02405494",
+"NAME": "South Pittsburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "21289580",
+"AWATER": "0",
+"ALAND_SQMI": "8.22",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.011154",
+"INTPTLONG": "-85.718225"
+},
+{
+"USPS": "TN",
+"GEOID": "4770180",
+"ANSICODE": "02405503",
+"NAME": "Sparta city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "17411823",
+"AWATER": "0",
+"ALAND_SQMI": "6.723",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.934736",
+"INTPTLONG": "-85.47264"
+},
+{
+"USPS": "TN",
+"GEOID": "4770240",
+"ANSICODE": "02407380",
+"NAME": "Spencer town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "16977118",
+"AWATER": "0",
+"ALAND_SQMI": "6.555",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.73924",
+"INTPTLONG": "-85.456052"
+},
+{
+"USPS": "TN",
+"GEOID": "4770400",
+"ANSICODE": "02407384",
+"NAME": "Spring City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7158462",
+"AWATER": "92947",
+"ALAND_SQMI": "2.764",
+"AWATER_SQMI": "0.036",
+"INTPTLAT": "35.686385",
+"INTPTLONG": "-84.864229"
+},
+{
+"USPS": "TN",
+"GEOID": "4770500",
+"ANSICODE": "02405511",
+"NAME": "Springfield city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "34002129",
+"AWATER": "26182",
+"ALAND_SQMI": "13.128",
+"AWATER_SQMI": "0.01",
+"INTPTLAT": "36.493599",
+"INTPTLONG": "-86.872209"
+},
+{
+"USPS": "TN",
+"GEOID": "4770580",
+"ANSICODE": "02405506",
+"NAME": "Spring Hill city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "69349129",
+"AWATER": "121633",
+"ALAND_SQMI": "26.776",
+"AWATER_SQMI": "0.047",
+"INTPTLAT": "35.746621",
+"INTPTLONG": "-86.916833"
+},
+{
+"USPS": "TN",
+"GEOID": "4770680",
+"ANSICODE": "02402891",
+"NAME": "Spurgeon CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10586035",
+"AWATER": "278323",
+"ALAND_SQMI": "4.087",
+"AWATER_SQMI": "0.107",
+"INTPTLAT": "36.444433",
+"INTPTLONG": "-82.461254"
+},
+{
+"USPS": "TN",
+"GEOID": "4770820",
+"ANSICODE": "02406657",
+"NAME": "Stanton town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1336819",
+"AWATER": "0",
+"ALAND_SQMI": "0.516",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.461332",
+"INTPTLONG": "-89.401373"
+},
+{
+"USPS": "TN",
+"GEOID": "4770840",
+"ANSICODE": "02406659",
+"NAME": "Stantonville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2920569",
+"AWATER": "0",
+"ALAND_SQMI": "1.128",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.156934",
+"INTPTLONG": "-88.430176"
+},
+{
+"USPS": "TN",
+"GEOID": "4770900",
+"ANSICODE": "02805208",
+"NAME": "Statesville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2274308",
+"AWATER": "0",
+"ALAND_SQMI": "0.878",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.019829",
+"INTPTLONG": "-86.120605"
+},
+{
+"USPS": "TN",
+"GEOID": "4771500",
+"ANSICODE": "02804643",
+"NAME": "Strawberry Plains CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10845345",
+"AWATER": "137692",
+"ALAND_SQMI": "4.187",
+"AWATER_SQMI": "0.053",
+"INTPTLAT": "36.064315",
+"INTPTLONG": "-83.645185"
+},
+{
+"USPS": "TN",
+"GEOID": "4771800",
+"ANSICODE": "02804644",
+"NAME": "Sullivan Gardens CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6465198",
+"AWATER": "0",
+"ALAND_SQMI": "2.496",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.487701",
+"INTPTLONG": "-82.59113"
+},
+{
+"USPS": "TN",
+"GEOID": "4772040",
+"ANSICODE": "02586082",
+"NAME": "Summertown CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "5207343",
+"AWATER": "0",
+"ALAND_SQMI": "2.011",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.434421",
+"INTPTLONG": "-87.30846"
+},
+{
+"USPS": "TN",
+"GEOID": "4772140",
+"ANSICODE": "02405547",
+"NAME": "Sunbright city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9137583",
+"AWATER": "0",
+"ALAND_SQMI": "3.528",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.242686",
+"INTPTLONG": "-84.679964"
+},
+{
+"USPS": "TN",
+"GEOID": "4772380",
+"ANSICODE": "02406697",
+"NAME": "Surgoinsville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "14834592",
+"AWATER": "88758",
+"ALAND_SQMI": "5.728",
+"AWATER_SQMI": "0.034",
+"INTPTLAT": "36.47244",
+"INTPTLONG": "-82.86088"
+},
+{
+"USPS": "TN",
+"GEOID": "4772540",
+"ANSICODE": "02405553",
+"NAME": "Sweetwater city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "22887083",
+"AWATER": "33482",
+"ALAND_SQMI": "8.837",
+"AWATER_SQMI": "0.013",
+"INTPTLAT": "35.602553",
+"INTPTLONG": "-84.471379"
+},
+{
+"USPS": "TN",
+"GEOID": "4772780",
+"ANSICODE": "02813099",
+"NAME": "Taft CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "9304113",
+"AWATER": "0",
+"ALAND_SQMI": "3.592",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.02614",
+"INTPTLONG": "-86.717664"
+},
+{
+"USPS": "TN",
+"GEOID": "4773120",
+"ANSICODE": "02406722",
+"NAME": "Tazewell town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "11242469",
+"AWATER": "0",
+"ALAND_SQMI": "4.341",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.462502",
+"INTPTLONG": "-83.567034"
+},
+{
+"USPS": "TN",
+"GEOID": "4773220",
+"ANSICODE": "02586083",
+"NAME": "Telford CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6390181",
+"AWATER": "0",
+"ALAND_SQMI": "2.467",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.253418",
+"INTPTLONG": "-82.547762"
+},
+{
+"USPS": "TN",
+"GEOID": "4773260",
+"ANSICODE": "02406725",
+"NAME": "Tellico Plains town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5055814",
+"AWATER": "0",
+"ALAND_SQMI": "1.952",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.366495",
+"INTPTLONG": "-84.298138"
+},
+{
+"USPS": "TN",
+"GEOID": "4773270",
+"ANSICODE": "02584594",
+"NAME": "Tellico Village CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "19309715",
+"AWATER": "6852490",
+"ALAND_SQMI": "7.456",
+"AWATER_SQMI": "2.646",
+"INTPTLAT": "35.697885",
+"INTPTLONG": "-84.263596"
+},
+{
+"USPS": "TN",
+"GEOID": "4773460",
+"ANSICODE": "02406726",
+"NAME": "Tennessee Ridge town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9711918",
+"AWATER": "16361",
+"ALAND_SQMI": "3.75",
+"AWATER_SQMI": "0.006",
+"INTPTLAT": "36.318093",
+"INTPTLONG": "-87.767946"
+},
+{
+"USPS": "TN",
+"GEOID": "4773900",
+"ANSICODE": "02406730",
+"NAME": "Thompson's Station town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "52696818",
+"AWATER": "33029",
+"ALAND_SQMI": "20.346",
+"AWATER_SQMI": "0.013",
+"INTPTLAT": "35.812341",
+"INTPTLONG": "-86.899785"
+},
+{
+"USPS": "TN",
+"GEOID": "4774100",
+"ANSICODE": "02405589",
+"NAME": "Three Way city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "11631849",
+"AWATER": "0",
+"ALAND_SQMI": "4.491",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.772016",
+"INTPTLONG": "-88.857222"
+},
+{
+"USPS": "TN",
+"GEOID": "4774540",
+"ANSICODE": "02406738",
+"NAME": "Tiptonville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6954635",
+"AWATER": "60349",
+"ALAND_SQMI": "2.685",
+"AWATER_SQMI": "0.023",
+"INTPTLAT": "36.376597",
+"INTPTLONG": "-89.487716"
+},
+{
+"USPS": "TN",
+"GEOID": "4774640",
+"ANSICODE": "02406742",
+"NAME": "Toone town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2785306",
+"AWATER": "0",
+"ALAND_SQMI": "1.075",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.356485",
+"INTPTLONG": "-88.954189"
+},
+{
+"USPS": "TN",
+"GEOID": "4774860",
+"ANSICODE": "02405597",
+"NAME": "Townsend city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "5160703",
+"AWATER": "0",
+"ALAND_SQMI": "1.993",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.676321",
+"INTPTLONG": "-83.752995"
+},
+{
+"USPS": "TN",
+"GEOID": "4774880",
+"ANSICODE": "02406746",
+"NAME": "Tracy City town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "12058464",
+"AWATER": "302368",
+"ALAND_SQMI": "4.656",
+"AWATER_SQMI": "0.117",
+"INTPTLAT": "35.263044",
+"INTPTLONG": "-85.755668"
+},
+{
+"USPS": "TN",
+"GEOID": "4775000",
+"ANSICODE": "02405602",
+"NAME": "Trenton city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "20814993",
+"AWATER": "138836",
+"ALAND_SQMI": "8.037",
+"AWATER_SQMI": "0.054",
+"INTPTLAT": "35.973196",
+"INTPTLONG": "-88.945218"
+},
+{
+"USPS": "TN",
+"GEOID": "4775100",
+"ANSICODE": "02406752",
+"NAME": "Trezevant town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3680512",
+"AWATER": "0",
+"ALAND_SQMI": "1.421",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.01094",
+"INTPTLONG": "-88.620604"
+},
+{
+"USPS": "TN",
+"GEOID": "4775160",
+"ANSICODE": "02406754",
+"NAME": "Trimble town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "1674270",
+"AWATER": "0",
+"ALAND_SQMI": "0.646",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.20202",
+"INTPTLONG": "-89.187969"
+},
+{
+"USPS": "TN",
+"GEOID": "4775240",
+"ANSICODE": "02406758",
+"NAME": "Troy town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "3495954",
+"AWATER": "0",
+"ALAND_SQMI": "1.35",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.341911",
+"INTPTLONG": "-89.158201"
+},
+{
+"USPS": "TN",
+"GEOID": "4775300",
+"ANSICODE": "02805209",
+"NAME": "Tuckers Crossroads CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "7379343",
+"AWATER": "0",
+"ALAND_SQMI": "2.849",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.206622",
+"INTPTLONG": "-86.167638"
+},
+{
+"USPS": "TN",
+"GEOID": "4775320",
+"ANSICODE": "02405610",
+"NAME": "Tullahoma city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "60709064",
+"AWATER": "145193",
+"ALAND_SQMI": "23.44",
+"AWATER_SQMI": "0.056",
+"INTPTLAT": "35.373311",
+"INTPTLONG": "-86.218277"
+},
+{
+"USPS": "TN",
+"GEOID": "4775560",
+"ANSICODE": "02405615",
+"NAME": "Tusculum city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "12592285",
+"AWATER": "0",
+"ALAND_SQMI": "4.862",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.175006",
+"INTPTLONG": "-82.745391"
+},
+{
+"USPS": "TN",
+"GEOID": "4775820",
+"ANSICODE": "02406775",
+"NAME": "Unicoi town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "41930913",
+"AWATER": "0",
+"ALAND_SQMI": "16.19",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.221771",
+"INTPTLONG": "-82.329224"
+},
+{
+"USPS": "TN",
+"GEOID": "4775940",
+"ANSICODE": "02405626",
+"NAME": "Union City city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "31360324",
+"AWATER": "19384",
+"ALAND_SQMI": "12.108",
+"AWATER_SQMI": "0.007",
+"INTPTLAT": "36.427088",
+"INTPTLONG": "-89.04772"
+},
+{
+"USPS": "TN",
+"GEOID": "4776180",
+"ANSICODE": "02584595",
+"NAME": "Unionville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "23392622",
+"AWATER": "0",
+"ALAND_SQMI": "9.032",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.611753",
+"INTPTLONG": "-86.573883"
+},
+{
+"USPS": "TN",
+"GEOID": "4776660",
+"ANSICODE": "02804645",
+"NAME": "Valley Forge CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "8190972",
+"AWATER": "0",
+"ALAND_SQMI": "3.163",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.304246",
+"INTPTLONG": "-82.194809"
+},
+{
+"USPS": "TN",
+"GEOID": "4776860",
+"ANSICODE": "02406792",
+"NAME": "Vanleer town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2040761",
+"AWATER": "0",
+"ALAND_SQMI": "0.788",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.235724",
+"INTPTLONG": "-87.44459"
+},
+{
+"USPS": "TN",
+"GEOID": "4777400",
+"ANSICODE": "02406805",
+"NAME": "Viola town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "438206",
+"AWATER": "0",
+"ALAND_SQMI": "0.169",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.538774",
+"INTPTLONG": "-85.860551"
+},
+{
+"USPS": "TN",
+"GEOID": "4777480",
+"ANSICODE": "02406807",
+"NAME": "Vonore town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "22821852",
+"AWATER": "7614671",
+"ALAND_SQMI": "8.812",
+"AWATER_SQMI": "2.94",
+"INTPTLAT": "35.597163",
+"INTPTLONG": "-84.234492"
+},
+{
+"USPS": "TN",
+"GEOID": "4777540",
+"ANSICODE": "02406817",
+"NAME": "Walden town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "9149326",
+"AWATER": "0",
+"ALAND_SQMI": "3.533",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.163488",
+"INTPTLONG": "-85.309851"
+},
+{
+"USPS": "TN",
+"GEOID": "4777700",
+"ANSICODE": "02586084",
+"NAME": "Walland CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3949002",
+"AWATER": "0",
+"ALAND_SQMI": "1.525",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.732045",
+"INTPTLONG": "-83.806818"
+},
+{
+"USPS": "TN",
+"GEOID": "4777760",
+"ANSICODE": "02586085",
+"NAME": "Walnut Grove CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "14908945",
+"AWATER": "0",
+"ALAND_SQMI": "5.756",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.047911",
+"INTPTLONG": "-88.06414"
+},
+{
+"USPS": "TN",
+"GEOID": "4777820",
+"ANSICODE": "02584596",
+"NAME": "Walnut Grove CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "12476168",
+"AWATER": "0",
+"ALAND_SQMI": "4.817",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.488977",
+"INTPTLONG": "-86.605692"
+},
+{
+"USPS": "TN",
+"GEOID": "4777900",
+"ANSICODE": "02402981",
+"NAME": "Walnut Hill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10648983",
+"AWATER": "0",
+"ALAND_SQMI": "4.112",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.56789",
+"INTPTLONG": "-82.265677"
+},
+{
+"USPS": "TN",
+"GEOID": "4777980",
+"ANSICODE": "02402982",
+"NAME": "Walterhill CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "7808502",
+"AWATER": "0",
+"ALAND_SQMI": "3.015",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.957248",
+"INTPTLONG": "-86.367876"
+},
+{
+"USPS": "TN",
+"GEOID": "4778100",
+"ANSICODE": "02405678",
+"NAME": "Wartburg city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2634552",
+"AWATER": "0",
+"ALAND_SQMI": "1.017",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.103789",
+"INTPTLONG": "-84.585981"
+},
+{
+"USPS": "TN",
+"GEOID": "4778120",
+"ANSICODE": "02406834",
+"NAME": "Wartrace town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "2269112",
+"AWATER": "0",
+"ALAND_SQMI": "0.876",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.52533",
+"INTPTLONG": "-86.330137"
+},
+{
+"USPS": "TN",
+"GEOID": "4778240",
+"ANSICODE": "02405683",
+"NAME": "Watauga city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "2281365",
+"AWATER": "61166",
+"ALAND_SQMI": "0.881",
+"AWATER_SQMI": "0.024",
+"INTPTLAT": "36.368282",
+"INTPTLONG": "-82.292003"
+},
+{
+"USPS": "TN",
+"GEOID": "4778320",
+"ANSICODE": "02405686",
+"NAME": "Watertown city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3719547",
+"AWATER": "0",
+"ALAND_SQMI": "1.436",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.10065",
+"INTPTLONG": "-86.139439"
+},
+{
+"USPS": "TN",
+"GEOID": "4778560",
+"ANSICODE": "02405693",
+"NAME": "Waverly city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "22568003",
+"AWATER": "0",
+"ALAND_SQMI": "8.714",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.093935",
+"INTPTLONG": "-87.784668"
+},
+{
+"USPS": "TN",
+"GEOID": "4778600",
+"ANSICODE": "02405696",
+"NAME": "Waynesboro city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "11096107",
+"AWATER": "0",
+"ALAND_SQMI": "4.284",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.323503",
+"INTPTLONG": "-87.759332"
+},
+{
+"USPS": "TN",
+"GEOID": "4779420",
+"ANSICODE": "02406869",
+"NAME": "Westmoreland town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "10825006",
+"AWATER": "46452",
+"ALAND_SQMI": "4.18",
+"AWATER_SQMI": "0.018",
+"INTPTLAT": "36.561605",
+"INTPTLONG": "-86.24551"
+},
+{
+"USPS": "TN",
+"GEOID": "4779500",
+"ANSICODE": "02804646",
+"NAME": "Westpoint CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2318311",
+"AWATER": "0",
+"ALAND_SQMI": "0.895",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.134862",
+"INTPTLONG": "-87.537625"
+},
+{
+"USPS": "TN",
+"GEOID": "4779980",
+"ANSICODE": "02406875",
+"NAME": "White Bluff town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "16307871",
+"AWATER": "0",
+"ALAND_SQMI": "6.297",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.100583",
+"INTPTLONG": "-87.211852"
+},
+{
+"USPS": "TN",
+"GEOID": "4780200",
+"ANSICODE": "02405732",
+"NAME": "White House city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "29050008",
+"AWATER": "0",
+"ALAND_SQMI": "11.216",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.464785",
+"INTPTLONG": "-86.666535"
+},
+{
+"USPS": "TN",
+"GEOID": "4780360",
+"ANSICODE": "02406879",
+"NAME": "White Pine town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "7116174",
+"AWATER": "0",
+"ALAND_SQMI": "2.748",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.101255",
+"INTPTLONG": "-83.285661"
+},
+{
+"USPS": "TN",
+"GEOID": "4780500",
+"ANSICODE": "02804647",
+"NAME": "Whiteside CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "10247194",
+"AWATER": "0",
+"ALAND_SQMI": "3.956",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "34.994556",
+"INTPTLONG": "-85.486845"
+},
+{
+"USPS": "TN",
+"GEOID": "4780540",
+"ANSICODE": "02406881",
+"NAME": "Whiteville town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "6828300",
+"AWATER": "0",
+"ALAND_SQMI": "2.636",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.317931",
+"INTPTLONG": "-89.149744"
+},
+{
+"USPS": "TN",
+"GEOID": "4780580",
+"ANSICODE": "02813094",
+"NAME": "Whitlock CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "1967523",
+"AWATER": "6088",
+"ALAND_SQMI": "0.76",
+"AWATER_SQMI": "0.002",
+"INTPTLAT": "36.366865",
+"INTPTLONG": "-88.361828"
+},
+{
+"USPS": "TN",
+"GEOID": "4780620",
+"ANSICODE": "02405739",
+"NAME": "Whitwell city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "9087810",
+"AWATER": "6722",
+"ALAND_SQMI": "3.509",
+"AWATER_SQMI": "0.003",
+"INTPTLAT": "35.192393",
+"INTPTLONG": "-85.521532"
+},
+{
+"USPS": "TN",
+"GEOID": "4780720",
+"ANSICODE": "02813093",
+"NAME": "Wildersville CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "4362256",
+"AWATER": "0",
+"ALAND_SQMI": "1.684",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.776654",
+"INTPTLONG": "-88.356143"
+},
+{
+"USPS": "TN",
+"GEOID": "4780740",
+"ANSICODE": "02586086",
+"NAME": "Wildwood CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "6441692",
+"AWATER": "0",
+"ALAND_SQMI": "2.487",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.799857",
+"INTPTLONG": "-83.868543"
+},
+{
+"USPS": "TN",
+"GEOID": "4780760",
+"ANSICODE": "02403027",
+"NAME": "Wildwood Lake CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "31155170",
+"AWATER": "117989",
+"ALAND_SQMI": "12.029",
+"AWATER_SQMI": "0.046",
+"INTPTLAT": "35.088202",
+"INTPTLONG": "-84.847707"
+},
+{
+"USPS": "TN",
+"GEOID": "4781020",
+"ANSICODE": "02405751",
+"NAME": "Williston city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "4275591",
+"AWATER": "0",
+"ALAND_SQMI": "1.651",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.158496",
+"INTPTLONG": "-89.375391"
+},
+{
+"USPS": "TN",
+"GEOID": "4781080",
+"ANSICODE": "02405762",
+"NAME": "Winchester city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "27777915",
+"AWATER": "2552542",
+"ALAND_SQMI": "10.725",
+"AWATER_SQMI": "0.986",
+"INTPTLAT": "35.189104",
+"INTPTLONG": "-86.104898"
+},
+{
+"USPS": "TN",
+"GEOID": "4781280",
+"ANSICODE": "02406901",
+"NAME": "Winfield town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "17384412",
+"AWATER": "29558",
+"ALAND_SQMI": "6.712",
+"AWATER_SQMI": "0.011",
+"INTPTLAT": "36.567076",
+"INTPTLONG": "-84.442866"
+},
+{
+"USPS": "TN",
+"GEOID": "4781560",
+"ANSICODE": "02406908",
+"NAME": "Woodbury town",
+"LSAD": "43",
+"FUNCSTAT": "A",
+"ALAND": "5122009",
+"AWATER": "0",
+"ALAND_SQMI": "1.978",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.82473",
+"INTPTLONG": "-86.072434"
+},
+{
+"USPS": "TN",
+"GEOID": "4781700",
+"ANSICODE": "02405784",
+"NAME": "Woodland Mills city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3294923",
+"AWATER": "0",
+"ALAND_SQMI": "1.272",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.476652",
+"INTPTLONG": "-89.110423"
+},
+{
+"USPS": "TN",
+"GEOID": "4782120",
+"ANSICODE": "02584597",
+"NAME": "Wrigley CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2475221",
+"AWATER": "0",
+"ALAND_SQMI": "0.956",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.89979",
+"INTPTLONG": "-87.35366"
+},
+{
+"USPS": "TN",
+"GEOID": "4782200",
+"ANSICODE": "02813096",
+"NAME": "Wynnburg CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "2997464",
+"AWATER": "0",
+"ALAND_SQMI": "1.157",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.330021",
+"INTPTLONG": "-89.468553"
+},
+{
+"USPS": "TN",
+"GEOID": "4782360",
+"ANSICODE": "02405071",
+"NAME": "Yorkville city",
+"LSAD": "25",
+"FUNCSTAT": "A",
+"ALAND": "3365138",
+"AWATER": "0",
+"ALAND_SQMI": "1.299",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "36.097601",
+"INTPTLONG": "-89.118336"
+},
+{
+"USPS": "TN",
+"GEOID": "4782440",
+"ANSICODE": "02813073",
+"NAME": "Yuma CDP",
+"LSAD": "57",
+"FUNCSTAT": "S",
+"ALAND": "3751525",
+"AWATER": "0",
+"ALAND_SQMI": "1.448",
+"AWATER_SQMI": "0.",
+"INTPTLAT": "35.843769",
+"INTPTLONG": "-88.337197"
+}
+]
+}

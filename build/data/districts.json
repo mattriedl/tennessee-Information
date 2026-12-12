@@ -1,0 +1,1038 @@
+{
+"4700001": {
+"name": "Hamblen County",
+"type": 1,
+"county_code": "47063",
+"city": "Morristown",
+"enrollment": 10287
+},
+"4700030": {
+"name": "Alamo",
+"type": 1,
+"county_code": "47033",
+"city": "Alamo",
+"enrollment": 607
+},
+"4700060": {
+"name": "Alcoa",
+"type": 1,
+"county_code": "47009",
+"city": "Alcoa",
+"enrollment": 2201
+},
+"4700090": {
+"name": "Anderson County",
+"type": 1,
+"county_code": "47001",
+"city": "Clinton",
+"enrollment": 6157
+},
+"4700120": {
+"name": "Athens",
+"type": 1,
+"county_code": "47107",
+"city": "Athens",
+"enrollment": 1817
+},
+"4700143": {
+"name": "West Tennessee School for the Deaf",
+"type": 9,
+"county_code": "47113",
+"city": "Jackson",
+"enrollment": 32
+},
+"4700144": {
+"name": "Alvin C. York Agricultural Institute",
+"type": 9,
+"county_code": "47049",
+"city": "Jamestown",
+"enrollment": 477
+},
+"4700145": {
+"name": "Tennessee School for Blind",
+"type": 9,
+"county_code": "47037",
+"city": "Nashville",
+"enrollment": 114
+},
+"4700146": {
+"name": "Tennessee Schools for the Deaf",
+"type": 9,
+"county_code": "47093",
+"city": "Knoxville",
+"enrollment": 134
+},
+"4700147": {
+"name": "Achievement School District",
+"type": 9,
+"county_code": "47037",
+"city": "Nashville",
+"enrollment": 4501
+},
+"4700148": {
+"name": "Memphis-Shelby County Schools",
+"type": 1,
+"county_code": "47157",
+"city": "Memphis",
+"enrollment": 110057
+},
+"4700149": {
+"name": "Collierville",
+"type": 1,
+"county_code": "47157",
+"city": "Collierville",
+"enrollment": 9367
+},
+"4700150": {
+"name": "Millington Municipal Schools",
+"type": 1,
+"county_code": "47157",
+"city": "Millington",
+"enrollment": 2646
+},
+"4700151": {
+"name": "Germantown",
+"type": 1,
+"county_code": "47157",
+"city": "Germantown",
+"enrollment": 6028
+},
+"4700152": {
+"name": "Arlington",
+"type": 1,
+"county_code": "47157",
+"city": "Arlington",
+"enrollment": 4592
+},
+"4700153": {
+"name": "Bartlett",
+"type": 1,
+"county_code": "47157",
+"city": "Bartlett",
+"enrollment": 8999
+},
+"4700154": {
+"name": "Lakeland",
+"type": 1,
+"county_code": "47157",
+"city": "Lakeland",
+"enrollment": 2339
+},
+"4700156": {
+"name": "Department Of Children's Services Education Division",
+"type": 5,
+"county_code": "47037",
+"city": "Nashville",
+"enrollment": 1173
+},
+"4700157": {
+"name": "Tennessee Public Charter School Commission",
+"type": 7,
+"county_code": "47037",
+"city": "Nashville",
+"enrollment": 4975
+},
+"4700180": {
+"name": "Bedford County",
+"type": 1,
+"county_code": "47003",
+"city": "Shelbyville",
+"enrollment": 8994
+},
+"4700210": {
+"name": "Bells",
+"type": 1,
+"county_code": "47033",
+"city": "Bells",
+"enrollment": 411
+},
+"4700240": {
+"name": "Benton County",
+"type": 1,
+"county_code": "47005",
+"city": "Camden",
+"enrollment": 2130
+},
+"4700270": {
+"name": "Bledsoe County",
+"type": 1,
+"county_code": "47007",
+"city": "Pikeville",
+"enrollment": 1650
+},
+"4700300": {
+"name": "Blount County",
+"type": 1,
+"county_code": "47009",
+"city": "Maryville",
+"enrollment": 10191
+},
+"4700330": {
+"name": "Bradley County",
+"type": 1,
+"county_code": "47011",
+"city": "Cleveland",
+"enrollment": 10336
+},
+"4700360": {
+"name": "Bristol",
+"type": 1,
+"county_code": "47163",
+"city": "Bristol",
+"enrollment": 4082
+},
+"4700420": {
+"name": "Campbell County",
+"type": 1,
+"county_code": "47013",
+"city": "Jacksboro",
+"enrollment": 5210
+},
+"4700450": {
+"name": "Cannon County",
+"type": 1,
+"county_code": "47015",
+"city": "Woodbury",
+"enrollment": 1848
+},
+"4700480": {
+"name": "Carroll County",
+"type": 9,
+"county_code": "47017",
+"city": "Huntingdon",
+"enrollment": 6
+},
+"4700510": {
+"name": "Carter County",
+"type": 1,
+"county_code": "47019",
+"city": "Elizabethton",
+"enrollment": 4630
+},
+"4700570": {
+"name": "Cheatham County",
+"type": 1,
+"county_code": "47021",
+"city": "Ashland City",
+"enrollment": 5629
+},
+"4700600": {
+"name": "Chester County",
+"type": 1,
+"county_code": "47023",
+"city": "Henderson",
+"enrollment": 2782
+},
+"4700630": {
+"name": "Claiborne County",
+"type": 1,
+"county_code": "47025",
+"city": "Tazewell",
+"enrollment": 4061
+},
+"4700660": {
+"name": "Clay County",
+"type": 1,
+"county_code": "47027",
+"city": "Celina",
+"enrollment": 1070
+},
+"4700690": {
+"name": "Cleveland",
+"type": 1,
+"county_code": "47011",
+"city": "Cleveland",
+"enrollment": 5845
+},
+"4700720": {
+"name": "Clinton",
+"type": 1,
+"county_code": "47001",
+"city": "Clinton",
+"enrollment": 969
+},
+"4700750": {
+"name": "Cocke County",
+"type": 1,
+"county_code": "47029",
+"city": "Newport",
+"enrollment": 4295
+},
+"4700780": {
+"name": "Coffee County",
+"type": 1,
+"county_code": "47031",
+"city": "Manchester",
+"enrollment": 4376
+},
+"4700850": {
+"name": "Crockett County",
+"type": 1,
+"county_code": "47033",
+"city": "Alamo",
+"enrollment": 1981
+},
+"4700900": {
+"name": "Cumberland County",
+"type": 1,
+"county_code": "47035",
+"city": "Crossville",
+"enrollment": 7093
+},
+"4700930": {
+"name": "Dayton",
+"type": 1,
+"county_code": "47143",
+"city": "Dayton",
+"enrollment": 863
+},
+"4700960": {
+"name": "Decatur County",
+"type": 1,
+"county_code": "47039",
+"city": "Decaturville",
+"enrollment": 1498
+},
+"4700990": {
+"name": "DeKalb County",
+"type": 1,
+"county_code": "47041",
+"city": "Smithville",
+"enrollment": 2933
+},
+"4701020": {
+"name": "Dickson County",
+"type": 1,
+"county_code": "47043",
+"city": "Dickson",
+"enrollment": 8009
+},
+"4701050": {
+"name": "Dyer County",
+"type": 1,
+"county_code": "47045",
+"city": "Dyersburg",
+"enrollment": 3611
+},
+"4701080": {
+"name": "Dyersburg",
+"type": 1,
+"county_code": "47045",
+"city": "Dyersburg",
+"enrollment": 2593
+},
+"4701110": {
+"name": "Elizabethton",
+"type": 1,
+"county_code": "47019",
+"city": "Elizabethton",
+"enrollment": 2689
+},
+"4701140": {
+"name": "Etowah",
+"type": 1,
+"county_code": "47107",
+"city": "Etowah",
+"enrollment": 351
+},
+"4701170": {
+"name": "Fayette County Public Schools",
+"type": 1,
+"county_code": "47047",
+"city": "Somerville",
+"enrollment": 3195
+},
+"4701200": {
+"name": "Fayetteville",
+"type": 1,
+"county_code": "47103",
+"city": "Fayetteville",
+"enrollment": 1197
+},
+"4701230": {
+"name": "Fentress County",
+"type": 1,
+"county_code": "47049",
+"city": "Jamestown",
+"enrollment": 2280
+},
+"4701260": {
+"name": "Franklin SSD",
+"type": 1,
+"county_code": "47187",
+"city": "Franklin",
+"enrollment": 3152
+},
+"4701290": {
+"name": "Franklin County",
+"type": 1,
+"county_code": "47051",
+"city": "Winchester",
+"enrollment": 4977
+},
+"4701390": {
+"name": "Bradford",
+"type": 1,
+"county_code": "47053",
+"city": "Bradford",
+"enrollment": 627
+},
+"4701400": {
+"name": "Gibson Co Sp Dist",
+"type": 1,
+"county_code": "47053",
+"city": "Dyer",
+"enrollment": 3921
+},
+"4701410": {
+"name": "Giles County",
+"type": 1,
+"county_code": "47055",
+"city": "Pulaski",
+"enrollment": 3644
+},
+"4701440": {
+"name": "Grainger County",
+"type": 1,
+"county_code": "47057",
+"city": "Rutledge",
+"enrollment": 2986
+},
+"4701470": {
+"name": "Greene County",
+"type": 1,
+"county_code": "47059",
+"city": "Greeneville",
+"enrollment": 6121
+},
+"4701500": {
+"name": "Greeneville",
+"type": 1,
+"county_code": "47059",
+"city": "Greeneville",
+"enrollment": 2996
+},
+"4701530": {
+"name": "Grundy County",
+"type": 1,
+"county_code": "47061",
+"city": "Altamont",
+"enrollment": 1719
+},
+"4701590": {
+"name": "Hamilton County",
+"type": 1,
+"county_code": "47065",
+"city": "Chattanooga",
+"enrollment": 45790
+},
+"4701620": {
+"name": "Hancock County",
+"type": 1,
+"county_code": "47067",
+"city": "Sneedville",
+"enrollment": 907
+},
+"4701650": {
+"name": "Hardeman County Schools",
+"type": 1,
+"county_code": "47069",
+"city": "Bolivar",
+"enrollment": 3207
+},
+"4701680": {
+"name": "Hardin County",
+"type": 1,
+"county_code": "47071",
+"city": "Savannah",
+"enrollment": 3359
+},
+"4701740": {
+"name": "Hawkins County",
+"type": 1,
+"county_code": "47073",
+"city": "Rogersville",
+"enrollment": 6223
+},
+"4701770": {
+"name": "Haywood County",
+"type": 1,
+"county_code": "47075",
+"city": "Brownsville",
+"enrollment": 2574
+},
+"4701800": {
+"name": "Henderson County",
+"type": 1,
+"county_code": "47077",
+"city": "Lexington",
+"enrollment": 4045
+},
+"4701830": {
+"name": "Henry County",
+"type": 1,
+"county_code": "47079",
+"city": "Paris",
+"enrollment": 3007
+},
+"4701860": {
+"name": "Hickman County",
+"type": 1,
+"county_code": "47081",
+"city": "Centerville",
+"enrollment": 3061
+},
+"4701890": {
+"name": "Hollow Rock - Bruceton",
+"type": 1,
+"county_code": "47017",
+"city": "Bruceton",
+"enrollment": 647
+},
+"4701920": {
+"name": "Houston County",
+"type": 1,
+"county_code": "47083",
+"city": "Erin",
+"enrollment": 1239
+},
+"4701950": {
+"name": "Humboldt City Schools",
+"type": 1,
+"county_code": "47053",
+"city": "Humboldt",
+"enrollment": 1044
+},
+"4701980": {
+"name": "Humphreys County",
+"type": 1,
+"county_code": "47085",
+"city": "Waverly",
+"enrollment": 2624
+},
+"4702010": {
+"name": "Huntingdon Special School District",
+"type": 1,
+"county_code": "47017",
+"city": "Huntingdon",
+"enrollment": 1358
+},
+"4702070": {
+"name": "Jackson County",
+"type": 1,
+"county_code": "47087",
+"city": "Gainesboro",
+"enrollment": 1431
+},
+"4702100": {
+"name": "Jefferson County",
+"type": 1,
+"county_code": "47089",
+"city": "Dandridge",
+"enrollment": 6854
+},
+"4702130": {
+"name": "Johnson City",
+"type": 1,
+"county_code": "47179",
+"city": "Johnson City",
+"enrollment": 7936
+},
+"4702160": {
+"name": "Johnson County",
+"type": 1,
+"county_code": "47091",
+"city": "Mountain City",
+"enrollment": 4788
+},
+"4702190": {
+"name": "Kingsport",
+"type": 1,
+"county_code": "47163",
+"city": "Kingsport",
+"enrollment": 7653
+},
+"4702220": {
+"name": "Knox County",
+"type": 1,
+"county_code": "47093",
+"city": "Knoxville",
+"enrollment": 60604
+},
+"4702280": {
+"name": "Lake County",
+"type": 1,
+"county_code": "47095",
+"city": "Tiptonville",
+"enrollment": 730
+},
+"4702310": {
+"name": "Lauderdale County",
+"type": 1,
+"county_code": "47097",
+"city": "Ripley",
+"enrollment": 3360
+},
+"4702340": {
+"name": "Lawrence County",
+"type": 1,
+"county_code": "47099",
+"city": "Lawrenceburg",
+"enrollment": 6951
+},
+"4702370": {
+"name": "Lebanon",
+"type": 1,
+"county_code": "47189",
+"city": "Lebanon",
+"enrollment": 4373
+},
+"4702400": {
+"name": "Lenoir City",
+"type": 1,
+"county_code": "47105",
+"city": "Lenoir City",
+"enrollment": 2606
+},
+"4702430": {
+"name": "Lewis County",
+"type": 1,
+"county_code": "47101",
+"city": "Hohenwald",
+"enrollment": 3013
+},
+"4702460": {
+"name": "Lexington",
+"type": 1,
+"county_code": "47077",
+"city": "Lexington",
+"enrollment": 874
+},
+"4702490": {
+"name": "Lincoln County",
+"type": 1,
+"county_code": "47103",
+"city": "Fayetteville",
+"enrollment": 3930
+},
+"4702520": {
+"name": "Loudon County",
+"type": 1,
+"county_code": "47105",
+"city": "Loudon",
+"enrollment": 5011
+},
+"4702550": {
+"name": "Macon County",
+"type": 1,
+"county_code": "47111",
+"city": "Lafayette",
+"enrollment": 4235
+},
+"4702580": {
+"name": "Madison County",
+"type": 1,
+"county_code": "47113",
+"city": "Jackson",
+"enrollment": 12662
+},
+"4702610": {
+"name": "Manchester",
+"type": 1,
+"county_code": "47031",
+"city": "Manchester",
+"enrollment": 1574
+},
+"4702640": {
+"name": "Marion County",
+"type": 1,
+"county_code": "47115",
+"city": "Jasper",
+"enrollment": 3996
+},
+"4702670": {
+"name": "Marshall County",
+"type": 1,
+"county_code": "47117",
+"city": "Lewisburg",
+"enrollment": 5452
+},
+"4702700": {
+"name": "Maryville",
+"type": 1,
+"county_code": "47009",
+"city": "Maryville",
+"enrollment": 5711
+},
+"4702760": {
+"name": "Maury County",
+"type": 1,
+"county_code": "47119",
+"city": "Columbia",
+"enrollment": 13084
+},
+"4702790": {
+"name": "McKenzie",
+"type": 1,
+"county_code": "47017",
+"city": "McKenzie",
+"enrollment": 1281
+},
+"4702820": {
+"name": "McMinn County",
+"type": 1,
+"county_code": "47107",
+"city": "Athens",
+"enrollment": 5126
+},
+"4702880": {
+"name": "McNairy County",
+"type": 1,
+"county_code": "47109",
+"city": "Selmer",
+"enrollment": 3822
+},
+"4702910": {
+"name": "Meigs County",
+"type": 1,
+"county_code": "47121",
+"city": "Decatur",
+"enrollment": 1786
+},
+"4702970": {
+"name": "Milan",
+"type": 1,
+"county_code": "47053",
+"city": "Milan",
+"enrollment": 1985
+},
+"4703000": {
+"name": "Monroe County",
+"type": 1,
+"county_code": "47123",
+"city": "Madisonville",
+"enrollment": 5011
+},
+"4703030": {
+"name": "Montgomery County",
+"type": 1,
+"county_code": "47125",
+"city": "Clarksville",
+"enrollment": 39345
+},
+"4703060": {
+"name": "Moore County",
+"type": 1,
+"county_code": "47127",
+"city": "Lynchburg",
+"enrollment": 877
+},
+"4703090": {
+"name": "Morgan County",
+"type": 1,
+"county_code": "47129",
+"city": "Wartburg",
+"enrollment": 2831
+},
+"4703150": {
+"name": "Murfreesboro",
+"type": 1,
+"county_code": "47149",
+"city": "Murfreesboro",
+"enrollment": 9402
+},
+"4703180": {
+"name": "Davidson County",
+"type": 1,
+"county_code": "47031",
+"city": "Nashville",
+"enrollment": 80468
+},
+"4703210": {
+"name": "Newport",
+"type": 1,
+"county_code": "47029",
+"city": "Newport",
+"enrollment": 690
+},
+"4703240": {
+"name": "Oak Ridge",
+"type": 1,
+"county_code": "47001",
+"city": "Oak Ridge",
+"enrollment": 5002
+},
+"4703270": {
+"name": "Obion County",
+"type": 1,
+"county_code": "47131",
+"city": "Union City",
+"enrollment": 2960
+},
+"4703300": {
+"name": "Oneida",
+"type": 1,
+"county_code": "47151",
+"city": "Oneida",
+"enrollment": 1439
+},
+"4703330": {
+"name": "Overton County",
+"type": 1,
+"county_code": "47133",
+"city": "Livingston",
+"enrollment": 2969
+},
+"4703360": {
+"name": "Paris",
+"type": 1,
+"county_code": "47079",
+"city": "Paris",
+"enrollment": 1566
+},
+"4703390": {
+"name": "Perry County",
+"type": 1,
+"county_code": "47135",
+"city": "Linden",
+"enrollment": 1054
+},
+"4703420": {
+"name": "Pickett County",
+"type": 1,
+"county_code": "47137",
+"city": "Byrdstown",
+"enrollment": 587
+},
+"4703450": {
+"name": "Polk County",
+"type": 1,
+"county_code": "47139",
+"city": "Benton",
+"enrollment": 2131
+},
+"4703480": {
+"name": "Putnam County",
+"type": 1,
+"county_code": "47141",
+"city": "Cookeville",
+"enrollment": 11762
+},
+"4703510": {
+"name": "Rhea County",
+"type": 1,
+"county_code": "47143",
+"city": "Dayton",
+"enrollment": 3920
+},
+"4703540": {
+"name": "Richard City",
+"type": 1,
+"county_code": "47115",
+"city": "South Pittsburg",
+"enrollment": 202
+},
+"4703590": {
+"name": "Roane County",
+"type": 1,
+"county_code": "47145",
+"city": "Kingston",
+"enrollment": 6318
+},
+"4703600": {
+"name": "Robertson County",
+"type": 1,
+"county_code": "47147",
+"city": "Springfield",
+"enrollment": 11404
+},
+"4703660": {
+"name": "Rogersville",
+"type": 1,
+"county_code": "47073",
+"city": "Rogersville",
+"enrollment": 643
+},
+"4703690": {
+"name": "Rutherford County",
+"type": 1,
+"county_code": "47149",
+"city": "Murfreesboro",
+"enrollment": 51595
+},
+"4703720": {
+"name": "Scott County",
+"type": 1,
+"county_code": "47151",
+"city": "Huntsville",
+"enrollment": 2505
+},
+"4703750": {
+"name": "Sequatchie County",
+"type": 1,
+"county_code": "47153",
+"city": "Dunlap",
+"enrollment": 1967
+},
+"4703780": {
+"name": "Sevier County",
+"type": 1,
+"county_code": "47155",
+"city": "Kodak",
+"enrollment": 14435
+},
+"4703870": {
+"name": "Smith County",
+"type": 1,
+"county_code": "47159",
+"city": "Carthage",
+"enrollment": 3033
+},
+"4703900": {
+"name": "South Carroll",
+"type": 1,
+"county_code": "47017",
+"city": "Clarksburg",
+"enrollment": 339
+},
+"4703960": {
+"name": "Stewart County",
+"type": 1,
+"county_code": "47161",
+"city": "Dover",
+"enrollment": 1999
+},
+"4703990": {
+"name": "Sullivan County",
+"type": 1,
+"county_code": "47163",
+"city": "Blountville",
+"enrollment": 8082
+},
+"4704020": {
+"name": "Sumner County",
+"type": 1,
+"county_code": "47165",
+"city": "Gallatin",
+"enrollment": 30661
+},
+"4704050": {
+"name": "Sweetwater",
+"type": 1,
+"county_code": "47123",
+"city": "Sweetwater",
+"enrollment": 1500
+},
+"4704080": {
+"name": "Tipton County",
+"type": 1,
+"county_code": "47167",
+"city": "Covington",
+"enrollment": 10092
+},
+"4704100": {
+"name": "Trenton",
+"type": 1,
+"county_code": "47053",
+"city": "Trenton",
+"enrollment": 1366
+},
+"4704170": {
+"name": "Trousdale County",
+"type": 1,
+"county_code": "47169",
+"city": "Hartsville",
+"enrollment": 1415
+},
+"4704200": {
+"name": "Tullahoma",
+"type": 1,
+"county_code": "47031",
+"city": "Tullahoma",
+"enrollment": 3649
+},
+"4704230": {
+"name": "Unicoi County",
+"type": 1,
+"county_code": "47171",
+"city": "Erwin",
+"enrollment": 2152
+},
+"4704260": {
+"name": "Union City",
+"type": 1,
+"county_code": "47131",
+"city": "Union City",
+"enrollment": 1707
+},
+"4704290": {
+"name": "Union County",
+"type": 1,
+"county_code": "47173",
+"city": "Maynardville",
+"enrollment": 5704
+},
+"4704320": {
+"name": "Van Buren County",
+"type": 1,
+"county_code": "47175",
+"city": "Spencer",
+"enrollment": 754
+},
+"4704350": {
+"name": "Warren County",
+"type": 1,
+"county_code": "47177",
+"city": "McMinnville",
+"enrollment": 6447
+},
+"4704380": {
+"name": "Washington County",
+"type": 1,
+"county_code": "47179",
+"city": "Jonesborough",
+"enrollment": 8103
+},
+"4704440": {
+"name": "Wayne County",
+"type": 1,
+"county_code": "47181",
+"city": "Waynesboro",
+"enrollment": 2149
+},
+"4704470": {
+"name": "Weakley County",
+"type": 1,
+"county_code": "47183",
+"city": "Dresden",
+"enrollment": 3932
+},
+"4704490": {
+"name": "West Carroll Sp Dist",
+"type": 1,
+"county_code": "47017",
+"city": "Trezevant",
+"enrollment": 783
+},
+"4704500": {
+"name": "White County",
+"type": 1,
+"county_code": "47185",
+"city": "Sparta",
+"enrollment": 3851
+},
+"4704530": {
+"name": "Williamson County",
+"type": 1,
+"county_code": "47187",
+"city": "Franklin",
+"enrollment": 41909
+},
+"4704550": {
+"name": "Wilson County",
+"type": 1,
+"county_code": "47189",
+"city": "Lebanon",
+"enrollment": 20548
+}
+}
