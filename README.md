@@ -25,7 +25,7 @@ districts into `build/sources/` and `build/data/`, then commits them.
 
 Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main` (see `wrangler.jsonc`).
 `worker/index.js` redirects www and http to https://tennesseeinformation.com and marks the workers.dev
-preview noindex. Add the custom-domain routes in `wrangler.jsonc` once the zone is active in Cloudflare.
+preview noindex. The custom domains are attached by the routes in `wrangler.jsonc`.
 
 ## Analytics
 

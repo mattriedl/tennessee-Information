@@ -1,9 +1,6 @@
 // Cloudflare Workers config for tennesseeinformation.com (deployed by Workers Builds on every push to main).
 // The site itself is the static build in public/ (python3 build/generate_site.py); worker/index.js only
 // sends www and http traffic to https://tennesseeinformation.com and keeps the workers.dev preview out of search.
-// Once the tennesseeinformation.com zone is active in Cloudflare, add:
-//   "routes": [ { "pattern": "tennesseeinformation.com", "custom_domain": true },
-//               { "pattern": "www.tennesseeinformation.com", "custom_domain": true } ],
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tennessee-information",
@@ -11,6 +8,10 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
+  "routes": [
+    { "pattern": "tennesseeinformation.com", "custom_domain": true },
+    { "pattern": "www.tennesseeinformation.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
