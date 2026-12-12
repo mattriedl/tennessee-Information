@@ -2721,8 +2721,11 @@
 "elev": "1024"
 },
 "2405092": {
-"item": "http://www.wikidata.org/entity/Q6966932",
-"article": "https://en.wikipedia.org/wiki/Nashville-Davidson_(balance),_Tennessee"
+"item": "http://www.wikidata.org/entity/Q23197",
+"article": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
+"image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nashville%20from%20Cumberland%20River%20September%202026%20005.jpg",
+"elev": "182",
+"commons": "Nashville, Tennessee"
 },
 "2813085": {
 "item": "http://www.wikidata.org/entity/Q7041972",
@@ -4325,5 +4328,20 @@
 "inception": "1959-01-01T00:00:00Z",
 "elev": "455",
 "commons": "Tusculum, Tennessee"
+},
+"2405085": {
+"item": "http://www.wikidata.org/entity/Q3458917",
+"article": "https://en.wikipedia.org/wiki/Hartsville,_Tennessee",
+"image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hartsville%2C%20Tennessee%2007272013.JPG",
+"elev": "144",
+"commons": "Hartsville, Tennessee"
+},
+"2405090": {
+"item": "http://www.wikidata.org/entity/Q1023048",
+"article": "https://en.wikipedia.org/wiki/Lynchburg,_Tennessee",
+"image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lynchburg-tennessee-square-tn1.jpg",
+"website": "http://www.lynchburgtn.com",
+"elev": "245",
+"commons": "Lynchburg, Tennessee"
 }
 }
