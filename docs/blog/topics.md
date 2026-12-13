@@ -10,11 +10,11 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 |---|---|---|---|
 | 2026-12-12 | new-years-eve-nashville | new years eve nashville | 12,100 / 3 (nashville new years eve bash 720 / 4; nashville new years eve parties 260 / 0) |
 | 2026-12-12 | does-it-snow-in-tennessee | does it snow in tennessee | 4,400 / 0 (snow in tennessee 3,600 / 0; does it snow in nashville 2,400 / 6; does it snow in memphis 720 / 2) |
+| 2026-12-12 | gatlinburg-in-winter | gatlinburg in winter | 1,300 / 0 (things to do in gatlinburg in winter 590 / 0; things to do in gatlinburg in december 720 / 0) |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
 |---|---|---|---|---|
-| 01 | gatlinburg-in-winter | things to do in gatlinburg in winter | 590 / 0 | Article's primary keyword is gatlinburg in winter (1,300 / 0). NPS monthly visits for crowd timing; this season's road closures and parking tag rule; current Ober, Anakeesta and NYE details (re-check) |
 | 02 | skiing-in-tennessee | skiing in tennessee | 4,400 / 4 | Ober Gatlinburg name history and current prices, lifts and parking (re-check); Ober vs four NC resorts table; Kuwohi vs Gatlinburg snowfall; Rowdy Bear and indoor tubing |
 | 03 | best-places-to-live-in-tennessee | best places to live in tennessee | 8,100 / 4 | 15-town Census table with growth, income, home value and commute; home-value-to-income ratio; sourced TN taxes; how to check a town in TBI CrimeInsight |
 
