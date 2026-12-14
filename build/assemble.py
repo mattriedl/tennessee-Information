@@ -88,6 +88,25 @@ def clean_name(n):
 def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace("'", '')).strip('-')
 
 
+
+# Elevation (Dec 2026 fact check): wd.json keeps Wikidata's number without its unit, and some places are
+# recorded in feet, others in metres. build/fetch_elev.py saves each value with its unit, plus the USGS ground
+# elevation at the place's map point. Use Wikidata's figure when it is within 300 ft of USGS, otherwise USGS.
+_ELEV = json.load(open(os.path.join(SRC, 'elev_check.json'))) if os.path.exists(os.path.join(SRC, 'elev_check.json')) else {}
+ELEV_LOG = {'wikidata': 0, 'usgs': 0, 'none': 0}
+
+
+def pick_elev(geoid):
+    r = _ELEV.get(geoid) or {}
+    wd, ref = r.get('wd_ft'), r.get('usgs_wd_ft') if r.get('usgs_wd_ft') is not None else r.get('usgs_census_ft')
+    if wd is not None and (ref is None or abs(wd - ref) <= 300):
+        ELEV_LOG['wikidata'] += 1; return wd
+    if ref is not None:
+        if wd is not None: print(f"  elevation: {r.get('name')} Wikidata {wd} ft vs USGS {ref} ft, using USGS")
+        ELEV_LOG['usgs'] += 1; return ref
+    ELEV_LOG['none'] += 1; return None
+
+
 places = []
 for p in raw['places']:
     g = p['GEOID']; gn = str(int(p['ANSICODE']))
@@ -107,7 +126,7 @@ for p in raw['places']:
         'kind': 'town' if p['LSAD'] == '43' else ('city' if p['LSAD'] in CITY_LSAD else 'cdp'),
         'county': county_of(lon, lat), 'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2024': est,
         'land_sqmi': float(p['ALAND_SQMI']), 'water_sqmi': float(p['AWATER_SQMI'] or 0), 'lat': lat, 'lon': lon,
-        'elev_ft': round(float(item['elev']) * 3.28084) if item.get('elev') else None,
+        'elev_ft': pick_elev(g),
         'website': '' if any(d in item.get('website', '') for d in DROP_SITE) else WEBSITE_FIX.get(name, item.get('website', '')), 'wiki_url': art or '',
         'summary': w.get('extract') or w.get('summary') or '', 'image': img, 'image_file': imgfile,
         'photos': images.get(gn, []),
@@ -139,3 +158,4 @@ json.dump(sorted(places, key=lambda x: x['name']), open(os.path.join(DATA, 'plac
 json.dump(sorted(counties, key=lambda x: x['name']), open(os.path.join(DATA, 'counties.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print(f'{len(places)} places ({sum(p["type"] == "city" for p in places)} cities), {len(counties)} counties; '
       f'{sum(1 for p in places if p["summary"])} place summaries, {sum(1 for p in places if p["photos"])} with photo galleries')
+print(f"elevations: {ELEV_LOG['wikidata']} from Wikidata, {ELEV_LOG['usgs']} from USGS, {ELEV_LOG['none']} without a figure")

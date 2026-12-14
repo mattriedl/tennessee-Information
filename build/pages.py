@@ -130,7 +130,7 @@ def home(c):
           ('Does Tennessee have a state income tax?',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax.',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax; see the <a href="/moving-to-tennessee/#costs">moving guide</a>.'),
-          ('What time zone is Tennessee in?', 'Tennessee has two. The 30 counties of East Tennessee, including Knoxville, Chattanooga and the Tri-Cities, are on Eastern Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
+          ('What time zone is Tennessee in?', 'Tennessee has two. Most of East Tennessee, 30 counties including Knoxville, Chattanooga and the Tri-Cities, is on Eastern Time; Cumberland, Bledsoe and Marion counties in East Tennessee use Central Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Tennessee Quick Facts: Frequently Asked Questions')
     faq_html = faq_html.replace('<h2 id="faq">', '<h2 id="faq" class="st">')
     desc = c['fit_desc'](f'Free guide to Tennessee: all {places} cities and towns, {counties} counties and {nreg} regions, with population, ZIP codes, schools and weather, plus moving and travel guides.')

@@ -78,6 +78,18 @@ for p in raw['places']:
     out[g] = rec
     time.sleep(0.2)
 
+# Keep earlier readings when a service failed this time (same place, same map point).
+_old_path = os.path.join(SRC, 'elev_check.json')
+old = json.load(open(_old_path)) if os.path.exists(_old_path) else {}
+for g, rec in out.items():
+    o = old.get(g) or {}
+    if 'wd_ft' not in rec and 'wd_ft' in o and not ents:
+        for k in ('qid', 'wd_amount', 'wd_unit', 'wd_ft', 'wd_lat', 'wd_lon'):
+            if k in o: rec.setdefault(k, o[k])
+    if rec.get('usgs_wd_ft') is None and o.get('usgs_wd_ft') is not None and (o.get('wd_lat'), o.get('wd_lon')) == (rec.get('wd_lat'), rec.get('wd_lon')):
+        rec['usgs_wd_ft'] = o['usgs_wd_ft']
+    if rec.get('usgs_census_ft') is None and o.get('usgs_census_ft') is not None:
+        rec['usgs_census_ft'] = o['usgs_census_ft']
 json.dump(out, open(os.path.join(SRC, 'elev_check.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False, sort_keys=True)
 print(f"{sum('wd_ft' in r for r in out.values())} Wikidata elevations with units; "
       f"{sum(bool(r.get('usgs_wd_ft')) for r in out.values())} USGS at Wikidata points; "

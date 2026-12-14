@@ -583,6 +583,8 @@ def place_page(p):
     about = f'<p>{lead}</p>' + (f'<p>{bg}</p>' if bg else '') + f'<p>{place_story(p, cty)}</p>'
 
     el_html = ' or '.join(a_ext(u, e(t)) for t, u in electric(p))
+    el_note = ('confirm by address' if any('appalachianpower' in (u or '') for t, u in electric(p))
+               else 'confirm by address; TVA supplies the power')
     ds = place_districts(p)
     hs = nearby_high_schools(p)
     hs_html = ''.join(f'<li>{a_ext("https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=" + s["ncessch"], e(title_case_school(s["school_name"])))}'
@@ -595,7 +597,7 @@ def place_page(p):
     water = (f'the City of {e(nm)}' if p['kind'] == 'city' else f'the Town of {e(nm)}' if p['kind'] == 'town' else 'a local utility district or nearby city')
     if nm in CONSOLIDATED: water = f'Metro {e(nm)}' if nm == 'Nashville' else f'the {e(nm)} metro government or a local utility district'
     moving = (f'<h2 id="moving">Moving to {e(nm)}</h2><div class="ledger">'
-              f'<section><h3>Utilities</h3><ul><li>Electricity: {el_html} (confirm by address; TVA supplies the power)</li><li>Natural gas: {gas(p)}</li>'
+              f'<section><h3>Utilities</h3><ul><li>Electricity: {el_html} ({el_note})</li><li>Natural gas: {gas(p)}</li>'
               f'<li>Water and sewer: {water} (confirm by address)</li>'
               f'<li>Internet: compare providers on the {a_ext(L["fcc"], "FCC broadband map")}</li></ul></section>'
               f'<section><h3>Schools</h3><ul>' + ''.join(f'<li>{"District" if i == 0 else "Also serving the area"}: {district_link(lid)}</li>' for i, lid in enumerate(ds))
@@ -751,7 +753,7 @@ def counties_index():
     body = (f'<div class="split">{county_map()}<div class="prose"><p>Tennessee is divided into 95 counties. {e(big["name"])} County, home of Memphis, is the most populous, with '
             f'{n(big["pop2020"])} residents at the 2020 Census, and {e(small["name"])} County is the least populous, with {n(small["pop2020"])}. '
             f'Nashville, Hartsville and Lynchburg each share a consolidated government with their county.</p>'
-            f'<p>The 30 counties of East Tennessee keep Eastern Time; the other 65 keep Central Time. Most counties run one school system, '
+            f'<p>30 counties in the eastern part of the state keep Eastern Time; the other 65 keep Central Time. Most counties run one school system, '
             f'and some cities run their own, so check which district serves an address.</p></div></div>'
             f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>County</th><th>Seat</th><th>Region</th><th class="r">Population (2020)</th><th class="r">Land (sq mi)</th></tr></thead><tbody>{rows}</tbody></table></div>')
     return (head(title, desc, '/counties/', ld_objs=(crumbs_ld(crumbs),)) + header('/counties/')

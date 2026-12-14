@@ -244,7 +244,7 @@ TICKER_FACTS = [
     'The firefly and the ladybug are Tennessee\'s state insects 🐞',
     'Limestone is Tennessee\'s state rock 🪨',
     'The Tennessee River pearl is the state gem 🦪',
-    'Synchronous fireflies flash in unison each June in the Great Smoky Mountains ✨',
+    'Synchronous fireflies flash in unison for about two weeks each late spring in the Great Smoky Mountains ✨',
     'Fall Creek Falls drops 256 feet, one of the highest waterfalls in the eastern United States 💧',
     'Jonesborough, founded in 1779, is the oldest town in Tennessee 🏘',
     'Davy Crockett was born in what is now Greene County, Tennessee 🧭',
@@ -421,7 +421,7 @@ CUSTOM = {
         'tagline': 'Hub of the Upper Cumberland and home of Tennessee Tech',
         'employers': 'Cookeville Regional Medical Center, Tennessee Technological University, Putnam County Schools, manufacturers',
         'attractions': [
-            ('Burgess Falls State Park', 'https://tnstateparks.com/parks/burgess-falls', 'A 130-foot waterfall on the Falling Water River south of town'),
+            ('Burgess Falls State Park', 'https://tnstateparks.com/parks/burgess-falls', 'A waterfall that drops more than 130 feet on the Falling Water River south of town'),
             ('Cummins Falls State Park', 'https://tnstateparks.com/parks/cummins-falls', 'A 75-foot waterfall and swimming hole north of town'),
             ('Cookeville Depot Museum', None, 'Railroad history in a 1909 depot downtown'),
         ],

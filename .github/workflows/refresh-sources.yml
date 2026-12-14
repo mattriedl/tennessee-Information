@@ -6,7 +6,7 @@ name: Refresh source data
 on:
   push:
     branches: [main]
-    paths: ['build/fetch_census.py', 'build/fetch_sources.py', 'build/assemble.py', '.github/workflows/refresh-sources.yml']
+    paths: ['build/fetch_census.py', 'build/fetch_sources.py', 'build/fetch_elev.py', 'build/assemble.py', '.github/workflows/refresh-sources.yml']
   schedule:
     - cron: '41 9 * * 1'
   workflow_dispatch:
@@ -47,6 +47,10 @@ jobs:
       - name: Fetch Wikipedia and Commons data
         env: { FETCH_MINUTES: "${{ github.event.inputs.minutes || '240' }}" }
         run: python3 build/fetch_sources.py
+      - name: Check elevations (Wikidata with units, USGS ground elevation)
+        continue-on-error: true
+        env: { BOT_UA: "TennesseeInformationBot/1.0 (https://tennesseeinformation.com; site build script)" }
+        run: python3 build/fetch_elev.py
       - name: Assemble data and build the site
         run: |
           python3 build/assemble.py
