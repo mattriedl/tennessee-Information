@@ -35,7 +35,7 @@ def best(claims):
 
 def usgs(lat, lon):
     d = fetch('https://epqs.nationalmap.gov/v1/json?' + urllib.parse.urlencode(
-        {'x': lon, 'y': lat, 'units': 'Feet', 'wkid': 4326, 'includeDate': 'false'}), tries=3)
+        {'x': lon, 'y': lat, 'units': 'Feet', 'wkid': 4326, 'includeDate': 'false'}), tries=2)
     try:
         v = float((d or {}).get('value'))
         return round(v) if v > -1000 else None
@@ -77,16 +77,32 @@ for p in raw['places']:
     jobs.append((g, 'usgs_census_ft', float(p['INTPTLAT']), float(p['INTPTLONG'])))
     out[g] = rec
 
-# USGS readings. The 3DEP image service answers up to 100 points per request; any point it misses is read
-# from the Elevation Point Query Service one at a time (slow: several seconds each).
+# Earlier readings are kept (same place, same map point), so each run only asks USGS for what is missing.
+_old_path = os.path.join(SRC, 'elev_check.json')
+old = json.load(open(_old_path)) if os.path.exists(_old_path) else {}
+for g, rec in out.items():
+    o = old.get(g) or {}
+    if 'wd_ft' not in rec and 'wd_ft' in o and not ents:
+        for k in ('qid', 'wd_amount', 'wd_unit', 'wd_ft', 'wd_lat', 'wd_lon'):
+            if k in o: rec.setdefault(k, o[k])
+    if o.get('usgs_wd_ft') is not None and (o.get('wd_lat'), o.get('wd_lon')) == (rec.get('wd_lat'), rec.get('wd_lon')):
+        rec['usgs_wd_ft'] = o['usgs_wd_ft']
+    if o.get('usgs_census_ft') is not None:
+        rec['usgs_census_ft'] = o['usgs_census_ft']
+jobs = [j for j in jobs if out[j[0]].get(j[1]) is None]
+jobs.sort(key=lambda j: j[1] != 'usgs_wd_ft')   # readings at the Wikidata point first
+
+# USGS readings: the 3DEP image service answers 20 points per request; points it misses are read from the
+# Elevation Point Query Service one at a time. Both can be slow, so stop after USGS_MINUTES and save.
 SAMPLES = 'https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/getSamples'
+deadline = time.time() + 60 * float(os.environ.get('USGS_MINUTES', '40'))
 
 
 def batch_feet(pts):
     q = urllib.parse.urlencode({
         'geometry': json.dumps({'points': [[lo, la] for la, lo in pts], 'spatialReference': {'wkid': 4326}}),
         'geometryType': 'esriGeometryMultipoint', 'returnFirstValueOnly': 'true', 'f': 'json'})
-    d = fetch(SAMPLES + '?' + q, tries=3) or {}
+    d = fetch(SAMPLES + '?' + q, tries=2) or {}
     res = {}
     for smp in d.get('samples', []):
         try:
@@ -97,32 +113,22 @@ def batch_feet(pts):
     return res
 
 
-done = 0
-for i in range(0, len(jobs), 100):
-    chunk = jobs[i:i + 100]
-    got = batch_feet([(la, lo) for g, key, la, lo in chunk])
-    for k, (g, key, la, lo) in enumerate(chunk):
-        if k in got: out[g][key] = got[k]; done += 1
-    time.sleep(1)
-print(f'{done} of {len(jobs)} USGS readings from 3DEP in batches', flush=True)
-missing = [j for j in jobs if out[j[0]].get(j[1]) is None]
+got_n = epqs_n = 0
 with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-    for (g, key, la, lo), val in zip(missing, pool.map(lambda j: usgs(j[2], j[3]), missing)):
-        out[g][key] = val
-print(f'{len(missing)} read one at a time from EPQS', flush=True)
+    for i in range(0, len(jobs), 20):
+        if time.time() > deadline: break
+        chunk = jobs[i:i + 20]
+        got = batch_feet([(la, lo) for g, key, la, lo in chunk])
+        for k, (g, key, la, lo) in enumerate(chunk):
+            if k in got: out[g][key] = got[k]; got_n += 1
+        miss = [j for k, j in enumerate(chunk) if k not in got]
+        if miss and time.time() < deadline:
+            for (g, key, la, lo), val in zip(miss, pool.map(lambda j: usgs(j[2], j[3]), miss)):
+                if val is not None: out[g][key] = val; epqs_n += 1
+        print(f'  {min(i + 20, len(jobs))} of {len(jobs)} points tried', flush=True)
+print(f'USGS: {got_n} from 3DEP batches, {epqs_n} from EPQS; '
+      f'{sum(1 for g, key, la, lo in jobs if out[g].get(key) is None)} still missing', flush=True)
 
-# Keep earlier readings when a service failed this time (same place, same map point).
-_old_path = os.path.join(SRC, 'elev_check.json')
-old = json.load(open(_old_path)) if os.path.exists(_old_path) else {}
-for g, rec in out.items():
-    o = old.get(g) or {}
-    if 'wd_ft' not in rec and 'wd_ft' in o and not ents:
-        for k in ('qid', 'wd_amount', 'wd_unit', 'wd_ft', 'wd_lat', 'wd_lon'):
-            if k in o: rec.setdefault(k, o[k])
-    if rec.get('usgs_wd_ft') is None and o.get('usgs_wd_ft') is not None and (o.get('wd_lat'), o.get('wd_lon')) == (rec.get('wd_lat'), rec.get('wd_lon')):
-        rec['usgs_wd_ft'] = o['usgs_wd_ft']
-    if rec.get('usgs_census_ft') is None and o.get('usgs_census_ft') is not None:
-        rec['usgs_census_ft'] = o['usgs_census_ft']
 json.dump(out, open(os.path.join(SRC, 'elev_check.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False, sort_keys=True)
 print(f"{sum('wd_ft' in r for r in out.values())} Wikidata elevations with units; "
       f"{sum(bool(r.get('usgs_wd_ft')) for r in out.values())} USGS at Wikidata points; "
