@@ -8,7 +8,7 @@ Writes build/sources/elev_check.json, keyed by Census GEOID; assemble.py picks t
 
 Runs in GitHub Actions (Wikimedia and USGS block most cloud sandboxes). Run: python3 build/fetch_elev.py
 """
-import json, os, time, urllib.parse, urllib.request
+import concurrent.futures, json, os, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'sources')
@@ -35,7 +35,7 @@ def best(claims):
 
 def usgs(lat, lon):
     d = fetch('https://epqs.nationalmap.gov/v1/json?' + urllib.parse.urlencode(
-        {'x': lon, 'y': lat, 'units': 'Feet', 'wkid': 4326, 'includeDate': 'false'}), tries=5)
+        {'x': lon, 'y': lat, 'units': 'Feet', 'wkid': 4326, 'includeDate': 'false'}), tries=3)
     try:
         v = float((d or {}).get('value'))
         return round(v) if v > -1000 else None
@@ -56,7 +56,7 @@ for i in range(0, len(ids), 50):
     time.sleep(1)
 print(f'{len(ents)} Wikidata items', flush=True)
 
-out = {}
+out, jobs = {}, []
 for p in raw['places']:
     g = p['GEOID']; rec = {'name': p['NAME']}
     q = qid_of.get(g)
@@ -73,10 +73,14 @@ for p in raw['places']:
         if c:
             v = c['mainsnak']['datavalue']['value']
             rec['wd_lat'], rec['wd_lon'] = v['latitude'], v['longitude']
-            rec['usgs_wd_ft'] = usgs(v['latitude'], v['longitude'])
-    rec['usgs_census_ft'] = usgs(float(p['INTPTLAT']), float(p['INTPTLONG']))
+            jobs.append((g, 'usgs_wd_ft', v['latitude'], v['longitude']))
+    jobs.append((g, 'usgs_census_ft', float(p['INTPTLAT']), float(p['INTPTLONG'])))
     out[g] = rec
-    time.sleep(0.2)
+
+# USGS readings, a few at a time (one by one takes well over an hour for a big state).
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+    for (g, key, la, lo), val in zip(jobs, pool.map(lambda j: usgs(j[2], j[3]), jobs)):
+        out[g][key] = val
 
 # Keep earlier readings when a service failed this time (same place, same map point).
 _old_path = os.path.join(SRC, 'elev_check.json')
