@@ -49,6 +49,7 @@ jobs:
         run: python3 build/fetch_sources.py
       - name: Check elevations (Wikidata with units, USGS ground elevation)
         continue-on-error: true
+        timeout-minutes: 75
         env: { BOT_UA: "TennesseeInformationBot/1.0 (https://tennesseeinformation.com; site build script)" }
         run: python3 build/fetch_elev.py
       - name: Assemble data and build the site
