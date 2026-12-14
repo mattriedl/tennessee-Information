@@ -77,10 +77,39 @@ for p in raw['places']:
     jobs.append((g, 'usgs_census_ft', float(p['INTPTLAT']), float(p['INTPTLONG'])))
     out[g] = rec
 
-# USGS readings, a few at a time (one by one takes well over an hour for a big state).
+# USGS readings. The 3DEP image service answers up to 100 points per request; any point it misses is read
+# from the Elevation Point Query Service one at a time (slow: several seconds each).
+SAMPLES = 'https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/getSamples'
+
+
+def batch_feet(pts):
+    q = urllib.parse.urlencode({
+        'geometry': json.dumps({'points': [[lo, la] for la, lo in pts], 'spatialReference': {'wkid': 4326}}),
+        'geometryType': 'esriGeometryMultipoint', 'returnFirstValueOnly': 'true', 'f': 'json'})
+    d = fetch(SAMPLES + '?' + q, tries=3) or {}
+    res = {}
+    for smp in d.get('samples', []):
+        try:
+            v = float(smp['value'])
+            if v > -1000: res[int(smp['locationId'])] = round(v / 0.3048)   # 3DEP values are metres
+        except (KeyError, TypeError, ValueError):
+            pass
+    return res
+
+
+done = 0
+for i in range(0, len(jobs), 100):
+    chunk = jobs[i:i + 100]
+    got = batch_feet([(la, lo) for g, key, la, lo in chunk])
+    for k, (g, key, la, lo) in enumerate(chunk):
+        if k in got: out[g][key] = got[k]; done += 1
+    time.sleep(1)
+print(f'{done} of {len(jobs)} USGS readings from 3DEP in batches', flush=True)
+missing = [j for j in jobs if out[j[0]].get(j[1]) is None]
 with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-    for (g, key, la, lo), val in zip(jobs, pool.map(lambda j: usgs(j[2], j[3]), jobs)):
+    for (g, key, la, lo), val in zip(missing, pool.map(lambda j: usgs(j[2], j[3]), missing)):
         out[g][key] = val
+print(f'{len(missing)} read one at a time from EPQS', flush=True)
 
 # Keep earlier readings when a service failed this time (same place, same map point).
 _old_path = os.path.join(SRC, 'elev_check.json')
