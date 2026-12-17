@@ -12,6 +12,7 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 | 2026-12-12 | does-it-snow-in-tennessee | does it snow in tennessee | 4,400 / 0 (snow in tennessee 3,600 / 0; does it snow in nashville 2,400 / 6; does it snow in memphis 720 / 2) |
 | 2026-12-12 | gatlinburg-in-winter | gatlinburg in winter | 1,300 / 0 (things to do in gatlinburg in winter 590 / 0; things to do in gatlinburg in december 720 / 0) |
 | 2026-12-15 | skiing-in-tennessee | skiing in tennessee | 4,400 / 4 (queued article; secondaries: ski resorts in tennessee, ober mountain, snow tubing in tennessee, places to snow ski in tennessee, ober mountain lift tickets) |
+| 2026-12-17 | things-to-do-in-chattanooga | things to do in chattanooga | 49,500 / 0 (secondaries: things to do in chattanooga tn, free 1,600 / 0, fun 4,400 / 3, downtown 1,300 / 8, for adults 1,000 / 0, with kids, lookout mountain) |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
@@ -31,7 +32,6 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 | Tennessee lakes | best lakes in tennessee | 880 / 0 | tennessee lakes 6,600 / 0. TVA and Corps lakes: Norris, Dale Hollow, Watts Bar, Douglas, Kentucky Lake, Center Hill, Percy Priest, Reelfoot; table of size, best for, marinas. Publish April-May |
 | Best hikes in the Smoky Mountains | best hikes in the smoky mountains | 3,600 / 0 | hiking in tennessee 1,900 / 10. Distances and elevation gain from NPS; parking tag requirement; publish March-April or September |
 | Best state parks in Tennessee | best state parks in tennessee | 590 / 1 | tennessee state parks 12,100 / 10; fall creek falls 74,000 / 9. All 57 parks free entry (verify), cabins, camping; publish April-May |
-| Things to do in Chattanooga | things to do in chattanooga | 49,500 / 0 | KD 0 at high volume; check overlap with /cities/chattanooga/ and choose an angle that page doesn't cover (free, with kids, rainy day) |
 | Things to do in Knoxville | things to do in knoxville | 33,100 / 2 | Same caution as Chattanooga |
 | Nashville hot chicken | hot chicken nashville | 60,500 / 31 | Mostly navigational; history from sourced reporting, a map of the originals; KD high, try a long tail |
 | Memphis BBQ | best bbq in memphis | 9,900 / 20 | memphis bbq 12,100 / 16. Memphis in May World Championship; no unsourced "best" rankings, describe styles and long-running spots |
