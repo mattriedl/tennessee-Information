@@ -118,7 +118,7 @@ def home(c):
              '<a class="hm-card" href="/tennessee/"><h3>Tennessee facts</h3><p>Statehood, the Grand Divisions, geography, population, state symbols, time zones and area codes.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/counties/"><h3>Tennessee counties</h3><p>A clickable map of all {counties} counties with county seats, population, towns and school districts.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/cities/"><h3>Every Tennessee city and town</h3><p>All {places} places A to Z, each with population, schools, utilities, weather and nearby towns.</p><span class="hm-go">Open the guide &rarr;</span></a>'
-             '<a class="hm-card" href="/tennessee-zip-codes/"><h3>ZIP codes and area codes</h3><p>Every Tennessee ZIP code matched to its town, plus the seven area codes from 901 to 423.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
+             '<a class="hm-card" href="/tennessee-zip-codes/"><h3>ZIP codes and area codes</h3><p>Every Tennessee ZIP code matched to its town, plus the eight area codes from 901 to 729.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
     fq = [('What is the capital of Tennessee?', 'Nashville is the capital of Tennessee and its largest city. Knoxville was the first capital, and Nashville became the permanent capital in 1843.', None),
           ('How many counties and cities are in Tennessee?',
            f'Tennessee has {counties} counties and {inc_n} incorporated cities and towns. This site also covers {cdps} census-designated places, for {places} places in all, grouped into {nreg} regions.',
@@ -169,10 +169,10 @@ def tennessee(c):
             ('Population estimate (2024)', n(c['STATE_EST2024'])), ('Total area', f'{n(STATE_AREA_SQMI)} sq mi'),
             ('Counties', '<a href="/counties/">95</a>'), ('Grand Divisions', 'East, Middle and West Tennessee'),
             ('Nickname', 'The Volunteer State'), ('Motto', 'Agriculture and Commerce'),
-            ('Highest point', 'Clingmans Dome, 6,643 ft'), ('Lowest point', 'Mississippi River in Shelby County, 178 ft'),
+            ('Highest point', 'Kuwohi (formerly Clingmans Dome), 6,643 ft'), ('Lowest point', 'Mississippi River in Shelby County, 178 ft'),
             ('Bordering states', 'Kentucky, Virginia, North Carolina, Georgia, Alabama, Mississippi, Arkansas and Missouri'),
             ('Time zones', 'Eastern Time in 30 East Tennessee counties; Central Time in the other 65'),
-            ('Area codes', '<a href="/tennessee-area-codes/">423, 615, 629, 731, 865, 901, 931</a>')]
+            ('Area codes', '<a href="/tennessee-area-codes/">423, 615, 629, 729, 731, 865, 901, 931</a>')]
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
     sym = [('State bird', 'Northern mockingbird'), ('State cultivated flower', 'Iris'), ('State wildflower', 'Passion flower'), ('State tree', 'Tulip poplar'),
            ('State wild animal', 'Raccoon'), ('State horse', 'Tennessee Walking Horse'), ('State insects', 'Firefly and ladybug'),
@@ -198,7 +198,7 @@ def tennessee(c):
             + f'<h2 id="facts">Quick facts</h2><div class="facts" style="grid-template-columns:1fr"><table>{facts}</table></div>'
             + f'<h2 id="people">People</h2><p>Nashville&rsquo;s Davidson County and Memphis&rsquo;s Shelby County are the two most populous counties, together holding about {shelby + dav:.0f}% of residents, and the suburbs around Nashville have been among the fastest-growing places in the country. '
             + 'Knoxville, Chattanooga, Clarksville and Murfreesboro each have more than 150,000 people. See the <a href="/cities/">full list of cities and towns</a>.</p>'
-            + '<h2 id="land">Land</h2><p>Great Smoky Mountains National Park, shared with North Carolina, protects the highest peaks in the state, including Clingmans Dome. The Cumberland Plateau, west of the Tennessee Valley, is known for gorges and waterfalls such as Fall Creek Falls. '
+            + '<h2 id="land">Land</h2><p>Great Smoky Mountains National Park, shared with North Carolina, protects the highest peaks in the state, including Kuwohi, formerly Clingmans Dome. The Cumberland Plateau, west of the Tennessee Valley, is known for gorges and waterfalls such as Fall Creek Falls. '
             + 'The Tennessee River flows south through East Tennessee into Alabama, then turns north and crosses the state again on its way to the Ohio River, and Reelfoot Lake in the northwest corner was formed by the New Madrid earthquakes of 1811 and 1812.</p>'
             + f'<h2 id="symbols">State symbols</h2><div class="facts" style="grid-template-columns:1fr"><table>{symt}</table></div>'
             + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2024 estimates', 'https://www.census.gov/'),
@@ -265,7 +265,7 @@ def moving(c):
 def visiting(c):
     a = c['a_ext']; L = c['L']
     spots = [
-        ('Great Smoky Mountains National Park', 'https://www.nps.gov/grsm/', 'gatlinburg', 'Gatlinburg', 'The most visited national park in the country: Cades Cove, Newfound Gap, Clingmans Dome and more than 800 miles of trails. Entry is free, but a parking tag is needed to park for more than 15 minutes.'),
+        ('Great Smoky Mountains National Park', 'https://www.nps.gov/grsm/', 'gatlinburg', 'Gatlinburg', 'The most visited national park in the country: Cades Cove, Newfound Gap, Kuwohi (formerly Clingmans Dome) and more than 800 miles of trails. Entry is free, but a parking tag is needed to park for more than 15 minutes.'),
         ('Dollywood', 'https://www.dollywood.com/', 'pigeon-forge', 'Pigeon Forge', 'Dolly Parton\'s theme park in the Smoky Mountain foothills, with roller coasters, music and Appalachian crafts.'),
         ('Nashville\'s music venues', 'https://www.opry.com/', 'nashville', 'Nashville', 'The Grand Ole Opry, the Ryman Auditorium, the Country Music Hall of Fame and the honky-tonks of Lower Broadway.'),
         ('Memphis: Graceland and Beale Street', 'https://www.graceland.com/', 'memphis', 'Memphis', 'Elvis Presley\'s home, the National Civil Rights Museum, Sun Studio, Beale Street blues and Memphis-style barbecue.'),

@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'public')
 sys.path.insert(0, HERE)
-from content import (REGIONS, REGION_OF, EASTERN, TN_AREA_CODES, TVA_LPC, ELECTRIC_PLACE, GAS_PLACE, TRANSIT_PLACE, DISTRICT_NAME,  # noqa: E402
+from content import (REGIONS, REGION_OF, EASTERN, TN_AREA_CODES, COUNTY_AREA_CODE, OVERLAY, PLACE_EXTRA_AREA_CODES, TVA_LPC, ELECTRIC_PLACE, GAS_PLACE, TRANSIT_PLACE, DISTRICT_NAME,  # noqa: E402
                      L, STATE_LINKS, CUSTOM, TICKER_FACTS)
 import pages  # noqa: E402  hand-written long-form pages (home, moving, visiting, Tennessee facts)
 import local_guide  # noqa: E402
@@ -359,18 +359,20 @@ def zips_for(p):
     return z.get('zips', []), [county_tz(p['county'])]
 
 
-def area_codes(p):
-    """Tennessee area codes for a place, from the phone exchanges of its ZIP codes; 615 and 629 always go together."""
-    codes = {c for c in ZIPS.get(p['geoid'], {}).get('area_codes', []) if c in TN_AREA_CODES}
-    if '615' in codes or '629' in codes: codes |= {'615', '629'}
+def _with_overlays(base):
+    codes = set(base)
+    for b in base:
+        if b in OVERLAY: codes.add(OVERLAY[b])
     return sorted(codes)
+
+
+def area_codes(p):
+    """Area codes for a place: its county's code (and overlay), plus any extra code where the place crosses a boundary."""
+    return _with_overlays({COUNTY_AREA_CODE[p['county']], *PLACE_EXTRA_AREA_CODES.get(p['name'], ())})
 
 
 def county_area_codes(county):
-    codes = set()
-    for p in PLACES:
-        if p['county'] == county: codes |= set(area_codes(p))
-    return sorted(codes)
+    return _with_overlays({COUNTY_AREA_CODE[county]})
 
 
 def electric(p): return ELECTRIC_PLACE.get(p['name']) or [TVA_LPC]
@@ -518,10 +520,11 @@ def place_faq(p, near):
         fq.append((f'What is the ZIP code for {nm}, Tennessee?', a, None))
     ac = area_codes(p)
     if ac:
-        if set(ac) >= {'615', '629'}:
-            a = f"{nm} uses area codes {' and '.join(ac)}. Area codes 615 and 629 overlay each other, so local calls need all ten digits."
+        ov = [f'{b} and {o}' for b, o in OVERLAY.items() if b in ac]
+        if ov:
+            a = f"{nm} uses area codes {and_list(ac)}. " + ('Area codes ' + ', and '.join(ov) + (' overlay each other' if len(ov) == 1 else ' are overlay pairs') + ', so local calls need all ten digits.')
         else:
-            a = f"{nm} uses area code{'s' if len(ac) > 1 else ''} {' and '.join(ac)}."
+            a = f"{nm} uses area code{'s' if len(ac) > 1 else ''} {and_list(ac)}."
         fq.append((f'What area code does {nm} use?', a, None))
     tz = TZ_NAME[tzs[0]]
     fq.append((f'What time zone is {nm} in?', f"{nm} is on {tz}. " + (
@@ -564,7 +567,7 @@ def place_page(p):
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
     if p.get('elev_ft'): rows.append(('Elevation', f"{n(p['elev_ft'])} ft"))
     if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
-    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', ' and '.join(ac) + ' (<a href="/tennessee-area-codes/">Tennessee area codes</a>)'))
+    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', and_list(ac) + ' (<a href="/tennessee-area-codes/">Tennessee area codes</a>)'))
     rows.append(('Time zone', TZ_NAME[tzs[0]]))
     if p.get('website'): rows.append(('Official website', a_ext(p['website'], e(host(p['website'])))))
     if TRANSIT_PLACE.get(nm): rows.append(('Public transit', a_ext(TRANSIT_PLACE[nm][1], e(TRANSIT_PLACE[nm][0]))))
@@ -674,7 +677,7 @@ def county_page(k):
              ('Density', f"{k['pop2020'] / k['land_sqmi']:,.1f} people per sq mi"),
              ('Cities, towns and communities', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
              ('School district' if len(ds) == 1 else 'School districts', ', '.join(district_link(lid) for lid in ds) or 'n/a'), ('Time zone', tz)]
-    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', ' and '.join(ac)))
+    if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', and_list(ac)))
     if k.get('website'): rows.append(('Official website', a_ext(k['website'], e(host(k['website'])))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
     lst = ''.join(f'<li>{plink(p)}<span>{"town" if p["kind"] == "town" else "city" if p["type"] == "city" else "community (CDP)"}, pop. {n(p["pop2020"])}</span></li>' for p in members)
@@ -840,24 +843,25 @@ AREA_CODES = [
     ('629', 'An overlay on the same area as 615, added in 2015. New numbers in the Nashville area can get either code.'),
     ('931', 'The rest of Middle Tennessee around the Nashville area: Clarksville, Columbia, Cookeville, Tullahoma and Crossville.'),
     ('865', 'Knoxville and the surrounding counties, including Oak Ridge, Maryville and the Sevier County resort towns.'),
-    ('423', 'Chattanooga and southeast Tennessee, the Tri-Cities of Johnson City, Kingsport and Bristol, and the northeast corner.'),
+    ('423', 'Chattanooga and southeast Tennessee, the Tri-Cities of Johnson City, Kingsport and Bristol, and the northeast corner. Area code 729 overlays it, so local calls need ten digits.'),
+    ('729', 'An overlay on the same area as 423. Ten-digit dialing began on August 5, 2025, and new numbers could get 729 from September 5, 2025.'),
 ]
 
 
 def area_code_page():
     def biggest(code, k=8):
         return ', '.join(plink(p) for p in [p for p in RANKED if code in area_codes(p)][:k])
-    fq = [('What are the area codes in Tennessee?', 'Tennessee has seven: 901 (Memphis), 731 (West Tennessee), 615 and 629 (Nashville area), 931 (surrounding Middle Tennessee), 865 (Knoxville) and 423 (Chattanooga and the Tri-Cities).', None),
+    fq = [('What are the area codes in Tennessee?', 'Tennessee has eight: 901 (Memphis), 731 (West Tennessee), 615 and 629 (Nashville area), 931 (surrounding Middle Tennessee), 865 (Knoxville), and 423 and 729 (Chattanooga and the Tri-Cities).', None),
           ('Do I need to dial 10 digits in Nashville?', 'Yes. Because 615 and 629 share the same area, local calls there need the area code plus the seven-digit number.', None),
           ('What area code is Memphis?', 'Memphis and most of Shelby County use 901.', None),
-          ('What area code is Knoxville?', 'Knoxville uses 865. Chattanooga, Johnson City, Kingsport and Bristol use 423.', None)]
+          ('What area code is Knoxville?', 'Knoxville uses 865. Chattanooga, Johnson City, Kingsport and Bristol use 423, and newer numbers there can be 729.', None)]
     faq_html, faq_ld = faq_block(fq, 'Tennessee area code questions')
     crumbs = [('Home', '/'), ('Area codes', '/tennessee-area-codes/')]
     secs = ''.join(f'<h2>{c}</h2><p>{e(t)} Largest places: {biggest(c)}.</p>' for c, t in AREA_CODES)
-    return (head('Tennessee Area Codes: Map and Cities for All 7 Codes', fit_desc('Tennessee area codes explained: 901 Memphis, 731 West Tennessee, 615 and 629 Nashville, 931 Middle Tennessee, 865 Knoxville and 423 Chattanooga.', 'See which code each town uses.'),
+    return (head('Tennessee Area Codes: Map and Cities for All 8 Codes', fit_desc('Tennessee area codes explained: 901 Memphis, 731 West Tennessee, 615 and 629 Nashville, 931 Middle Tennessee, 865 Knoxville, 423 and 729 Chattanooga.', 'See which code each town uses.'),
                  '/tennessee-area-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
-            + hero('Tennessee area codes', 'Seven area codes, from 901 in Memphis to 423 in the Tri-Cities', '', 'area codes', crumbs)
-            + f'<main id="main" class="wrap narrow prose">{county_map(labels=False)}{secs}<p class="src">Area codes for each town come from the phone exchanges in its ZIP codes, so a town near a boundary can show more than one.</p>{faq_html}</main>'
+            + hero('Tennessee area codes', 'Eight area codes, from 901 in Memphis to 423 and 729 in the Tri-Cities', '', 'area codes', crumbs)
+            + f'<main id="main" class="wrap narrow prose">{county_map(labels=False)}{secs}<p class="src">Area codes for each town follow its county, using the area code boundaries published by NANPA and the Tennessee Public Utility Commission. A few phone exchanges near a boundary cross county lines.</p>{faq_html}</main>'
             + footer())
 
 

@@ -105,7 +105,22 @@ EASTERN = {'Anderson', 'Blount', 'Bradley', 'Campbell', 'Carter', 'Claiborne', '
            'Polk', 'Rhea', 'Roane', 'Scott', 'Sevier', 'Sullivan', 'Unicoi', 'Union', 'Washington'}
 
 # Area codes that belong to Tennessee (the ZIP data also lists Kentucky, Georgia and other codes near the borders).
-TN_AREA_CODES = ('423', '615', '629', '731', '865', '901', '931')
+TN_AREA_CODES = ('423', '615', '629', '729', '731', '865', '901', '931')
+# Base area code by county, from the area code boundaries in the NANPA planning letters and the
+# Tennessee Public Utility Commission's area code notices. 629 overlays 615, and 729 overlays 423
+# (new 729 numbers assigned from September 5, 2025), so those pairs always go together.
+_AC = {
+    '901': 'Shelby Tipton Fayette',
+    '731': 'Lake Obion Weakley Henry Dyer Gibson Carroll Benton Lauderdale Crockett Haywood Madison Henderson Decatur Chester Hardeman McNairy Hardin',
+    '615': 'Davidson Williamson Rutherford Wilson Sumner Robertson Cheatham Dickson Trousdale Smith Macon DeKalb Cannon',
+    '931': 'Montgomery Stewart Houston Humphreys Hickman Perry Lewis Wayne Lawrence Giles Maury Marshall Bedford Lincoln Moore Franklin Coffee Warren Grundy Van_Buren White Putnam Jackson Clay Overton Pickett Fentress Cumberland',
+    '865': 'Knox Blount Sevier Loudon Roane Anderson Union Grainger Jefferson',
+    '423': 'Hamilton Marion Sequatchie Bledsoe Rhea Meigs Bradley Polk McMinn Monroe Morgan Scott Campbell Claiborne Hancock Hawkins Hamblen Cocke Greene Washington Sullivan Carter Unicoi Johnson',
+}
+OVERLAY = {'615': '629', '423': '729'}
+COUNTY_AREA_CODE = {c.replace('_', ' '): code for code, cs in _AC.items() for c in cs.split()}
+# Places that straddle an area code boundary (the Williamson County side of Spring Hill uses 615 and 629).
+PLACE_EXTRA_AREA_CODES = {'Spring Hill': ('615',)}
 
 # ---------------------------------------------------------------- utilities (confirm by address)
 # Almost all of Tennessee buys power from TVA through a local power company (a city utility or a cooperative).
@@ -220,7 +235,7 @@ TICKER_FACTS = [
     'Tennessee became the 16th state on June 1, 1796 🎉',
     'Tennessee is the Volunteer State, a name earned by its volunteer soldiers in the War of 1812 🎖',
     'Tennessee borders eight states, tied with Missouri for the most 🗺',
-    'Clingmans Dome, at 6,643 feet, is the highest point in Tennessee 🏔',
+    'Kuwohi, formerly Clingmans Dome, is the highest point in Tennessee at 6,643 feet 🏔',
     'Great Smoky Mountains National Park is the most visited national park in the United States 🌲',
     'Tennessee has 95 counties 🏛',
     'Knoxville was Tennessee\'s first capital; Nashville became the permanent capital in 1843 🏛',
