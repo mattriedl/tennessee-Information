@@ -13,11 +13,12 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 | 2026-12-12 | gatlinburg-in-winter | gatlinburg in winter | 1,300 / 0 (things to do in gatlinburg in winter 590 / 0; things to do in gatlinburg in december 720 / 0) |
 | 2026-12-15 | skiing-in-tennessee | skiing in tennessee | 4,400 / 4 (queued article; secondaries: ski resorts in tennessee, ober mountain, snow tubing in tennessee, places to snow ski in tennessee, ober mountain lift tickets) |
 | 2026-12-17 | things-to-do-in-chattanooga | things to do in chattanooga | 49,500 / 0 (secondaries: things to do in chattanooga tn, free 1,600 / 0, fun 4,400 / 3, downtown 1,300 / 8, for adults 1,000 / 0, with kids, lookout mountain) |
+| 2026-12-19 | best-places-to-live-in-tennessee | best places to live in tennessee | 8,100 / 3 (queued article, data refreshed; is tennessee a good place to live 2,900 / 5; best places to retire in tennessee 1,900 / 0; cheapest places to live in tennessee 1,600 / 0; safest places 720 / 0; for families 590 / 0; near nashville 260 / 0; richest cities 210 / 0; east tennessee 210 / 0; small towns to live 170 / 0). Census ACS 2021-2025 due January 2027: refresh the table then |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
 |---|---|---|---|---|
-| 03 | best-places-to-live-in-tennessee | best places to live in tennessee | 8,100 / 4 | 15-town Census table with growth, income, home value and commute; home-value-to-income ratio; sourced TN taxes; how to check a town in TBI CrimeInsight |
+| | (empty: research a new topic from the backlog) | | | |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
 | Topic | Primary keyword | Volume / KD | Long tails and notes |
@@ -42,6 +43,8 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 | Trout fishing in Tennessee | trout fishing tennessee | 720 / 2 | TWRA stocking, tailwaters (Clinch, Caney Fork, South Holston), license rules |
 | Best time to visit Tennessee | best time to visit tennessee | 1,000 / 1 | tennessee weather by month 210 / 18; tennessee road trip 480 / 0 |
 | Synchronous fireflies | synchronous fireflies | 3,600 / 17 | synchronous fireflies elkmont 40 / 0. Publish late March-April when NPS announces the lottery; also other TN viewing sites |
+| Best suburbs of Nashville | best suburbs of nashville | 720 / 0 | best places to live near nashville 260 / 0 (covered briefly in best-places-to-live). Needs its own angle: commute routes, WeGo Star, county tax rates, prices by suburb |
+| Pros and cons of living in Tennessee | pros and cons of living in tennessee | 720 / 0 | moving to tennessee pros and cons 70 / 0. Check overlap with Moving to Tennessee and best-places-to-live first |
 
 ## Seasonal plan for next fall (publish late October to mid November)
 | Topic | Primary keyword | Volume / KD | Long tails |
