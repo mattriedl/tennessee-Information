@@ -119,8 +119,9 @@ _AC = {
 }
 OVERLAY = {'615': '629', '423': '729'}
 COUNTY_AREA_CODE = {c.replace('_', ' '): code for code, cs in _AC.items() for c in cs.split()}
-# Places that straddle an area code boundary (the Williamson County side of Spring Hill uses 615 and 629).
-PLACE_EXTRA_AREA_CODES = {'Spring Hill': ('615',)}
+# Places that straddle an area code boundary: Spring Hill's main county is Williamson (615 and 629), and its
+# Maury County side keeps 931.
+PLACE_EXTRA_AREA_CODES = {'Spring Hill': ('931',)}
 
 # ---------------------------------------------------------------- utilities (confirm by address)
 # Almost all of Tennessee buys power from TVA through a local power company (a city utility or a cooperative).

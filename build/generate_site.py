@@ -46,6 +46,19 @@ SCHOOLS = D('schools.json')
 DISTRICTS = D('districts.json')
 GEO = D('tennessee_counties_geo.json')['counties']
 COUNTY = {k['name']: k for k in COUNTIES}
+# Places that cross a county line (2020 Census, summary level 155). A place's main county is the part with the
+# most residents; 'counties' lists every county where it has residents, main county first; 'parts' maps each
+# county to the place's 2020 population there.
+PARTS = D('place_county_parts.json')['places']
+for _p in PLACES:
+    _parts = PARTS.get(_p['geoid'])
+    if _parts:
+        _p['county'] = _parts[0][0]
+        _p['counties'] = [c for c, pop, _ in _parts if pop > 0] or [_parts[0][0]]
+        _p['parts'] = {c: pop for c, pop, _ in _parts}
+    else:
+        _p['counties'] = [_p['county']]
+        _p['parts'] = {_p['county']: _p['pop2020']}
 # Official websites that Wikidata lists but that no longer answer (404, dead domain or server errors in the
 # outbound link check); rerun `python3 build/check_site.py --external` on Actions and update this list.
 _DEAD = set(D('dead_websites.json')) if os.path.exists(os.path.join(HERE, 'data', 'dead_websites.json')) else set()
@@ -506,8 +519,13 @@ def place_faq(p, near):
     if nm in CONSOLIDATED:
         a = f"{nm} has a consolidated metropolitan government with {county_label(cty)}, in the {reg} region, so the city and county are run as one."
     else:
-        a = f"{nm} is in {county_label(cty)}, in the {reg} region."
-        if p['type'] == 'cdp': a += f" It is not incorporated, so {county_label(cty)} provides local government services."
+        other = p['counties'][1:]
+        if other:
+            a = (f"{nm} is mostly in {county_label(cty)}, in the {reg} region, and also extends into "
+                 f"{county_label(other[0]) if len(other) == 1 else and_list(other) + ' counties'}. At the 2020 Census, {n(p['parts'][cty])} of its residents lived in {county_label(cty)}.")
+        else:
+            a = f"{nm} is in {county_label(cty)}, in the {reg} region."
+        if p['type'] == 'cdp': a += f" It is not incorporated, so {county_label(cty) if not other else 'each county'} provides local government services."
         seat = COUNTY[cty]['seat']
         if seat and seat != nm: a += f" The county seat is {seat}."
         elif seat == nm: a += f" {nm} is the county seat."
@@ -560,7 +578,7 @@ def place_page(p):
     near = sorted(((miles(p, o), o) for o in PLACES if o is not p), key=lambda t: t[0])[:8]
     pop = n(p['pop2020'])
     ac = area_codes(p)
-    rows = [('County', county_link(cty)), ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
+    rows = [('County' if len(p['counties']) == 1 else 'Counties', ', '.join(county_link(c) for c in p['counties'])), ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
     if p.get('est2024'): rows.append(('Population estimate (2024)', n(p['est2024'])))
     if p.get('pop2010') and p['type'] == 'city': rows.append(('Population (2010 Census)', f"{n(p['pop2010'])} ({e(p['change'])} by 2020)"))
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
@@ -665,8 +683,8 @@ def toc_html(items):
 def county_page(k):
     nm = k['name']; lab = county_label(nm); reg = REGION_OF[nm]
     path = f'/counties/{slug(nm)}/'
-    members = sorted([p for p in PLACES if p['county'] == nm], key=lambda x: -x['pop2020'])
-    in_places = sum(p['pop2020'] for p in members if p['type'] == 'city')
+    members = sorted([p for p in PLACES if nm in p['counties']], key=lambda x: -x['parts'][nm])
+    in_places = sum(p['parts'][nm] for p in members if p['type'] == 'city')
     ds = county_districts(nm)
     sp = seat_place(k)
     ac = county_area_codes(nm)
@@ -680,7 +698,8 @@ def county_page(k):
     if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', and_list(ac)))
     if k.get('website'): rows.append(('Official website', a_ext(k['website'], e(host(k['website'])))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
-    lst = ''.join(f'<li>{plink(p)}<span>{"town" if p["kind"] == "town" else "city" if p["type"] == "city" else "community (CDP)"}, pop. {n(p["pop2020"])}</span></li>' for p in members)
+    lst = ''.join(f'<li>{plink(p)}<span>{"town" if p["kind"] == "town" else "city" if p["type"] == "city" else "community (CDP)"}, pop. {n(p["pop2020"])}'
+                  + (f' ({n(p["parts"][nm])} in this county)' if len(p['counties']) > 1 else '') + '</span></li>' for p in members)
     rank = sorted(COUNTIES, key=lambda c: -c['pop2020']).index(k) + 1
     area_rank = sorted(COUNTIES, key=lambda c: -c['land_sqmi']).index(k) + 1
     fq = [(f'What is the population of {lab}, Tennessee?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, the {ordinal(rank)} most of Tennessee's 95 counties."
