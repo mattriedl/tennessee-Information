@@ -69,19 +69,60 @@ for _x in list(PLACES) + list(COUNTIES):
 # '' removes a link where the directory lists no working site.
 PLACE_WEBSITE_FIX = {
     'huntland': 'https://www.huntlandtn.gov/', 'lafayette': 'http://www.lafayette-tn.org', 'minor-hill': '',
-    'mosheim': 'https://www.mosheim.net/', 'south-pittsburg': 'https://www.southpittsburg-tn.org/', 'rockwood': 'http://www.cityofrockwood.com',
+    'mosheim': 'https://www.mosheim.net/', 'south-pittsburg': 'https://www.southpittsburg-tn.org/', 'rockwood': 'https://cityofrockwoodtn.gov/',
     'cleveland': 'https://www.clevelandtn.gov/', 'ripley': 'https://cityofripleytn.com/', 'baneberry': 'https://cityofbaneberry.com/',
     'adams': 'https://adamstennessee.net/', 'new-johnsonville': '', 'tiptonville': '', 'white-house': 'https://www.whitehousetn.gov/',
     'atoka': 'https://www.atokatn.gov', 'smithville': 'http://www.smithvillecityhall.com', 'philadelphia': '',
-    'grand-junction': 'https://www.grandjunctiontn.org', 'pigeon-forge': 'https://www.cityofpigeonforge.com/', 'oneida': 'http://www.oneidatn.gov',
+    'grand-junction': 'https://www.grandjunctiontn.org', 'pigeon-forge': 'https://www.cityofpigeonforgetn.gov/', 'oneida': 'http://www.oneidatn.gov',
     'east-ridge': 'http://www.eastridgetn.gov', 'lynnville': 'https://historiclynnville.com/', 'dunlap': 'http://www.cityofdunlap.com',
 }
 COUNTY_WEBSITE_FIX = {
     'Bradley': 'https://www.bradleycountytn.gov/', 'Hamblen': 'http://hamblencountytn.gov', 'Houston': '', 'Clay': 'https://www.claycountytngov.com/',
     'Lake': 'https://lakecountytn.gov/', 'McNairy': 'https://www.mcnairycountytn.org', 'Sumner': 'https://sumnercountytn.gov/',
-    'Grainger': 'https://www.graingercountytn.com/', 'Henry': 'http://www.henrycountytn.org', 'Anderson': 'http://www.andersoncountytn.gov/',
+    'Grainger': 'https://www.graingercountytn.com/', 'Henry': 'https://henrycountytn.gov/', 'Anderson': 'http://www.andersoncountytn.gov/',
     'Roane': 'http://www.roanecountytn.gov', 'Union': 'https://www.unioncountytn.gov/',
 }
+# Old addresses that now forward to the government's own new domain (December 2026 link check). Linking the new
+# address directly keeps the link working if the old domain lapses and is bought by someone else.
+WEBSITE_MOVED = {
+    'http://cityoflorettotn.com': 'https://cityoflorettotn.gov/',
+    'http://cockecounty.net': 'https://www.cockecountytn.gov/',
+    'http://coffeecountytn.org': 'https://www.coffeecountytn.gov/',
+    'http://hickmanco.com': 'https://hickmancountytn.gov/',
+    'http://lindentn.org/': 'https://www.townoflindentn.gov/',
+    'http://spartatn.com/': 'https://spartatn.gov/',
+    'http://townofburnstn.net/': 'https://www.burnstn.gov/',
+    'http://www.blounttn.org': 'https://www.blounttn.gov/',
+    'http://www.cityofbaxter.com/': 'https://www.baxtertn.gov/',
+    'http://www.cityofclarksville.com': 'https://www.clarksvilletn.gov/',
+    'http://www.cityofgoodlettsville.org/': 'https://www.goodlettsville.gov/',
+    'http://www.cityofmanchestertn.com/': 'https://www.cityofmanchestertn.gov/',
+    'http://www.cityofmtjuliet.org/': 'https://www.mtjuliet-tn.gov/',
+    'http://www.cookeville-tn.org': 'https://www.cookeville-tn.gov/',
+    'http://www.covingtontn.com/': 'https://www.covingtontn.gov/',
+    'http://www.gallatin-tn.gov/': 'https://www.gallatintn.gov/',
+    'http://www.greenfieldtn.com': 'https://www.greenfieldtn.org/',
+    'http://www.hendersontn.org/': 'https://www.hendersontn.gov/',
+    'http://www.humphreystn.com': 'https://www.humphreyscountytn.gov/',
+    'http://www.jacksoncotn.com': 'https://jacksoncountytn.gov/',
+    'http://www.jeffcitytn.com/': 'https://www.jeffersoncitytn.gov/',
+    'http://www.laketansipoa.com/': 'https://laketansi-poa.com/',
+    'http://www.oaklandtennessee.org/': 'https://www.oaklandtn.gov/',
+    'http://www.overtoncountytn.com': 'https://overtoncountytn.gov/',
+    'http://www.ridgeside.net': 'https://ridgesidetn.gov/',
+    'http://www.robertsoncountytn.org': 'https://www.robertsoncountytn.gov/',
+    'http://www.springfield-tn.org': 'https://springfieldtn.gov/',
+    'http://www.thompsons-station.com': 'https://www.thompsons-station.gov/',
+    'http://www.townofchapelhilltn.com/': 'https://www.townofchapelhilltn.gov/',
+    'http://www.townofwhitebluff.com': 'https://townofwhitebluff.gov/',
+    'http://www.wilsoncountytn.com': 'https://wilsoncountytn.gov/',
+    'https://gibsoncounty-tn.com/': 'https://gibsontn.org/',
+    'https://marshallcountytn.com/': 'https://marshallcountytn.gov/',
+    'https://mcgtn.org/': 'https://montgomerytn.gov/',
+    'https://www.sweetwatertn.net/': 'https://www.sweetwatertn.gov/',
+}
+for _x in list(PLACES) + list(COUNTIES):
+    if _x.get('website') in WEBSITE_MOVED: _x['website'] = WEBSITE_MOVED[_x['website']]
 for _x in PLACES:
     if _x['slug'] in PLACE_WEBSITE_FIX: _x['website'] = PLACE_WEBSITE_FIX[_x['slug']]
 for _x in COUNTIES:
@@ -481,12 +522,18 @@ def _regular(s):
 
 REG_SCHOOLS = [s for s in SCHOOLS if _regular(s)]
 CNTY_FIPS = {k['name']: k['geoid'] for k in COUNTIES}
+# Home county of each district: where most of its schools are (the NCES district county code is off for some, such as
+# Metro Nashville's).
+from collections import Counter as _C
+DIST_COUNTY = {lid: _C(s['county_code'] for s in REG_SCHOOLS if s['leaid'] == lid).most_common(1)[0][0]
+               for lid in {s['leaid'] for s in REG_SCHOOLS}}
 
 
 def county_district(county):
-    """The county-wide school system, matched by name ("X County") because some NCES county codes are off."""
+    """The county-wide school system, matched by name ("X County" or "X County Public Schools") because some NCES county codes are off."""
+    names = (f'{county} County', f'{county} County Schools', f'{county} County Public Schools')
     for lid, d in DISTRICTS.items():
-        if d['type'] == 1 and d['name'] == f'{county} County': return lid
+        if d['type'] == 1 and (d['name'] in names): return lid
     return None
 
 
@@ -498,15 +545,23 @@ def county_districts(county):
 
 
 def place_districts(p):
-    """Most likely district for a place: the one running most regular schools within 4 miles of its center,
-    then the county system as a second option when it differs."""
+    """Most likely district for a place: the one running most regular schools within 4 miles of its center, as long as
+    that district sits in one of the place's own counties (a district across a county line does not serve it), then
+    the county system as a second option when it differs."""
     from collections import Counter
-    near = Counter(s['leaid'] for s in REG_SCHOOLS if miles(p, {'lat': s['latitude'], 'lon': s['longitude']}) <= 4)
-    out = [near.most_common(1)[0][0]] if near else []
-    cd = county_district(p['county'])
-    if cd and cd not in out: out.append(cd)
+    own = {CNTY_FIPS[c] for c in p['counties']}
+    near = Counter(s['leaid'] for s in REG_SCHOOLS if miles(p, {'lat': s['latitude'], 'lon': s['longitude']}) <= 4
+                   and DIST_COUNTY.get(s['leaid']) in own)
+    main = [lid for lid, _ in near.most_common() if DIST_COUNTY.get(lid) == CNTY_FIPS[p['county']]]
+    out = [(main or [lid for lid, _ in near.most_common()])[0]] if near else []
+    county_systems = {county_district(c) for c in COUNTY}
+    # A city or special school district covers its whole area, so add only the main county's system after it;
+    # otherwise list the county system of each county the place reaches into.
+    for c in (p['counties'] if not out or out[0] in county_systems else [p['county']]):
+        cd = county_district(c)
+        if cd and cd not in out: out.append(cd)
     if not out: out = county_districts(p['county'])[:2]
-    return out
+    return out[:3]
 
 
 def county_label(c): return f'{c} County'
