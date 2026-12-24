@@ -129,7 +129,7 @@ TVA_LPC = ('your local TVA power company', 'https://www.tva.com/energy/our-power
 NES = ('Nashville Electric Service', 'https://www.nespower.com/')
 MLGW = ('Memphis Light, Gas and Water', 'https://www.mlgw.com/')
 MTE = ('Middle Tennessee Electric', 'https://www.mte.com/')
-SCES = ('Sevier County Electric System', 'https://www.scesonline.com/')
+SCES = ('Sevier County Electric System', 'https://sces.net/')
 ELECTRIC_PLACE = {
     'Nashville': [NES], 'Memphis': [MLGW], 'Bartlett': [MLGW], 'Germantown': [MLGW], 'Millington': [MLGW],
     'Knoxville': [('Knoxville Utilities Board (KUB)', 'https://www.kub.org/')],
@@ -349,7 +349,7 @@ CUSTOM = {
         'tagline': 'The largest of the Tri-Cities and home of East Tennessee State University',
         'employers': 'Ballad Health, East Tennessee State University, the James H. Quillen VA Medical Center, Johnson City Schools',
         'attractions': [
-            ('Gray Fossil Site and Museum', 'https://www.grayfossilsite.com/', 'An active dig with fossils of red pandas, rhinos and mastodons, just north of town'),
+            ('Gray Fossil Site and Museum', 'https://www.etsu.edu/gray-fossil-site-museum/', 'An active dig with fossils of red pandas, rhinos and mastodons, just north of town'),
             ('Tipton-Haynes State Historic Site', None, 'Historic buildings and a cave tied to the State of Franklin era'),
             ('Tweetsie Trail', None, 'A rail trail between Johnson City and Elizabethton'),
         ],

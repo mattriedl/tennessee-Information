@@ -64,6 +64,28 @@ for _p in PLACES:
 _DEAD = set(D('dead_websites.json')) if os.path.exists(os.path.join(HERE, 'data', 'dead_websites.json')) else set()
 for _x in list(PLACES) + list(COUNTIES):
     if _x.get('website') in _DEAD: _x['website'] = ''
+# Wikidata websites that now serve gambling, spam or a parked page, or that are not the government's own site,
+# replaced with the address in the UT MTAS city directory or CTAS county directory (December 2026 link check).
+# '' removes a link where the directory lists no working site.
+PLACE_WEBSITE_FIX = {
+    'huntland': 'https://www.huntlandtn.gov/', 'lafayette': 'http://www.lafayette-tn.org', 'minor-hill': '',
+    'mosheim': 'https://www.mosheim.net/', 'south-pittsburg': 'https://www.southpittsburg-tn.org/', 'rockwood': 'http://www.cityofrockwood.com',
+    'cleveland': 'https://www.clevelandtn.gov/', 'ripley': 'https://cityofripleytn.com/', 'baneberry': 'https://cityofbaneberry.com/',
+    'adams': 'https://adamstennessee.net/', 'new-johnsonville': '', 'tiptonville': '', 'white-house': 'https://www.whitehousetn.gov/',
+    'atoka': 'https://www.atokatn.gov', 'smithville': 'http://www.smithvillecityhall.com', 'philadelphia': '',
+    'grand-junction': 'https://www.grandjunctiontn.org', 'pigeon-forge': 'https://www.cityofpigeonforge.com/', 'oneida': 'http://www.oneidatn.gov',
+    'east-ridge': 'http://www.eastridgetn.gov', 'lynnville': 'https://historiclynnville.com/', 'dunlap': 'http://www.cityofdunlap.com',
+}
+COUNTY_WEBSITE_FIX = {
+    'Bradley': 'https://www.bradleycountytn.gov/', 'Hamblen': 'http://hamblencountytn.gov', 'Houston': '', 'Clay': 'https://www.claycountytngov.com/',
+    'Lake': 'https://lakecountytn.gov/', 'McNairy': 'https://www.mcnairycountytn.org', 'Sumner': 'https://sumnercountytn.gov/',
+    'Grainger': 'https://www.graingercountytn.com/', 'Henry': 'http://www.henrycountytn.org', 'Anderson': 'http://www.andersoncountytn.gov/',
+    'Roane': 'http://www.roanecountytn.gov', 'Union': 'https://www.unioncountytn.gov/',
+}
+for _x in PLACES:
+    if _x['slug'] in PLACE_WEBSITE_FIX: _x['website'] = PLACE_WEBSITE_FIX[_x['slug']]
+for _x in COUNTIES:
+    if _x['name'] in COUNTY_WEBSITE_FIX: _x['website'] = COUNTY_WEBSITE_FIX[_x['name']]
 STATE_POP2020 = 6910840      # 2020 Census, Tennessee (P1_001N)
 STATE_EST2024 = 7227750      # Census Bureau Vintage 2024 estimate
 
@@ -314,14 +336,24 @@ def faq_block(fq, title):
 GALLERY_CURATED = json.load(open(os.path.join(HERE, 'data', 'gallery_curated.json'), encoding='utf-8'))
 
 
+# Commons photos filed under a town that show another town, or have nothing to do with the place (fact check,
+# December 2026): Waynesboro's square on Collinwood, Norris's Museum of Appalachia on Maynardville, Crump's
+# city hall on Savannah, a TV screenshot, band and stock photos, and similar.
+PHOTO_SKIP = ('Outdoor education STEMs into great learning', 'Welcome to NashVegas', 'Waynesboro-courthouse-square-tn3',
+              '2025-3-11-middletennessee', 'Death Sundial', 'Founders Johnny Abbott', 'AIRMAN First Class', 'CCC-Tennessee-Tree-Planting',
+              'Monroe-kitchen-moa', 'Britcher 000028', 'Biennial report of the Department of Agriculture', '- panoramio - Epic Chill',
+              'Cobra Helicopter P9111079', 'Corps seeks public input', 'Nashville WX Dec.')
+
+
 def gallery(item, name, key=None):
     curated = GALLERY_CURATED.get(key or slug(name))
     if curated is not None:       # hand-picked, license-checked photos for the biggest places
         photos = curated
     else:
         photos = [p for p in item.get('photos') or [] if p.get('src')]
-        skip = ('map', 'locator', 'seal', 'flag', 'logo', 'sign', 'diagram', 'chart', 'grave', 'cemetery')
+        skip = ('map', 'locator', 'seal', 'flag', 'logo', 'sign', 'diagram', 'chart', 'grave', 'cemetery', 'unsplash')
         photos = [p for p in photos if not any(s in (p['file'] + ' ' + p.get('caption', '')).lower() for s in skip)]
+        photos = [p for p in photos if not p['file'].startswith(PHOTO_SKIP)]
         photos = [p for p in photos if p.get('w', 0) >= p.get('h', 0)]   # landscape only
         photos = photo_filter.pick(photos, name, lambda p: (p.get('file', ''), p.get('caption', '')), limit=6)
     if not photos: return ''
@@ -407,8 +439,14 @@ def pname(p): return p.get('label', p['name'])
 def plink(p): return f'<a href="/cities/{p["slug"]}/">{e(pname(p))}</a>'
 
 
+def is_virtual(s):
+    # NCES (Urban Institute coding): 1 full virtual, 2 primarily virtual, 3 regular school with supplemental virtual
+    # courses (Cookeville High, Shelbyville Central and 60-odd other high schools), 0 no virtual instruction.
+    return s.get('virtual') in (1, 2)
+
+
 def nearby_high_schools(p, k=4):
-    hs = [s for s in SCHOOLS if s['school_level'] == 3 and s.get('school_type') == 1 and not s.get('virtual') and s.get('latitude')
+    hs = [s for s in SCHOOLS if s['school_level'] == 3 and s.get('school_type') == 1 and not is_virtual(s) and s.get('latitude')
           and (s.get('enrollment') or 0) > 40 and DISTRICTS.get(s['leaid'], {}).get('type') == 1]
     ranked = sorted(((miles(p, {'lat': s['latitude'], 'lon': s['longitude']}), s) for s in hs), key=lambda t: t[0])
     return [(d, s) for d, s in ranked[:k] if d < 30]
@@ -426,6 +464,7 @@ def district_name(leaid):
     if leaid in DISTRICT_NAME: return DISTRICT_NAME[leaid]
     nm = DISTRICTS[leaid]['name']
     if nm.endswith('County'): return nm + ' Schools'
+    if nm.endswith(' City'): return nm + ' Schools'
     return nm if 'School' in nm else nm + ' City Schools'
 
 
@@ -436,7 +475,7 @@ def district_link(leaid): return a_ext(district_url(leaid), e(district_name(leai
 
 
 def _regular(s):
-    return (s.get('school_type') == 1 and not s.get('virtual') and s.get('charter') != 1 and s.get('latitude')
+    return (s.get('school_type') == 1 and not is_virtual(s) and s.get('charter') != 1 and s.get('latitude')
             and DISTRICTS.get(s['leaid'], {}).get('type') == 1)
 
 
@@ -546,7 +585,7 @@ def place_faq(p, near):
         fq.append((f'What area code does {nm} use?', a, None))
     tz = TZ_NAME[tzs[0]]
     fq.append((f'What time zone is {nm} in?', f"{nm} is on {tz}. " + (
-        'East Tennessee keeps Eastern Time, while Middle and West Tennessee and a few southeastern counties keep Central Time.' if tz == 'Eastern Time'
+        'Most of East Tennessee keeps Eastern Time, while Middle and West Tennessee and four East Tennessee counties (Bledsoe, Cumberland, Marion and Sequatchie) keep Central Time.' if tz == 'Eastern Time'
         else 'Middle and West Tennessee keep Central Time; most of East Tennessee is one hour ahead on Eastern Time.'), None))
     if nm not in HUBS:
         d, h = min((miles(p, x), x) for x in PLACES if x['name'] in HUBS)
@@ -587,7 +626,7 @@ def place_page(p):
     if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
     if ac: rows.append(('Area code' if len(ac) == 1 else 'Area codes', and_list(ac) + ' (<a href="/tennessee-area-codes/">Tennessee area codes</a>)'))
     rows.append(('Time zone', TZ_NAME[tzs[0]]))
-    if p.get('website'): rows.append(('Official website', a_ext(p['website'], e(host(p['website'])))))
+    if p.get('website'): rows.append(('Official website' if p['type'] == 'city' else 'Community website', a_ext(p['website'], e(host(p['website'])))))
     if TRANSIT_PLACE.get(nm): rows.append(('Public transit', a_ext(TRANSIT_PLACE[nm][1], e(TRANSIT_PLACE[nm][0]))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
 
@@ -615,7 +654,7 @@ def place_page(p):
         attractions = (f'<h2 id="things-to-do">Things to do in {e(nm)}</h2><ul class="list">' + ''.join(
             f'<li>{a_ext(u, e(t)) if u else "<strong>" + e(t) + "</strong>"}<span>{e(dsc)}</span></li>' for t, u, dsc in x['attractions']) + '</ul>')
     employers = x.get('employers')
-    water = (f'the City of {e(nm)}' if p['kind'] == 'city' else f'the Town of {e(nm)}' if p['kind'] == 'town' else 'a local utility district or nearby city')
+    water = (f'the City of {e(nm)} or a utility district' if p['kind'] == 'city' else f'the Town of {e(nm)} or a utility district' if p['kind'] == 'town' else 'a local utility district or nearby city')
     if nm in CONSOLIDATED: water = f'Metro {e(nm)}' if nm == 'Nashville' else f'the {e(nm)} metro government or a local utility district'
     moving = (f'<h2 id="moving">Moving to {e(nm)}</h2><div class="ledger">'
               f'<section><h3>Utilities</h3><ul><li>Electricity: {el_html} ({el_note})</li><li>Natural gas: {gas(p)}</li>'
@@ -640,7 +679,7 @@ def place_page(p):
     fq = fq + local_guide.faq(p['slug'])
     faq_html, faq_ld = faq_block(fq, f'{e(nm)}, Tennessee: common questions')
     local = []
-    if p.get('website'): local.append(a_ext(p['website'], f'{"Town" if p["kind"] == "town" else "City"} of {e(nm)} official website'))
+    if p.get('website'): local.append(a_ext(p['website'], f'{"Town" if p["kind"] == "town" else "City"} of {e(nm)} official website' if p['type'] == 'city' else f'{e(nm)} community website'))
     if COUNTY[cty].get('website') and nm not in CONSOLIDATED: local.append(a_ext(COUNTY[cty]['website'], f'{e(county_label(cty))} official website'))
     if p.get('wiki_url'): local.append(a_ext(p['wiki_url'], f'{e(nm)} on Wikipedia'))
     links = '<ul class="links">' + ''.join(f'<li>{x_}</li>' for x_ in local + [a_ext(u, t) for t, u in STATE_LINKS]) + '</ul>'

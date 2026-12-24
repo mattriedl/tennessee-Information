@@ -130,7 +130,7 @@ def home(c):
           ('Does Tennessee have a state income tax?',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax.',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax; see the <a href="/moving-to-tennessee/#costs">moving guide</a>.'),
-          ('What time zone is Tennessee in?', 'Tennessee has two. Most of East Tennessee, 30 counties including Knoxville, Chattanooga and the Tri-Cities, is on Eastern Time; Cumberland, Bledsoe and Marion counties in East Tennessee use Central Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
+          ('What time zone is Tennessee in?', 'Tennessee has two. Most of East Tennessee, 30 counties including Knoxville, Chattanooga and the Tri-Cities, is on Eastern Time; Bledsoe, Cumberland, Marion and Sequatchie counties in East Tennessee use Central Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Tennessee Quick Facts: Frequently Asked Questions')
     faq_html = faq_html.replace('<h2 id="faq">', '<h2 id="faq" class="st">')
     desc = c['fit_desc'](f'Free guide to Tennessee: all {places} cities and towns, {counties} counties and {nreg} regions, with population, ZIP codes, schools and weather, plus moving and travel guides.')
@@ -194,7 +194,7 @@ def tennessee(c):
             + '<p>Tennessee stretches about 440 miles from the crest of the Great Smoky Mountains to the Mississippi River but only about 120 miles from north to south. '
             + 'Its three Grand Divisions differ in land and history: mountain and valley country in the east, the rolling Nashville Basin and Highland Rim in the middle, and the flat, fertile Gulf Coastal Plain in the west.</p>'
             + '<p>The state helped shape American music, from the Bristol Sessions and the Grand Ole Opry to the blues of Beale Street and the early rock and roll recorded at Sun Studio in Memphis. '
-            + 'The Tennessee Valley Authority, created in 1933, built the dams and lakes that still supply the state&rsquo;s electricity.</p>'
+            + 'The Tennessee Valley Authority, created in 1933, built the dams and lakes along the Tennessee River and still supplies electricity to nearly all of the state through local power companies.</p>'
             + f'<h2 id="facts">Quick facts</h2><div class="facts" style="grid-template-columns:1fr"><table>{facts}</table></div>'
             + f'<h2 id="people">People</h2><p>Nashville&rsquo;s Davidson County and Memphis&rsquo;s Shelby County are the two most populous counties, together holding about {shelby + dav:.0f}% of residents, and the suburbs around Nashville have been among the fastest-growing places in the country. '
             + 'Knoxville, Chattanooga, Clarksville and Murfreesboro each have more than 150,000 people. See the <a href="/cities/">full list of cities and towns</a>.</p>'
