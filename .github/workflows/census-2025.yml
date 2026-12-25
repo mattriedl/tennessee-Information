@@ -1,0 +1,26 @@
+# One-off: download the Census Bureau Vintage 2025 city/town and county estimates for Tennessee to this branch.
+name: Census 2025 download
+on:
+  push:
+    branches: [census-2025]
+    paths: ['.github/workflows/census-2025.yml']
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p build/sources
+          curl -fsSL -A "TennesseeInformationBot/1.0 (https://tennesseeinformation.com; site build script)" \
+            -o build/sources/sub-est2025_47.csv \
+            https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_47.csv
+          head -3 build/sources/sub-est2025_47.csv; wc -l build/sources/sub-est2025_47.csv
+      - name: Commit
+        run: |
+          git config user.name "tennessee-information-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build/sources/sub-est2025_47.csv
+          git commit -m "Census Vintage 2025 sub-county estimates for Tennessee" && git push origin HEAD:census-2025
