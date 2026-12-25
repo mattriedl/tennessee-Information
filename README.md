@@ -18,7 +18,7 @@ Pure Python 3, no packages. The generated `public/` folder is committed.
 ## Data
 
 `.github/workflows/refresh-sources.yml` (run by hand from the Actions tab) fetches the Census Gazetteer,
-2020 Census counts, Vintage 2024 estimates, Wikidata facts and photos, ZIP code tables and NCES schools and
+2020 Census counts, Vintage 2025 estimates, Wikidata facts and photos, ZIP code tables and NCES schools and
 districts into `build/sources/` and `build/data/`, then commits them.
 
 ## Deploy

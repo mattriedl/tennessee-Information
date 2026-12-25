@@ -3,7 +3,7 @@
 
 Writes into build/sources/:
   census_raw.json  2020 Gazetteer places (land area, internal point), 2020 Census counts (P1_001N),
-                   2010 Census counts (P001001) and Vintage 2024 estimates, keyed by GEOID
+                   2010 Census counts (P001001) and Vintage 2025 estimates, keyed by GEOID
   county_gaz.json  2020 Gazetteer counties
   wd.json          Wikidata per GNIS ID: Wikipedia article, image, website, inception, elevation,
                    Commons category, county seat
@@ -79,11 +79,11 @@ if need(raw_path):
             elif r['SUMLEV'] == '040': pop10[ST] = [int(v), r['NAME']]
     except SystemExit:
         print('  2010 counts unavailable, continuing without them', flush=True)
-    sub = csv.DictReader(io.StringIO(get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv').decode('latin-1')))
+    sub = csv.DictReader(io.StringIO(get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_{ST}.csv').decode('latin-1')))
     for r in sub:
-        if r['SUMLEV'] == '162': est[ST + r['PLACE']] = [int(r['POPESTIMATE2024']), r['NAME']]
-        elif r['SUMLEV'] == '050': est[ST + r['COUNTY']] = [int(r['POPESTIMATE2024']), r['NAME']]
-        elif r['SUMLEV'] == '040': est[ST] = [int(r['POPESTIMATE2024']), r['NAME']]
+        if r['SUMLEV'] == '162': est[ST + r['PLACE']] = [int(r['POPESTIMATE2025']), r['NAME']]
+        elif r['SUMLEV'] == '050': est[ST + r['COUNTY']] = [int(r['POPESTIMATE2025']), r['NAME']]
+        elif r['SUMLEV'] == '040': est[ST] = [int(r['POPESTIMATE2025']), r['NAME']]
     json.dump({'pop20': pop20, 'pop10': pop10, 'est': est, 'places': places}, open(raw_path, 'w'), indent=0)
     print(f'census: {len(places)} places, {len(counties)} counties, {len(est)} estimates', flush=True)
 raw = json.load(open(raw_path))

@@ -5,7 +5,7 @@ Combines the raw downloads in build/sources/ (Census, Wikidata, Wikipedia, Commo
 into build/data/places.json and build/data/counties.json, which the site generator reads.
 
 Raw sources (re-download with build/fetch_census.py and build/fetch_sources.py):
-  census_raw.json   2020 Census redistricting counts (P1), 2010 Census counts, Vintage 2024 estimates,
+  census_raw.json   2020 Census redistricting counts (P1), 2010 Census counts, Vintage 2025 estimates,
                     2020 Gazetteer place list (land area, internal point)
   county_gaz.json   2020 Gazetteer counties
   wd.json           Wikidata per GNIS ID: Wikipedia article, image, official website, elevation, seat
@@ -124,7 +124,7 @@ for p in raw['places']:
     places.append({
         'name': name, 'geoid': g, 'type': 'city' if p['LSAD'] in CITY_LSAD else 'cdp',
         'kind': 'town' if p['LSAD'] == '43' else ('city' if p['LSAD'] in CITY_LSAD else 'cdp'),
-        'county': county_of(lon, lat), 'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2024': est,
+        'county': county_of(lon, lat), 'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2025': est,
         'land_sqmi': float(p['ALAND_SQMI']), 'water_sqmi': float(p['AWATER_SQMI'] or 0), 'lat': lat, 'lon': lon,
         'elev_ft': pick_elev(g),
         'website': '' if any(d in item.get('website', '') for d in DROP_SITE) else WEBSITE_FIX.get(name, item.get('website', '')), 'wiki_url': art or '',
@@ -148,7 +148,7 @@ for r in cgaz:
     w, art = wiki_for(item)
     img, imgfile = commons_main(item)
     counties.append({
-        'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2024': raw['est'].get(g, [None])[0],
+        'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2025': raw['est'].get(g, [None])[0],
         'land_sqmi': float(r['ALAND_SQMI']), 'lat': float(r['INTPTLAT']), 'lon': float(r['INTPTLONG']),
         'seat': item.get('seatLabel', ''), 'website': item.get('website', ''),
         'wiki_url': art or '', 'summary': w.get('extract') or w.get('summary') or '', 'image': img, 'image_file': imgfile,

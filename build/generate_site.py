@@ -128,7 +128,7 @@ for _x in PLACES:
 for _x in COUNTIES:
     if _x['name'] in COUNTY_WEBSITE_FIX: _x['website'] = COUNTY_WEBSITE_FIX[_x['name']]
 STATE_POP2020 = 6910840      # 2020 Census, Tennessee (P1_001N)
-STATE_EST2024 = 7227750      # Census Bureau Vintage 2024 estimate
+STATE_EST2025 = 7315076      # Census Bureau Vintage 2025 estimate
 
 
 # ================================================================ helpers
@@ -202,13 +202,13 @@ def place_story(p, cty):
         out.append(f'{e(nm)} lies {where}{elev}.')
     elif p.get('elev_ft'):
         out.append(f'{e(nm)} sits at an elevation of about {n(round(p["elev_ft"], -1))} feet.')
-    a, b, c = p.get('pop2010'), p.get('pop2020'), p.get('est2024')
+    a, b, c = p.get('pop2010'), p.get('pop2020'), p.get('est2025')
     if a and b and a >= 50:
         ch = (b - a) / a * 100
         verb = 'grew' if ch >= 3 else 'fell' if ch <= -3 else 'held roughly steady'
         trend = (f'Its population {verb} from {n(a)} in 2010 to {n(b)} in 2020' + (f' ({ch:+.0f}%)' if verb != 'held roughly steady' else ''))
         if c and b >= 1000:
-            trend += f', and the Census Bureau estimated {n(c)} residents in 2024'
+            trend += f', and the Census Bureau estimated {n(c)} residents in 2025'
         out.append(trend + '.')
     if p['land_sqmi'] > 0 and b and b >= 2000:
         dens = b / p['land_sqmi']
@@ -602,7 +602,7 @@ def place_faq(p, near):
     a = f"{nm} had {pop} residents at the 2020 U.S. Census"
     if p.get('pop2010') and p['type'] == 'city': a += f" ({'up' if p['pop2020'] >= p['pop2010'] else 'down'} from {n(p['pop2010'])} in 2010)"
     a += '.'
-    if p.get('est2024'): a += f" The Census Bureau estimated {n(p['est2024'])} residents in mid-2024."
+    if p.get('est2025'): a += f" The Census Bureau estimated {n(p['est2025'])} residents in mid-2025."
     fq.append((f'What is the population of {nm}, Tennessee?', a, None))
     rk = RANK[p['geoid']]
     a = f"{nm} covers about {p['land_sqmi']:,.1f} square miles of land"
@@ -673,7 +673,7 @@ def place_page(p):
     pop = n(p['pop2020'])
     ac = area_codes(p)
     rows = [('County' if len(p['counties']) == 1 else 'Counties', ', '.join(county_link(c) for c in p['counties'])), ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
-    if p.get('est2024'): rows.append(('Population estimate (2024)', n(p['est2024'])))
+    if p.get('est2025'): rows.append(('Population estimate (2025)', n(p['est2025'])))
     if p.get('pop2010') and p['type'] == 'city': rows.append(('Population (2010 Census)', f"{n(p['pop2010'])} ({e(p['change'])} by 2020)"))
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
@@ -784,7 +784,7 @@ def county_page(k):
     ac = county_area_codes(nm)
     tz = TZ_NAME[county_tz(nm)]
     rows = [('Region', region_link(reg)), ('County seat', plink(sp) if sp else (e(k['seat']) or 'n/a')), ('Population (2020 Census)', n(k['pop2020']))]
-    if k.get('est2024'): rows.append(('Population estimate (2024)', n(k['est2024'])))
+    if k.get('est2025'): rows.append(('Population estimate (2025)', n(k['est2025'])))
     rows += [('Share of Tennessee', f"{k['pop2020'] / STATE_POP2020 * 100:.1f}%"), ('Land area', f"{n(k['land_sqmi'])} sq mi"),
              ('Density', f"{k['pop2020'] / k['land_sqmi']:,.1f} people per sq mi"),
              ('Cities, towns and communities', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
@@ -797,7 +797,7 @@ def county_page(k):
     rank = sorted(COUNTIES, key=lambda c: -c['pop2020']).index(k) + 1
     area_rank = sorted(COUNTIES, key=lambda c: -c['land_sqmi']).index(k) + 1
     fq = [(f'What is the population of {lab}, Tennessee?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, the {ordinal(rank)} most of Tennessee's 95 counties."
-           + (f" The 2024 estimate is {n(k['est2024'])}." if k.get('est2024') else ''), None),
+           + (f" The 2025 estimate is {n(k['est2025'])}." if k.get('est2025') else ''), None),
           (f'What is the county seat of {lab}?', f"The county seat is {k['seat']}." if k.get('seat') else 'See the county website.', None),
           (f'How big is {lab}?', f"{lab} covers about {n(k['land_sqmi'])} square miles of land, the {ordinal(area_rank)} largest of Tennessee's 95 counties.", None),
           (f'What cities and towns are in {lab}?', ((f"{lab} includes {', '.join(pname(p) for p in members[:8])} and {len(members) - 8} other communities.") if len(members) > 8 else f"{lab} includes {and_list(pname(p) for p in members)}.") if members else 'No incorporated cities or census-designated places are listed.', None),
@@ -985,7 +985,7 @@ def simple_page(path, title, desc, h1, sub, body, typ='WebPage'):
 
 
 ABOUT = f'''<p>Tennessee Information is an independent guide to the State of Tennessee. It has a page for every incorporated city and town and every census-designated place in the state, each of the 95 counties, and nine regions, plus guides for people moving to or visiting Tennessee.</p>
-<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2024 estimates). School and district data comes from the National Center for Education Statistics. Tax, license and voting rules link to the Tennessee state agencies that publish them. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
+<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2025 estimates). School and district data comes from the National Center for Education Statistics. Tax, license and voting rules link to the Tennessee state agencies that publish them. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
 <h2>What we are not</h2><p>We are not part of, or endorsed by, the State of Tennessee or any city or county government. For official business, follow the government links on each page.</p>
 <h2>Corrections</h2><p>If something is out of date or wrong, <a href="/contact/">tell us</a> and we will fix it.</p>'''
 CONTACT = f'''<p>Questions, corrections and suggestions about any Tennessee city, county or guide are welcome.</p>
@@ -1061,7 +1061,7 @@ def main():
     def put(path, html_):
         write(path, html_); urls.append(path)
         hashes[path] = hashlib.sha256(html_.encode('utf-8')).hexdigest()
-    ctx = dict(PLACES=PLACES, COUNTIES=COUNTIES, COUNTY=COUNTY, RANKED=RANKED, REGIONS=REGIONS, REGION_OF=REGION_OF, STATE_POP2020=STATE_POP2020, STATE_EST2024=STATE_EST2024,
+    ctx = dict(PLACES=PLACES, COUNTIES=COUNTIES, COUNTY=COUNTY, RANKED=RANKED, REGIONS=REGIONS, REGION_OF=REGION_OF, STATE_POP2020=STATE_POP2020, STATE_EST2025=STATE_EST2025,
                head=head, header=header, footer=footer, hero=hero, crumbs_ld=crumbs_ld, faq_block=faq_block, toc_html=toc_html, county_map=county_map,
                fit_desc=fit_desc, e=e, n=n, slug=slug, plink=plink, pname=pname, a_ext=a_ext, county_label=county_label, L=L, CUSTOM=CUSTOM, ridges=ridges,
                BASE_URL=BASE_URL, ARTS=ARTS, county_paths=county_paths, EASTERN=EASTERN, blog_block=lambda arts, title, k=4: blog.block(arts, title, e, k))

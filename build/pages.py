@@ -111,7 +111,7 @@ def home(c):
               '<div><b>Nashville</b><span>Capital</span></div>'
               '<div><b>$0</b><span>State tax on wages</span></div></div>'
               '<p>Tennessee runs about 440 miles from the Appalachian Mountains to the Mississippi River and is divided into three Grand Divisions: East, Middle and West Tennessee. '
-              f'Nashville and Memphis are the largest cities, and the Census Bureau estimated {n(c["STATE_EST2024"])} residents in mid-2024. More in <a href="/tennessee/">Tennessee facts</a>.</p>')
+              f'Nashville and Memphis are the largest cities, and the Census Bureau estimated {n(c["STATE_EST2025"])} residents in mid-2025. More in <a href="/tennessee/">Tennessee facts</a>.</p>')
     paths = ('<h2 class="st">Explore by Topic</h2><div class="hm-cards">'
              '<a class="hm-card" href="/moving-to-tennessee/"><h3>Moving to Tennessee</h3><p>No tax on wages, the 30-day license deadline, sales tax, utilities, schools and how to choose a town.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              '<a class="hm-card" href="/visit-tennessee/"><h3>Visiting Tennessee</h3><p>Great Smoky Mountains National Park, Music City, Memphis blues and barbecue, Chattanooga and the waterfalls of the Cumberland Plateau.</p><span class="hm-go">Open the guide &rarr;</span></a>'
@@ -124,7 +124,7 @@ def home(c):
            f'Tennessee has {counties} counties and {inc_n} incorporated cities and towns. This site also covers {cdps} census-designated places, for {places} places in all, grouped into {nreg} regions.',
            f'Tennessee has {counties} counties and {inc_n} incorporated cities and towns. This site also covers {cdps} census-designated places, for {places} places in all, grouped into <a href="/regions/">{nreg} regions</a>.'),
           ('What is the population of Tennessee?',
-           f'Tennessee had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(c["STATE_EST2024"])} in mid-2024.', None),
+           f'Tennessee had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(c["STATE_EST2025"])} in mid-2025.', None),
           ('What are the largest cities in Tennessee?',
            'By 2020 Census population, the largest cities are ' + ', '.join(f'{p["name"]} ({n(p["pop2020"])})' for p in inc[:4]) + f' and {inc[4]["name"]} ({n(inc[4]["pop2020"])}).', None),
           ('Does Tennessee have a state income tax?',
@@ -166,7 +166,7 @@ def tennessee(c):
     e, n = c['e'], c['n']
     rows = [('Statehood', 'June 1, 1796 (16th state)'), ('Capital', '<a href="/cities/nashville/">Nashville</a>'),
             ('Largest city', '<a href="/cities/nashville/">Nashville</a>, then <a href="/cities/memphis/">Memphis</a>'), ('Population (2020 Census)', n(c['STATE_POP2020'])),
-            ('Population estimate (2024)', n(c['STATE_EST2024'])), ('Total area', f'{n(STATE_AREA_SQMI)} sq mi'),
+            ('Population estimate (2025)', n(c['STATE_EST2025'])), ('Total area', f'{n(STATE_AREA_SQMI)} sq mi'),
             ('Counties', '<a href="/counties/">95</a>'), ('Grand Divisions', 'East, Middle and West Tennessee'),
             ('Nickname', 'The Volunteer State'), ('Motto', 'Agriculture and Commerce'),
             ('Highest point', 'Kuwohi (formerly Clingmans Dome), 6,643 ft'), ('Lowest point', 'Mississippi River in Shelby County, 178 ft'),
@@ -183,7 +183,7 @@ def tennessee(c):
     dav = cty['Davidson']['pop2020'] / c['STATE_POP2020'] * 100
     fq = [('When did Tennessee become a state?', 'Tennessee was admitted to the Union on June 1, 1796, as the 16th state. Tennesseans celebrate June 1 as Statehood Day.', None),
           ('What is the capital of Tennessee?', 'Nashville is the capital and the largest city. Knoxville served as the first capital, and the capital moved several times before Nashville became permanent in 1843.', None),
-          ('How many people live in Tennessee?', f'Tennessee had {n(c["STATE_POP2020"])} residents at the 2020 Census, and the Census Bureau estimated {n(c["STATE_EST2024"])} in mid-2024. Shelby County holds about {shelby:.0f}% of residents and Davidson County about {dav:.0f}%.', None),
+          ('How many people live in Tennessee?', f'Tennessee had {n(c["STATE_POP2020"])} residents at the 2020 Census, and the Census Bureau estimated {n(c["STATE_EST2025"])} in mid-2025. Shelby County holds about {shelby:.0f}% of residents and Davidson County about {dav:.0f}%.', None),
           ('What are the Grand Divisions of Tennessee?', 'Tennessee law divides the state into three Grand Divisions: East, Middle and West Tennessee. The three stars on the state flag stand for them, and the state constitution requires the Tennessee Supreme Court to include justices from each one.', None),
           ('Why is Tennessee called the Volunteer State?', 'The name comes from the large numbers of Tennesseans who volunteered to fight in the War of 1812, especially at the Battle of New Orleans under Andrew Jackson.', None),
           ('What time zone is Tennessee in?', 'East Tennessee, including Knoxville, Chattanooga and the Tri-Cities, keeps Eastern Time. Middle and West Tennessee, including Nashville and Memphis, keep Central Time.', None)]
@@ -201,7 +201,7 @@ def tennessee(c):
             + '<h2 id="land">Land</h2><p>Great Smoky Mountains National Park, shared with North Carolina, protects the highest peaks in the state, including Kuwohi, formerly Clingmans Dome. The Cumberland Plateau, west of the Tennessee Valley, is known for gorges and waterfalls such as Fall Creek Falls. '
             + 'The Tennessee River flows south through East Tennessee into Alabama, then turns north and crosses the state again on its way to the Ohio River, and Reelfoot Lake in the northwest corner was formed by the New Madrid earthquakes of 1811 and 1812.</p>'
             + f'<h2 id="symbols">State symbols</h2><div class="facts" style="grid-template-columns:1fr"><table>{symt}</table></div>'
-            + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2024 estimates', 'https://www.census.gov/'),
+            + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2025 estimates', 'https://www.census.gov/'),
                                   ('Tennessee Secretary of State: Tennessee Blue Book', 'https://sos.tn.gov/blue-book'),
                                   ('National Park Service: Great Smoky Mountains', 'https://www.nps.gov/grsm/'),
                                   ('Tennessee Valley Authority', 'https://www.tva.com/')]) + '</div>')
