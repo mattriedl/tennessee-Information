@@ -314,6 +314,14 @@ def ticker(seed=''):
             f'{spans}{dup}</div></div>')
 
 
+# Pages for very small places are mostly the shared template, so they stay on the site for visitors but are kept out of
+# Google (noindex, follow) and out of the sitemap. A place counts as small when both its 2020 Census count and its latest
+# Census estimate are under SMALL_PLACE_POP. Raise or lower the line here; the sitemap and the page tag follow it.
+SMALL_PLACE_POP = 500
+def is_small_place(p):
+    return max(p.get('pop2020') or 0, p.get('est2025') or 0) < SMALL_PLACE_POP
+
+
 def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=False):
     url = BASE_URL + path
     _PAGE['path'] = path
@@ -322,7 +330,7 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
     img = image or f'{BASE_URL}/assets/og-image.png'
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">'
-            + ('<meta name="robots" content="noindex">' if noindex else '') +
+            + ('<meta name="robots" content="noindex, follow">' if noindex else '') +
             f'<link rel="canonical" href="{url}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">'
             f'<meta name="theme-color" content="#2a1d16">'
             f'<meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="en_US"><meta property="og:type" content="{og_type}">'
@@ -757,7 +765,7 @@ def place_page(p):
     toc = [('About', 'about'), ('Quick facts', 'facts'), ('Weather', 'weather')] + ([('Photos', 'photos')] if gal else []) \
         + local_guide.toc(p['slug'], nm) \
         + ([('Things to do', 'things-to-do')] if attractions else []) + [('Moving', 'moving'), ('Nearby', 'nearby'), ('FAQ', 'faq')]
-    return (head(title, desc, path, 'article', p.get('image'), (ld_city, crumbs_ld(crumbs), faq_ld))
+    return (head(title, desc, path, 'article', p.get('image'), (ld_city, crumbs_ld(crumbs), faq_ld), noindex=is_small_place(p))
             + header('/cities/') + hero(f'{e(nm)}, Tennessee', e(tagline), pills, p['slug'], crumbs)
             + '<main id="main" class="wrap page">' + toc_html(toc)
             + f'<div class="body"><h2 id="about">About {e(nm)}</h2><div class="prose">{about}</div>'
@@ -1058,8 +1066,10 @@ def main():
     open(os.path.join(OUT, 'assets', 'site.css'), 'w').write(CSS)
     urls = []
     hashes = {}
+    hidden = set()   # pages tagged noindex: built and kept in lastmod.json, but left out of the sitemap
     def put(path, html_):
         write(path, html_); urls.append(path)
+        if 'content="noindex' in html_[:3000]: hidden.add(path)
         hashes[path] = hashlib.sha256(html_.encode('utf-8')).hexdigest()
     ctx = dict(PLACES=PLACES, COUNTIES=COUNTIES, COUNTY=COUNTY, RANKED=RANKED, REGIONS=REGIONS, REGION_OF=REGION_OF, STATE_POP2020=STATE_POP2020, STATE_EST2025=STATE_EST2025,
                head=head, header=header, footer=footer, hero=hero, crumbs_ld=crumbs_ld, faq_block=faq_block, toc_html=toc_html, county_map=county_map,
@@ -1096,7 +1106,7 @@ def main():
         new_state[u] = old if old and old[0] == hashes[u] else [hashes[u], TODAY]
     json.dump(new_state, open(state_path, 'w', encoding='utf-8'), indent=0, sort_keys=True)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
-        f'  <url><loc>{BASE_URL}{u}</loc><lastmod>{new_state[u][1]}</lastmod></url>\n' for u in urls) + '</urlset>\n'
+        f'  <url><loc>{BASE_URL}{u}</loc><lastmod>{new_state[u][1]}</lastmod></url>\n' for u in urls if u not in hidden) + '</urlset>\n'
     write('/sitemap.xml', sm)
     write('/robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n')
     write('/.htaccess', HTACCESS)
@@ -1105,6 +1115,7 @@ def main():
     write(f'/{INDEXNOW_KEY}.txt', INDEXNOW_KEY)
     for extra_key in INDEXNOW_KEYS_EXTRA:
         write(f'/{extra_key}.txt', extra_key)
+    print(f'Left {len(hidden)} small-place pages out of the sitemap (noindex).')
     print(f'Built {len(urls)} pages into public/ ({len(PLACES)} cities and towns, {len(COUNTIES)} counties, {len(REGIONS)} regions).')
 
 
