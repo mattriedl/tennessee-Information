@@ -28,6 +28,9 @@ before writing (WRITING-GUIDE.md section 1). Publish seasonal topics 2-6 weeks b
 | | (empty: research a new topic from the backlog) | | | |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
+
+Keep the blog distinct from the sister sites (Missouri shares the same generator and launched the same week). Google pushed most of this site down in search on Dec 24, 2026, and most of the first 13 posts mirror a Missouri topic (snow, skiing, cost of living, best places to live, small towns, New Year's Eve, neighborhoods, things to do, tornado season). Prefer topics only Tennessee has (Smoky Mountains, TVA lakes, waterfalls, Appalachian music and crafts, Civil War battlefields, hot chicken and Memphis barbecue). Before writing a topic that also appears on missouriinformation.com/blog/, give it a Tennessee-only angle and a different outline.
+
 | Topic | Primary keyword | Volume / KD | Long tails and notes |
 |---|---|---|---|
 | New Year's Eve in Gatlinburg | new year's eve in gatlinburg | 590 / 0 | Ball drop and fireworks at Space Needle on the Parkway (verify). Only if Nashville NYE is already done and there's time before Dec 26 |
