@@ -118,7 +118,8 @@ def home(c):
              '<a class="hm-card" href="/tennessee/"><h3>Tennessee facts</h3><p>Statehood, the Grand Divisions, geography, population, state symbols, time zones and area codes.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/counties/"><h3>Tennessee counties</h3><p>A clickable map of all {counties} counties with county seats, population, towns and school districts.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/cities/"><h3>Every Tennessee city and town</h3><p>All {places} places A to Z, each with population, schools, utilities, weather and nearby towns.</p><span class="hm-go">Open the guide &rarr;</span></a>'
-             '<a class="hm-card" href="/tennessee-zip-codes/"><h3>ZIP codes and area codes</h3><p>Every Tennessee ZIP code matched to its town, plus the eight area codes from 901 to 729.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
+             '<a class="hm-card" href="/tennessee-zip-codes/"><h3>ZIP codes and area codes</h3><p>Every Tennessee ZIP code matched to its town, plus the eight area codes from 901 to 729.</p><span class="hm-go">Open the guide &rarr;</span></a>'
+             '<a class="hm-card" href="/lakes/"><h3>Tennessee lake levels</h3><p>Daily levels for Douglas, Norris, Cherokee, Kentucky and more lakes, next to TVA&rsquo;s own guide.</p><span class="hm-go">See lake levels &rarr;</span></a></div>')
     fq = [('What is the capital of Tennessee?', 'Nashville is the capital of Tennessee and its largest city. Knoxville was the first capital, and Nashville became the permanent capital in 1843.', None),
           ('How many counties and cities are in Tennessee?',
            f'Tennessee has {counties} counties and {inc_n} incorporated cities and towns. This site also covers {cdps} census-designated places, for {places} places in all, grouped into {nreg} regions.',

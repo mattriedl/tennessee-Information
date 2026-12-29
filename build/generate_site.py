@@ -795,6 +795,7 @@ def place_page(p):
             + f'<h2 id="facts">Quick facts</h2><div class="facts"><table>{facts}</table>{locator_map(p["lat"], p["lon"], nm, cty)}</div>'
             + weather(nm, p['lat'], p['lon'], tzs[0]) + gal + local_guide.render(p['slug'], e(nm), h2_class='lg') + attractions + moving
             + (f'<h2 id="guides">{e(nm)} in our guides</h2>' + blog.cards(CITY_POSTS[p['slug']][:4], e) if CITY_POSTS.get(p['slug']) else '')
+            + lake_links(p['slug'])
             + f'<h2 id="nearby">Towns near {e(nm)}</h2><ul class="near">{near_html}</ul>'
             + faq_html + f'<h2 id="links">Official links</h2>{links}</div></main>'
             + footer(' Population: U.S. Census Bureau. Schools: NCES Common Core of Data.'))
@@ -1074,6 +1075,12 @@ HEADERS = '''/*
 '''
 
 
+def lake_links(s):
+    """'Lake levels nearby' block for towns next to a lake with its own page (lakes_content.py)."""
+    import lakes, lakes_site
+    return lakes.town_block(s, lakes_site)
+
+
 # ================================================================ build
 def write(rel, content):
     p = os.path.join(OUT, rel.lstrip('/'))
@@ -1105,6 +1112,8 @@ def main():
     if ARTS:
         put('/blog/', blog.index_page(ARTS, ctx))
         for a in ARTS: put(f'/blog/{a["slug"]}/', blog.article_page(a, ARTS, ctx))
+    import lakes, lakes_site   # lake level pages; python3 build/lakes.py refreshes them daily
+    for path, html_ in lakes.pages(lakes_site): put(path, html_)
     put('/regions/', regions_index())
     for r in REGIONS: put(f'/regions/{REGIONS[r]["slug"]}/', region_page(r))
     put('/counties/', counties_index())

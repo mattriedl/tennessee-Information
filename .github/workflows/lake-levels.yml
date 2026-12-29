@@ -1,0 +1,42 @@
+# Reads the latest official lake levels every day, rewrites only the /lakes/ pages and commits to main, which deploys the site.
+# If something else was pushed meanwhile, it starts over from the new main.
+name: Update lake levels
+
+on:
+  push:
+    branches: [main]
+    paths: ['build/lakes.py', '.github/workflows/lake-levels.yml']
+  schedule:
+    - cron: '43 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lake-levels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Fetch levels, rewrite the lake pages and commit
+        run: |
+          git config user.name "tennessee-information-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch origin main && git reset --hard origin/main
+            python3 build/lakes.py
+            python3 build/check_site.py | tail -1 | grep -qx OK
+            git add public/lakes build/data/lakes.json build/data/lastmod.json public/sitemap.xml
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git commit -m "Update lake levels"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 20
+          done
+          exit 1

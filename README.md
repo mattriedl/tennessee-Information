@@ -37,3 +37,10 @@ Tag Manager GTM-WS7ZHVF8 (which loads GA4 G-690ELZFD9B) is set by `GTM_ID` and `
 Evergreen wording (no years in titles, H1s or descriptions), titles under 70 characters, descriptions of
 150 to 160 characters, a table of contents, FAQ and internal links on every guide page, sourced figures, and
 Wikimedia Commons photos with credits.
+
+
+## Lake levels
+
+`/lakes/` and each lake's page are made by `build/lakes.py` (engine), `lakes_content.py` (the text, sources and list of lakes) and `lakes_site.py` (this site's look).
+The **Update lake levels** GitHub Action runs `python3 build/lakes.py` every day: it reads the official levels, rewrites only the lake pages and updates their sitemap dates.
+The full site build writes them too. Don't put live levels on other pages, or their sitemap date would change every day.
