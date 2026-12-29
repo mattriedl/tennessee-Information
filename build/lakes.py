@@ -107,7 +107,7 @@ def fetch(days=12):
         except Exception as ex: return j, None, str(ex)[:200]
     with ThreadPoolExecutor(4) as ex: got = list(ex.map(one, jobs))
     for (kind, key, src), res, err in got:
-        if err or not (res[0] or res[1]): print('SKIPPED', key, err or 'no readings'); continue
+        if err or not (res[0] or res[1]): print(f'::warning::SKIPPED {key}: {err or "no readings"}'); continue   # shows as a warning on the GitHub run
         by, last = res[0], res[1]
         if kind == 'other': data['other'][key] = summary(by, last); print(key, data['other'][key]); continue
         L = data['main'][key]; start = date.fromisoformat(L['start']); daily = L['daily']; prev = next((x for x in reversed(daily) if x is not None), None)
