@@ -345,7 +345,7 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
             '<a class="skip" href="#main">Skip to content</a>')
 
 
-NAV = [('Moving', '/moving-to-tennessee/'), ('Visiting', '/visit-tennessee/'), ('Regions', '/regions/'),
+NAV = [('Moving', '/moving-to-tennessee/'), ('Visiting', '/visit-tennessee/'), ('Lakes', '/lakes/'), ('Regions', '/regions/'),
        ('Counties', '/counties/'), ('Cities &amp; towns', '/cities/')] + ([('Blog', '/blog/')] if ARTS else [])
 
 

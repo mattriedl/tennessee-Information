@@ -286,11 +286,12 @@ def visiting(c):
           ('How far apart are Memphis, Nashville and the Smokies?', 'Interstate 40 links all three. Memphis to Nashville is roughly a three-hour drive, and Nashville to Knoxville, the gateway to the Smokies, is about three hours more.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Visiting Tennessee: common questions')
     crumbs = [('Home', '/'), ('Visiting Tennessee', '/visit-tennessee/')]
-    body = (c['toc_html']([('Where to go', 'where'), ('When to go', 'when'), ('Driving', 'driving'), ('FAQ', 'faq')])
+    body = (c['toc_html']([('Where to go', 'where'), ('When to go', 'when'), ('Lakes', 'lakes'), ('Driving', 'driving'), ('FAQ', 'faq')])
             + '<div class="body prose"><p>Tennessee packs a lot into one long state: the Great Smoky Mountains in the east, music and history in Nashville and Memphis, and state parks, lakes and waterfalls along the way.</p>'
             + f'<h2 id="where">Where to go</h2><ul class="list">{items}</ul>'
             + '<h2 id="when">When to go</h2><p>Spring brings wildflowers and waterfalls at full flow; fall color peaks in the mountains in October, when Smokies traffic is at its heaviest. Synchronous fireflies light up the Smokies for a short window in late May and June, and the park runs a lottery for viewing at Elkmont. '
             + 'Summer is hot and humid across the state, and winter is the quietest season, with occasional snow closing mountain roads such as Newfound Gap Road.</p>'
+            + '<h2 id="lakes">Lakes and boating</h2><p>TVA lowers many of its lakes in fall and refills them by early summer, so check your ramp or dock before a winter trip. Check today&rsquo;s level for <a href="/lakes/douglas-lake/">Douglas Lake</a>, <a href="/lakes/norris-lake/">Norris Lake</a>, <a href="/lakes/cherokee-lake/">Cherokee Lake</a> and <a href="/lakes/kentucky-lake/">Kentucky Lake</a>, or see all <a href="/lakes/">Tennessee lake levels</a>.</p>'
             + f'<h2 id="driving">Driving tips</h2><ul><li>Check {a(L["smartway"], "TDOT SmartWay")} or dial 511 for closures and construction, especially on Interstate 40 and Interstate 24 through the mountains.</li>'
             + '<li>Remember the time zone change: crossing from Middle to East Tennessee moves the clock ahead one hour.</li>'
             + '<li>Expect slow traffic through Pigeon Forge and Gatlinburg on weekends and holidays, and in October.</li>'
