@@ -101,7 +101,7 @@ def home(c):
              'the county it belongs to, its school district and nearest high schools, its power company, live weather, ZIP and area codes, time zone, and links to official city and county websites. '
              f'You can also browse all {counties} counties and {nreg} regions, from the Tri-Cities and the Great Smoky Mountains to the Cumberland Plateau, Nashville, the farm country of West Tennessee and Memphis on the Mississippi.</p>'
              f'<p>Tennessee has {inc_n} incorporated cities and towns, and this site also covers {cdps} unincorporated communities that the Census Bureau tracks, such as Seymour, Powell and Fairfield Glade. '
-             'The state is split between two time zones: East Tennessee is on Eastern Time, and Middle and West Tennessee are on Central Time, so every page says which one applies.</p>'
+             'The state is split between two time zones: most of East Tennessee is on Eastern Time, and Middle and West Tennessee are on Central Time, so every page says which one applies.</p>'
              '<p>Thinking about relocating? The <a href="/moving-to-tennessee/">moving to Tennessee guide</a> covers the 30-day license deadline, taxes, utilities, schools and how to pick a town. '
              'Planning a trip? The <a href="/visit-tennessee/">Visit Tennessee guide</a> covers the Smokies, Nashville&rsquo;s music venues, Memphis, Chattanooga and the state parks and waterfalls in between. '
              'Looking up an address? See every <a href="/tennessee-zip-codes/">Tennessee ZIP code</a> and <a href="/tennessee-area-codes/">area code</a>.</p></section>')
@@ -130,7 +130,7 @@ def home(c):
           ('Does Tennessee have a state income tax?',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax.',
            'Tennessee does not tax wages or salaries, and its old Hall tax on interest and dividends was fully repealed starting with the 2021 tax year. The state relies mainly on sales tax; see the <a href="/moving-to-tennessee/#costs">moving guide</a>.'),
-          ('What time zone is Tennessee in?', 'Tennessee has two. Most of East Tennessee, 30 counties including Knoxville, Chattanooga and the Tri-Cities, is on Eastern Time; Bledsoe, Cumberland, Marion and Sequatchie counties in East Tennessee use Central Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
+          ('What time zone is Tennessee in?', 'Tennessee has two. Most of East Tennessee, 30 counties including Knoxville, Chattanooga and the Tri-Cities, is on Eastern Time; Bledsoe, Cumberland and Marion counties in East Tennessee use Central Time. Middle and West Tennessee, including Nashville and Memphis, are on Central Time.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Tennessee Quick Facts: Frequently Asked Questions')
     faq_html = faq_html.replace('<h2 id="faq">', '<h2 id="faq" class="st">')
     desc = c['fit_desc'](f'Free guide to Tennessee: all {places} cities and towns, {counties} counties and {nreg} regions, with population, ZIP codes, schools and weather, plus moving and travel guides.')
@@ -146,7 +146,7 @@ def home(c):
             f'<p class="hm-sub">Facts, figures and official links for the State of Tennessee and all {places} cities, towns and communities, {counties} counties and {nreg} regions, for residents, visitors and everyone moving to Tennessee.</p>'
             f'<p class="hm-cta"><a class="go1" href="/cities/">Explore Tennessee cities &rarr;</a><a class="go2" href="/regions/">Browse the {nreg} regions</a></p>'
             f'</div>{_state_svg(c)}</div>{c["ridges"]("Tennessee home")}</div>')
-    return (c['head']('Tennessee Information: Guide to Every Tennessee City & County', desc, '/', ld_objs=ld) + c['header']()
+    return (c['head']('Tennessee Information: Guide to Every City, Town & County', desc, '/', ld_objs=ld) + c['header']()
             + f'<style>{HOME_CSS}</style>' + hero
             + '<main id="main" class="hm"><div class="wrap">'
             + '<div class="hm-find"><form class="search" role="search"><label for="hq">Find a city or town</label><input id="hq" type="search" autocomplete="off" placeholder="Franklin, Cookeville, Johnson City&hellip;"></form>'
@@ -186,7 +186,7 @@ def tennessee(c):
           ('How many people live in Tennessee?', f'Tennessee had {n(c["STATE_POP2020"])} residents at the 2020 Census, and the Census Bureau estimated {n(c["STATE_EST2025"])} in mid-2025. Shelby County holds about {shelby:.0f}% of residents and Davidson County about {dav:.0f}%.', None),
           ('What are the Grand Divisions of Tennessee?', 'Tennessee law divides the state into three Grand Divisions: East, Middle and West Tennessee. The three stars on the state flag stand for them, and the state constitution requires the Tennessee Supreme Court to include justices from each one.', None),
           ('Why is Tennessee called the Volunteer State?', 'The name comes from the large numbers of Tennesseans who volunteered to fight in the War of 1812, especially at the Battle of New Orleans under Andrew Jackson.', None),
-          ('What time zone is Tennessee in?', 'East Tennessee, including Knoxville, Chattanooga and the Tri-Cities, keeps Eastern Time. Middle and West Tennessee, including Nashville and Memphis, keep Central Time.', None)]
+          ('What time zone is Tennessee in?', 'Most of East Tennessee (30 counties, including Knoxville, Chattanooga and the Tri-Cities) keeps Eastern Time; Bledsoe, Cumberland and Marion counties keep Central Time. Middle and West Tennessee, including Nashville and Memphis, keep Central Time.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Tennessee facts: common questions')
     crumbs = [('Home', '/'), ('Tennessee facts', '/tennessee/')]
     body = (c['toc_html']([('Overview', 'overview'), ('Quick facts', 'facts'), ('People', 'people'), ('Land', 'land'), ('Symbols', 'symbols'), ('FAQ', 'faq')])
@@ -231,8 +231,8 @@ def moving(c):
             + '<div class="body prose">'
             + '<p>Tennessee draws newcomers for its lack of a tax on wages, its growing job markets around Nashville, Knoxville and Chattanooga, and its mix of mountains, lakes and small towns. This guide covers the deadlines and costs that catch people out, and how to pick a town.</p>'
             + '<h2 id="checklist">First 30 days checklist</h2><ol>'
-            + f'<li><strong>Driver\'s license:</strong> get a Tennessee license within 30 days of becoming a resident ({a(L["dl_new"], "Driver Services new resident guide")}). Bring proof of identity, your Social Security number and two proofs of Tennessee residency.</li>'
-            + f'<li><strong>Vehicle title and registration:</strong> title and register your vehicles with your county clerk within 30 days ({a(L["reg_new"], "new resident registration")}). Tennessee no longer requires emissions testing anywhere in the state.</li>'
+            + f'<li><strong>Driver\'s license:</strong> get a Tennessee license within 30 days of becoming a resident ({a(L["dl_new"], "Driver Services new resident guide")}). Bring your current license, proof of U.S. citizenship or legal presence, your Social Security number and two proofs of Tennessee residency.</li>'
+            + f'<li><strong>Vehicle title and registration:</strong> title and register your vehicles with your county clerk within 30 days ({a(L["reg_new"], "new resident registration")}). From January 1, 2027, a first-time Tennessee registration also needs proof of citizenship or lawful presence; a REAL ID-compliant license or a Tennessee driver\'s license counts ({a("https://www.tn.gov/content/dam/tn/revenue/documents/notices/titlereg/tr26-15.pdf", "Department of Revenue notice")}). Tennessee no longer requires emissions testing anywhere in the state.</li>'
             + f'<li><strong>Voter registration:</strong> register online once you have your Tennessee license ({a(L["register"], "GoVoteTN online registration")}), at least 30 days before an election. Voters must show a government photo ID.</li>'
             + '<li><strong>Utilities:</strong> set up power, water, gas and trash before move-in day; see below for who provides what.</li>'
             + '<li><strong>Schools:</strong> enroll children with the school district for your address. Many counties have one district, but several cities run their own.</li></ol>'

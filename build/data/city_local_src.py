@@ -85,7 +85,7 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                             'https://nashville.gov/departments/general-services/news/seven-perfect-parks'),
                            ('WeGo Public Transit: Buses', 'https://www.wegotransit.com/ride/transit-services/buses'),
                            ('WeGo Public Transit: WeGo Star', 'https://www.wegotransit.com/ride/transit-services/train/'),
-                           ('Vanderbilt Level 1 Trauma Center', 'https://www.vumc.org/trauma-center/trauma'),
+                           ('Vanderbilt Level 1 Trauma Center', 'https://www.vumc.org/trauma-and-scc/trauma-0'),
                            ('Nashville Area Chamber: Colleges &amp; Universities',
                             'https://nashvillechamber.com/workforce-and-education/colleges-and-universities/')]},
  'memphis': {'intro': 'Memphis sits on a bluff above the Mississippi River and is the seat of Shelby County. It is known for Beale Street, '
@@ -127,7 +127,7 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                             'and a large off-leash dog park.',
                             'The Shelby Farms Greenline gives cyclists and walkers more than 10 miles of paved path toward Midtown.',
                             'Overton Park in Midtown spans 342 acres and includes the 126-acre Old Forest State Natural Area, the Memphis '
-                            'Zoo and the Levitt Shell.',
+                            'Zoo and the Overton Park Shell.',
                             'Tom Lee Park sits between downtown and the Mississippi River.']),
                           ('Schools, colleges and hospitals',
                            ['Memphis-Shelby County Schools serves the city and most unincorporated parts of the county, while Arlington, '
@@ -222,8 +222,8 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                             ('Events and local life',
                              ['Dogwood Arts celebrates spring each April, and its Dogwood Trails have guided drivers, cyclists and walkers '
                               'through blooming neighborhoods since 1955.',
-                              'The Big Ears music festival is held each March.',
-                              'Market Square hosts a farmers&rsquo; market from May through November and the Concerts on the Square series '
+                              'The Big Ears music festival is held each spring, in late March or early April.',
+                              'Market Square hosts a farmers&rsquo; market most of the year (not in April) and the Concerts on the Square series '
                               'in summer.',
                               'Other yearly favorites include Brewers Jam in October and the Tennessee Valley Fair in September.']),
                             ('Good to know before you move',
@@ -328,7 +328,7 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                             'The old riverside core, home to the Roxy Theatre, the Customs House Museum and the restored L&amp;N train '
                             'station.'),
                            ('Austin Peay area',
-                            'Austin Peay State University sits on 195 acres downtown, giving the center of the city a college-town feel.'),
+                            'The Austin Peay State University campus sits beside downtown, giving the center of the city a college-town feel.'),
                            ('New Providence',
                             'A former separate town across the Red River from the old downtown that Clarksville annexed in the 1960s.'),
                            ('Saint Bethlehem',
@@ -396,8 +396,8 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                              ('Montgomery County: Military, Veterans and Family Members', 'https://montgomerytn.gov/residents/military'),
                              ('Tennessee Department of Economic and Community Development: Montgomery County',
                               'https://tnecd.com/?p=10991'),
-                             ('Tennessee Department of Environment and Conservation: Dunbar Cave',
-                              'https://www.tn.gov/environment/program-areas/na-natural-areas/natural-areas-middle-region/middle-region/dunbar-cave.html'),
+                             ('Tennessee State Parks: Dunbar Cave',
+                              'https://tnstateparks.com/parks/dunbar-cave'),
                              ('Austin Peay State University: CTS bus service', 'https://www.apsu.edu/police/bus'),
                              ('WeGo Public Transit: Park &amp; Ride', 'https://www.wegotransit.com/ride/transit-services/park-ride'),
                              ('Vanderbilt Health: Vanderbilt Clarksville Hospital',
@@ -640,7 +640,7 @@ CITIES = {'nashville': {'intro': 'Nashville is Tennessee&rsquo;s capital, set on
                                'https://www.johnsoncitytn.org/business_detail_T5_R11.php'),
                               ('Johnson City Schools: About', 'https://www.jcschools.org/about'),
                               ('ETSU: BucShot', 'https://www.etsu.edu/facilities/parking/bucshot.php'),
-                              ('Tennessee Vacation: Blue Plum Festival', 'https://www.tnvacation.com/vendors/blue-plum-festival')]},
+                              ('Blue Plum Organization', 'https://www.blueplum.org/')]},
  'jackson': {'intro': 'Jackson is the county seat of Madison County and a West Tennessee hub between Memphis and Nashville, with '
                       'Interstate 40 running right through town. It mixes a historic downtown, several colleges and a large regional '
                       'hospital with a strong base of manufacturing jobs.',

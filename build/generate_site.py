@@ -127,6 +127,9 @@ for _x in PLACES:
     if _x['slug'] in PLACE_WEBSITE_FIX: _x['website'] = PLACE_WEBSITE_FIX[_x['slug']]
 for _x in COUNTIES:
     if _x['name'] in COUNTY_WEBSITE_FIX: _x['website'] = COUNTY_WEBSITE_FIX[_x['name']]
+# Places whose 2020 count the Census Bureau later corrected by 10% or more (prison, boundary and address fixes): the
+# corrected April 1, 2020 base from the Vintage 2025 estimates file. Without it, the change to 2025 looks like real growth or loss.
+REVISED_2020 = {'Charleston': 877, 'Crump': 908, 'Estill Springs': 2701, 'Huntsville': 1740, 'Vanleer': 566, 'Whiteville': 4585}
 STATE_POP2020 = 6910840      # 2020 Census, Tennessee (P1_001N)
 STATE_EST2025 = 7315076      # Census Bureau Vintage 2025 estimate
 
@@ -210,6 +213,8 @@ def place_story(p, cty):
         if c and b >= 1000:
             trend += f', and the Census Bureau estimated {n(c)} residents in 2025'
         out.append(trend + '.')
+        if nm in REVISED_2020:
+            out.append(f'The Census Bureau has since corrected its 2020 figure for {e(nm)} to {n(REVISED_2020[nm])}, so compare the 2025 estimate with that number rather than the original count.')
     if p['land_sqmi'] > 0 and b and b >= 2000:
         dens = b / p['land_sqmi']
         feel = ('densely built' if dens >= 4000 else 'suburban in density' if dens >= 1000 else 'spread out' if dens >= 100 else 'very rural')
@@ -391,7 +396,22 @@ GALLERY_CURATED = json.load(open(os.path.join(HERE, 'data', 'gallery_curated.jso
 PHOTO_SKIP = ('Outdoor education STEMs into great learning', 'Welcome to NashVegas', 'Waynesboro-courthouse-square-tn3',
               '2025-3-11-middletennessee', 'Death Sundial', 'Founders Johnny Abbott', 'AIRMAN First Class', 'CCC-Tennessee-Tree-Planting',
               'Monroe-kitchen-moa', 'Britcher 000028', 'Biennial report of the Department of Agriculture', '- panoramio - Epic Chill',
-              'Cobra Helicopter P9111079', 'Corps seeks public input', 'Nashville WX Dec.')
+              'Foggy Morning in Newbern', 'Abraham Lincoln and the battles', 'Cobra Helicopter P9111079', 'Corps seeks public input', 'Nashville WX Dec.')
+
+
+def clean_caption(p, name):
+    """Photo caption without library-catalog fields, uploader notes or a trailing "Tennessee, United States"."""
+    cap = photo_filter.tidy(p.get('caption') or p['file'])
+    if re.match(r'(Production Date|Collection|Identifier):', cap):       # catalog record only: the file name is the title
+        cap = photo_filter.tidy(re.sub(r'\s*\(\d+\)\s*(?=\.\w+$)|\s*\(\d+\)$', '', p['file']))
+        cap = cap.replace(' - Large Letter Postcard', ' (vintage postcard)')
+    cap = re.sub(r'^(Original Caption|Title):\s*', '', cap)
+    cap = re.split(r'\s+(?:Alternative Title|Subjects|Places|Place|Physical description|Abstract(?:/medium)?|Identifier|Notes|Creator|Extent|Year|Authors):|\s+HABS TENN|'
+                   r'\s+This is an image of a place|\s+I made the photo|\s+From the collection of', cap)[0]
+    cap = re.sub(r'(Tennessee|TN),? (?:United States|USA)\b(?: of America)?', r'\1', cap)
+    cap = cap.replace(']', '').strip().rstrip(' /:')
+    if cap in ('City image', name) or re.fullmatch(re.escape(name) + r'(, (TN|Tennessee))?( \d+)?', cap): cap = f'{name}, Tennessee'
+    return cap
 
 
 def gallery(item, name, key=None):
@@ -408,7 +428,7 @@ def gallery(item, name, key=None):
     if not photos: return ''
     figs = []
     for p in photos:
-        cap = photo_filter.tidy(p.get('caption') or p['file'])
+        cap = clean_caption(p, name)
         if len(cap) > 110: cap = cap[:108].rsplit(' ', 1)[0].rstrip(',;:') + '...'
         if re.match(r'^[\w-]*\d{5,}', cap): cap = f'{name}, Tennessee'
         who = re.sub(r'^(.+?)\1$', r'\1', (p.get('artist') or '').strip()) or 'Wikimedia Commons'
@@ -504,7 +524,9 @@ def nearby_high_schools(p, k=4):
 def title_case_school(s):
     s = re.sub(r'\s*-\s*', '-', s.title())
     s = re.sub(r' (Hs|High Sch)$', ' High School', s)
-    for a, b in (("'S ", "'s "), (' Of ', ' of '), (' And ', ' and '), (' Ii', ' II'), ('Mcm', 'McM'), ('Mck', 'McK'), ('Dek', 'DeK')): s = s.replace(a, b)
+    s = re.sub(r'\bMc([a-z])', lambda m: 'Mc' + m.group(1).upper(), s)      # McNairy, McGavock, McKenzie, McMinn
+    s = re.sub(r'\s*/\s*', '/', s)
+    for a, b in (("'S ", "'s "), (' Of ', ' of '), (' And ', ' and '), (' Ii', ' II'), ('Dek', 'DeK'), ('Lavergne', 'LaVergne')): s = s.replace(a, b)
     return s
 
 
@@ -611,6 +633,7 @@ def place_faq(p, near):
     if p.get('pop2010') and p['type'] == 'city': a += f" ({'up' if p['pop2020'] >= p['pop2010'] else 'down'} from {n(p['pop2010'])} in 2010)"
     a += '.'
     if p.get('est2025'): a += f" The Census Bureau estimated {n(p['est2025'])} residents in mid-2025."
+    if nm in REVISED_2020: a += f" The bureau later corrected its 2020 figure to {n(REVISED_2020[nm])}."
     fq.append((f'What is the population of {nm}, Tennessee?', a, None))
     rk = RANK[p['geoid']]
     a = f"{nm} covers about {p['land_sqmi']:,.1f} square miles of land"
@@ -648,7 +671,7 @@ def place_faq(p, near):
         fq.append((f'What area code does {nm} use?', a, None))
     tz = TZ_NAME[tzs[0]]
     fq.append((f'What time zone is {nm} in?', f"{nm} is on {tz}. " + (
-        'Most of East Tennessee keeps Eastern Time, while Middle and West Tennessee and four East Tennessee counties (Bledsoe, Cumberland, Marion and Sequatchie) keep Central Time.' if tz == 'Eastern Time'
+        'Most of East Tennessee keeps Eastern Time, while Middle and West Tennessee and three East Tennessee counties (Bledsoe, Cumberland and Marion) keep Central Time.' if tz == 'Eastern Time'
         else 'Middle and West Tennessee keep Central Time; most of East Tennessee is one hour ahead on Eastern Time.'), None))
     if nm not in HUBS:
         d, h = min((miles(p, x), x) for x in PLACES if x['name'] in HUBS)
@@ -945,7 +968,7 @@ def zip_page():
         zl, _ = zips_for(p)
         if zl: rows += f'<tr><td>{plink(p)}</td><td>{e(county_label(p["county"]))}</td><td>{", ".join(zl)}</td></tr>'
     allz = sorted({z for v in ZIPS.values() for z in v['zips']})
-    fq = [('What ZIP codes does Tennessee use?', 'Tennessee ZIP codes run from 370 to 385. Nashville-area codes start with 370 and 372, Chattanooga with 374, Memphis with 380 and 381, Knoxville with 377 to 379, and the Tri-Cities with 376.', None),
+    fq = [('What ZIP codes does Tennessee use?', 'Nearly all Tennessee ZIP codes start with 370 to 385; the exception is 42223, the Kentucky ZIP code for Fort Campbell, which reaches into the Clarksville area. Nashville-area codes start with 370 and 372, Chattanooga with 374, Memphis with 380 and 381, Knoxville with 377 to 379, and the Tri-Cities with 376.', None),
           ('Why does my mailing address name a different town?', 'The Postal Service names each ZIP code after its main post office, so homes outside a city limit, or in a census-designated place, often have a nearby city in their mailing address.', None),
           ('How were these ZIP codes matched to towns?', 'We used the Census Bureau\'s 2020 relationship file between ZIP Code Tabulation Areas and places, listing a ZIP code when a meaningful share of it falls inside the town. Always confirm an address with USPS.', None)]
     faq_html, faq_ld = faq_block(fq, 'Tennessee ZIP code questions')

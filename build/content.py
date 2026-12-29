@@ -36,7 +36,7 @@ REGIONS = {
                  'above it. Cleveland and Athens lie up the valley toward Knoxville, the Sequatchie Valley runs north between plateau walls, and '
                  'the Ocoee River and Cherokee National Forest cover Polk County. Part of the region keeps Central Time.'),
         'living': 'A riverfront city with outdoor recreation at its door, jobs in insurance, health care and manufacturing, and lower costs than Nashville.',
-        'visit': 'The Tennessee Aquarium, Lookout Mountain, Ruby Falls, whitewater on the Ocoee and the waterfalls of South Cumberland State Park.',
+        'visit': 'The Tennessee Aquarium, Lookout Mountain, Ruby Falls, whitewater on the Ocoee and the trails and waterfalls of Fiery Gizzard and Savage Gulf state parks.',
     },
     'Upper Cumberland': {
         'slug': 'upper-cumberland',
@@ -83,7 +83,7 @@ REGIONS = {
         'desc': ('Jackson, halfway between Memphis and Nashville on Interstate 40, is the hub of this mostly rural region. Bolivar, Brownsville, '
                  'Henderson, Lexington, Savannah and Selmer are the county seats around it, and the Tennessee River runs along the eastern side past '
                  'Shiloh National Military Park and Pickwick Lake.'),
-        'living': 'Health care, manufacturing and colleges in Jackson, the Blue Oval City auto plant site in Haywood County, and low living costs.',
+        'living': 'Health care, manufacturing and colleges in Jackson, Ford\'s truck plant site (formerly BlueOval City) in Haywood County, and low living costs.',
         'visit': 'Shiloh National Military Park, Pickwick Landing State Park, Casey Jones Village in Jackson and Pinson Mounds.',
     },
     'Memphis & the Mid-South': {
@@ -189,6 +189,7 @@ DISTRICT_NAME = {
     '4702190': 'Kingsport City Schools',
     '4700360': 'Bristol Tennessee City Schools',
     '4703150': 'Murfreesboro City Schools',
+    '4702760': 'Maury County Public Schools',
 }
 
 # ---------------------------------------------------------------- statewide links
@@ -423,7 +424,7 @@ CUSTOM = {
         'tagline': 'One of Tennessee\'s oldest towns and President Andrew Johnson\'s hometown',
         'attractions': [
             ('Andrew Johnson National Historic Site', 'https://www.nps.gov/anjo/', 'Johnson\'s tailor shop, homes and grave'),
-            ('Davy Crockett Birthplace State Park', 'https://tnstateparks.com/parks/davy-crockett', 'A replica cabin near the frontiersman\'s birthplace on the Nolichucky River'),
+            ('David Crockett Birthplace State Park', 'https://tnstateparks.com/parks/david-crockett-birthplace', 'A replica cabin at the frontiersman\'s birthplace on the Nolichucky River in Limestone; closed since the September 2024 floods, so check for a reopening date'),
         ],
     },
     'Columbia': {
