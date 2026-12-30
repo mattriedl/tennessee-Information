@@ -1069,6 +1069,8 @@ Header set Referrer-Policy "strict-origin-when-cross-origin"
 HEADERS = '''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
   Cache-Control: public, max-age=600, no-transform
 /assets/*
   Cache-Control: public, max-age=2592000
