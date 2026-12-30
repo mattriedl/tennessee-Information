@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ['build/lakes.py', '.github/workflows/lake-levels.yml']
   schedule:
-    - cron: '43 12 * * *'
+    - cron: '43 1,7,11,15,19 * * *'   # GitHub often starts these hours late, so there are several a day; a run with nothing new publishes nothing
   workflow_dispatch:
 
 permissions:
